@@ -58,7 +58,10 @@
    "aite": {
     "yobikata": "第６次見本町総合計画",
     "id": "sogo6",
-    "hakko": "町"
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
    },
    "shutten": {
     "file": "honpen.pdf",
@@ -74,7 +77,10 @@
    "aite": {
     "yobikata": "第６次見本町総合計画",
     "id": "sogo6",
-    "hakko": "町"
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
    },
    "shutten": {
     "file": "honpen.pdf",

@@ -27,8 +27,44 @@
  "hotei": [],
  "jiko": [],
  "kankei": [],
- "sakutei": [],
- "kikan": [],
+ "sakutei": [
+  {
+   "shutten": {
+    "file": "keikaku.pdf",
+    "page": 1
+   },
+   "inyo": "令和４年１月",
+   "shu": "",
+   "ji": "令和４年１月",
+   "ym": "2022-01",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "keikaku.pdf",
+    "page": 1
+   },
+   "inyo": "令和７年１２月改訂",
+   "shu": "改訂",
+   "ji": "令和７年１２月",
+   "ym": "2025-12",
+   "kihyo": "ai2"
+  }
+ ],
+ "kikan": [
+  {
+   "shutten": {
+    "file": "seibikeikaku.pdf",
+    "page": 1
+   },
+   "inyo": "計画の期間 令和０４年度 〜 令和０８年度 (5年間)",
+   "ji": "令和０４年度 〜 令和０８年度 (5年間)",
+   "tani": "年度",
+   "start": 2022,
+   "end": 2026,
+   "kihyo": "ai2"
+  }
+ ],
  "zengo": [],
  "keika": [],
  "sogo": []

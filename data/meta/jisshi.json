@@ -38,7 +38,19 @@
  "hotei": [],
  "jiko": [],
  "kankei": [],
- "sakutei": [],
+ "sakutei": [
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 1
+   },
+   "inyo": "令和８年４月",
+   "shu": "",
+   "ji": "令和８年４月",
+   "ym": "2026-04",
+   "kihyo": "ai2"
+  }
+ ],
  "kikan": [],
  "zengo": [],
  "keika": [],

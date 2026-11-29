@@ -13,8 +13,33 @@
  "hotei": [],
  "jiko": [],
  "kankei": [],
- "sakutei": [],
- "kikan": [],
+ "sakutei": [
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 1
+   },
+   "inyo": "令和５年 ４月 １日 樹立",
+   "shu": "樹立",
+   "ji": "令和５年 ４月 １日",
+   "ym": "2023-04",
+   "kihyo": "ai2"
+  }
+ ],
+ "kikan": [
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 1
+   },
+   "inyo": "自 令和 ５年 ４月 １日 計画期間 至 令和１５年 ３月３１日",
+   "ji": "令和 ５年 ４月 １日 計画期間 至 令和１５年 ３月３１日",
+   "tani": "年月日",
+   "start": "2023-04-01",
+   "end": "2033-03-31",
+   "kihyo": "ai2"
+  }
+ ],
  "zengo": [],
  "keika": [],
  "sogo": []

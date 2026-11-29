@@ -13,7 +13,30 @@
  "hotei": [],
  "jiko": [],
  "kankei": [],
- "sakutei": [],
+ "sakutei": [
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 1
+   },
+   "inyo": "平成１６年２月２７日 策定",
+   "shu": "策定",
+   "ji": "平成１６年２月２７日",
+   "ym": "2004-02",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 1
+   },
+   "inyo": "令和 8 年 3 月 18 日 改訂",
+   "shu": "改訂",
+   "ji": "令和 8 年 3 月 18 日",
+   "ym": "2026-03",
+   "kihyo": "ai2"
+  }
+ ],
  "kikan": [],
  "zengo": [],
  "keika": [],

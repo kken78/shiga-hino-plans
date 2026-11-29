@@ -73,8 +73,44 @@
  "hotei": [],
  "jiko": [],
  "kankei": [],
- "sakutei": [],
- "kikan": [],
+ "sakutei": [
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 1
+   },
+   "inyo": "令和 8 年 4 月 1 日",
+   "shu": "",
+   "ji": "令和 8 年 4 月 1 日",
+   "ym": "2026-04",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 1
+   },
+   "inyo": "令和 8 年 4 月 1 日改正",
+   "shu": "改正",
+   "ji": "令和 8 年 4 月 1 日",
+   "ym": "2026-04",
+   "kihyo": "ai2"
+  }
+ ],
+ "kikan": [
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 1
+   },
+   "inyo": "本計画の期間は、令和 8 年 4 月１日から令和 12 年 3 月 31 日までの 4 年間とする。",
+   "ji": "令和 8 年 4 月１日から令和 12 年 3 月 31 日までの 4 年間",
+   "tani": "年月日",
+   "start": "2026-04-01",
+   "end": "2030-03-31",
+   "kihyo": "ai2"
+  }
+ ],
  "zengo": [],
  "keika": [],
  "sogo": []

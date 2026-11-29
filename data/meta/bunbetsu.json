@@ -13,8 +13,36 @@
  "hotei": [],
  "jiko": [],
  "kankei": [],
- "sakutei": [],
- "kikan": [],
+ "sakutei": [
+  {
+   "shu": "",
+   "ji": "令和７年６月",
+   "ym": "2025-06",
+   "inyo": "令和７年６月",
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 1
+   },
+   "kihyo": "ai2"
+  }
+ ],
+ "kikan": [
+  {
+   "ji": "令和８年４月を始期とする５年間",
+   "inyo": "本計画の計画期間は、令和８年４月を始期とする５年間とし、令和 10 年度で見直す。",
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 3
+   },
+   "tani": "年月日",
+   "start": "2026-04",
+   "end": null,
+   "go": [
+    "始期"
+   ],
+   "kihyo": "ai2"
+  }
+ ],
  "zengo": [],
  "keika": [],
  "sogo": []

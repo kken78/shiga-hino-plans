@@ -13,9 +13,45 @@
  "hotei": [],
  "jiko": [],
  "kankei": [],
- "sakutei": [],
+ "sakutei": [
+  {
+   "shu": "",
+   "ji": "平成２７年１月",
+   "ym": "2015-01",
+   "inyo": "平成２７年１月",
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 1
+   },
+   "kihyo": "ai2"
+  },
+  {
+   "shu": "改定",
+   "ji": "令和６年１２月",
+   "ym": "2024-12",
+   "inyo": "令和６年１２月改定",
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 1
+   },
+   "kihyo": "ai2"
+  }
+ ],
  "kikan": [],
  "zengo": [],
- "keika": [],
+ "keika": [
+  {
+   "na": "日野町等通学路交通安全連絡会",
+   "jiki_ji": "",
+   "jiki": "",
+   "inyo": "関係機関の連携を図るため、以下をメンバーとする「日野町等通学路交通安全連絡会」を設置しました。",
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 2
+   },
+   "shurui": "sonota",
+   "kihyo": "ai2"
+  }
+ ],
  "sogo": []
 }

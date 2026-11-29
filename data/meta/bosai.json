@@ -13,11 +13,34 @@
   }
  ],
  "zu_yomenai": 0,
- "konkyo": [],
+ "konkyo": [
+  {
+   "horei": "災害対策基本法",
+   "jo": "第 42 条",
+   "shutten": {
+    "file": "honpen-01.pdf",
+    "page": 13
+   },
+   "inyo": "この計画は、災害対策基本法第 42 条の規定に基づき、毎年検討を加え、必要があるときはこれを修正し、町防災会議に提出する。",
+   "kihyo": "ai2"
+  }
+ ],
  "hotei": [],
  "jiko": [],
  "kankei": [],
- "sakutei": [],
+ "sakutei": [
+  {
+   "shu": "",
+   "ji": "令和６年３月",
+   "ym": "2024-03",
+   "shutten": {
+    "file": "honpen-01.pdf",
+    "page": 1
+   },
+   "inyo": "令和６年３月",
+   "kihyo": "ai2"
+  }
+ ],
  "kikan": [],
  "zengo": [],
  "keika": [],

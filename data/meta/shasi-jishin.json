@@ -27,7 +27,22 @@
  "konkyo": [],
  "hotei": [],
  "jiko": [],
- "kankei": [],
+ "kankei": [
+  {
+   "go": "沿",
+   "aite": {
+    "yobikata": "滋賀県既存建築物耐震改修促進計画",
+    "hakko": "県"
+   },
+   "shutten": {
+    "file": "x0000598658.pdf",
+    "page": 1
+   },
+   "inyo": "２）滋賀県既存建築物耐震改修促進計画を策定し、その計画に沿った目標となっている。",
+   "shurui": "sonota",
+   "kihyo": "ai2"
+  }
+ ],
  "sakutei": [],
  "kikan": [],
  "zengo": [],

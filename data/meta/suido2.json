@@ -8,14 +8,72 @@
    "yomu": true
   }
  ],
- "zu_yomenai": 0,
+ "zu_yomenai": 3,
  "konkyo": [],
  "hotei": [],
  "jiko": [],
- "kankei": [],
- "sakutei": [],
- "kikan": [],
- "zengo": [],
+ "kankei": [
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 6
+   },
+   "inyo": "第２次日野町水道ビジョンは、今後 10 年間の目標であり、日野町総合計画と整合させるものとします。",
+   "go": "整合",
+   "aite": {
+    "yobikata": "日野町総合計画",
+    "hakko": "町"
+   },
+   "shurui": "seigo",
+   "kihyo": "ai2"
+  }
+ ],
+ "sakutei": [
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 1
+   },
+   "inyo": "令和元年 12 月",
+   "shu": "",
+   "ji": "令和元年 12 月",
+   "ym": "2019-12",
+   "kihyo": "ai2"
+  }
+ ],
+ "kikan": [
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 6
+   },
+   "inyo": "第２次日野町水道ビジョンは、10 年間を計画期間とし、開始年度を令和元年度、計画目標年度を令和 10 年度とします。",
+   "ji": "10 年間を計画期間とし、開始年度を令和元年度、計画目標年度を令和 10 年度",
+   "tani": "年度",
+   "start": 2019,
+   "end": 2028,
+   "go": [
+    "開始年度",
+    "目標年度"
+   ],
+   "kihyo": "ai2"
+  }
+ ],
+ "zengo": [
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 5
+   },
+   "inyo": "日野町では、平成 23 年度から令和２年度までの計画期間である「日野町水道ビジョン」を策定し、これに基づき事業を進めてきました。",
+   "mae_tsugi": "mae",
+   "aite": {
+    "yobikata": "日野町水道ビジョン",
+    "hakko": "町"
+   },
+   "kihyo": "ai2"
+  }
+ ],
  "keika": [],
  "sogo": []
 }

@@ -14,13 +14,186 @@
   }
  ],
  "zu_yomenai": 0,
- "konkyo": [],
+ "konkyo": [
+  {
+   "horei": "障害者基本法",
+   "jo": "第 11 条第３項",
+   "hojo_na": "市町村障害者計画",
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 9
+   },
+   "inyo": "障がい者計画は、「障害者基本法」第 11 条第３項に基づく「市町村障害者計画」にあたる計画です。",
+   "kihyo": "ai2"
+  }
+ ],
  "hotei": [],
- "jiko": [],
- "kankei": [],
- "sakutei": [],
- "kikan": [],
- "zengo": [],
- "keika": [],
+ "jiko": [
+  {
+   "go": [
+    "「障害者基本法」第 11 条第３項に基づく「市町村障害者計画」にあたる計画"
+   ],
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 9
+   },
+   "inyo": "障がい者計画は、「障害者基本法」第 11 条第３項に基づく「市町村障害者計画」にあたる計画です。",
+   "kihyo": "ai2"
+  },
+  {
+   "go": [
+    "今後の日野町における障がい者施策推進のための指針"
+   ],
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 9
+   },
+   "inyo": "日野町の障がい者施策を推進するための基本理念や基本目標を定めるとともに、障がい者の生活に関する施策の方向性と内容を明らかにして、今後の日野町における障がい者施策推進のための指針となるものです。",
+   "kihyo": "ai2"
+  }
+ ],
+ "kankei": [
+  {
+   "go": "上位",
+   "muki": "aite",
+   "aite": {
+    "yobikata": "日野町総合計画",
+    "hakko": "町"
+   },
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 10
+   },
+   "inyo": "本計画は、本町の「日野町総合計画」と「地域福祉計画」を上位計画として、他の福祉計画との整合性を図った計画策定を行います。",
+   "shurui": "joui",
+   "kihyo": "ai2"
+  },
+  {
+   "go": "上位",
+   "muki": "aite",
+   "aite": {
+    "yobikata": "地域福祉計画",
+    "hakko": "町"
+   },
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 10
+   },
+   "inyo": "本計画は、本町の「日野町総合計画」と「地域福祉計画」を上位計画として、他の福祉計画との整合性を図った計画策定を行います。",
+   "shurui": "joui",
+   "kihyo": "ai2"
+  },
+  {
+   "go": "踏まえ",
+   "aite": {
+    "yobikata": "障害者基本計画",
+    "hakko": "国"
+   },
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 10
+   },
+   "inyo": "また、国の「障害者基本計画」および滋賀県の「滋賀県障害者プラン」を踏まえた策定を行います。",
+   "shurui": "fumaeru",
+   "kihyo": "ai2"
+  },
+  {
+   "go": "踏まえ",
+   "aite": {
+    "yobikata": "滋賀県障害者プラン",
+    "hakko": "県"
+   },
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 10
+   },
+   "inyo": "また、国の「障害者基本計画」および滋賀県の「滋賀県障害者プラン」を踏まえた策定を行います。",
+   "shurui": "fumaeru",
+   "kihyo": "ai2"
+  }
+ ],
+ "sakutei": [
+  {
+   "shu": "",
+   "ji": "令和6年3月",
+   "ym": "2024-03",
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 1
+   },
+   "inyo": "令和6年3月",
+   "kihyo": "ai2"
+  }
+ ],
+ "kikan": [
+  {
+   "ji": "令和６年度～11 年度の６年間",
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 10
+   },
+   "inyo": "本計画の計画期間は、令和６年度～11 年度の６年間とします。",
+   "tani": "年度",
+   "start": 2024,
+   "end": 2029,
+   "dogu_yomi": [
+    "元号の無い年を、前の元号で読んだ"
+   ],
+   "kihyo": "ai2"
+  }
+ ],
+ "zengo": [
+  {
+   "mae_tsugi": "mae",
+   "aite": {
+    "yobikata": "第２期日野町障がい者計画",
+    "hakko": "町"
+   },
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 9
+   },
+   "inyo": "この「第２期日野町障がい者計画」に関して、令和５年度に計画期間が満了となるため、日野町の現状や社会情勢等を踏まえ、次期計画である「第３期日野町障がい者計画（以下、「本計画という」）」の策定を行います。",
+   "kihyo": "ai2"
+  }
+ ],
+ "keika": [
+  {
+   "na": "第１回",
+   "jiki_ji": "令和５年３月 23 日",
+   "jiki": "2023-03-23",
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 71
+   },
+   "inyo": "第１回令和５年３月 23 日",
+   "shurui": "sonota",
+   "kihyo": "ai2"
+  },
+  {
+   "na": "第２回",
+   "jiki_ji": "令和５年10 月 10 日",
+   "jiki": "2023-10-10",
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 71
+   },
+   "inyo": "第２回令和５年10 月 10 日",
+   "shurui": "sonota",
+   "kihyo": "ai2"
+  },
+  {
+   "na": "第３回",
+   "jiki_ji": "令和６年１月 22 日",
+   "jiki": "2024-01-22",
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 71
+   },
+   "inyo": "第３回令和６年１月 22 日",
+   "shurui": "sonota",
+   "kihyo": "ai2"
+  }
+ ],
  "sogo": []
 }

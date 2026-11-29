@@ -1,0 +1,169 @@
+{
+ "schema": 1,
+ "id": "_metatest",
+ "genten": "あり",
+ "files": [
+  {
+   "file": "honpen.pdf",
+   "yomu": true
+  },
+  {
+   "file": "gaiyo.pdf",
+   "yomu": false,
+   "riyu": "概要版"
+  }
+ ],
+ "zu_yomenai": 1,
+ "konkyo": [
+  {
+   "horei": "見本法",
+   "jo": "第 10 条第１項",
+   "hojo_na": "市町村見本計画",
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 2
+   },
+   "inyo": "本計画は、見本法（令和元年法律第１号）第 10 条第１項に基づく「市町村見本計画」として策定するものです。",
+   "kihyo": "mihon"
+  }
+ ],
+ "hotei": [
+  {
+   "go": "法定計画",
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 2
+   },
+   "inyo": "本計画は、法定計画です。",
+   "kihyo": "mihon"
+  }
+ ],
+ "jiko": [
+  {
+   "go": [
+    "総合的な計画"
+   ],
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 2
+   },
+   "inyo": "当町の見本行政に係る総合的な計画として位置付けます。",
+   "kihyo": "mihon"
+  }
+ ],
+ "kankei": [
+  {
+   "go": "最上位計画",
+   "shurui": "saijoui",
+   "aite": {
+    "yobikata": "第６次見本町総合計画",
+    "id": "sogo6",
+    "hakko": "町"
+   },
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 2
+   },
+   "inyo": "本計画は、町の最上位計画である「第６次見本町総合計画」を上位計画とし、「見本町地域福祉計画」と整合を図り、当町の見本行政に係る総合的な計画として位置付けます。",
+   "kihyo": "mihon"
+  },
+  {
+   "go": "上位計画",
+   "muki": "aite",
+   "shurui": "joui",
+   "aite": {
+    "yobikata": "第６次見本町総合計画",
+    "id": "sogo6",
+    "hakko": "町"
+   },
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 2
+   },
+   "inyo": "本計画は、町の最上位計画である「第６次見本町総合計画」を上位計画とし、「見本町地域福祉計画」と整合を図り、当町の見本行政に係る総合的な計画として位置付けます。",
+   "kihyo": "mihon"
+  },
+  {
+   "go": "整合を図",
+   "shurui": "seigo",
+   "aite": {
+    "yobikata": "見本町地域福祉計画",
+    "hakko": "町"
+   },
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 2
+   },
+   "inyo": "本計画は、町の最上位計画である「第６次見本町総合計画」を上位計画とし、「見本町地域福祉計画」と整合を図り、当町の見本行政に係る総合的な計画として位置付けます。",
+   "kihyo": "mihon"
+  }
+ ],
+ "sakutei": [
+  {
+   "shu": "",
+   "ji": "令和７年３月",
+   "ym": "2025-03",
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 1
+   },
+   "inyo": "令和７年３月",
+   "kihyo": "mihon"
+  }
+ ],
+ "kikan": [
+  {
+   "ji": "令和７年度から令和 11 年度までの５年間",
+   "start": 2025,
+   "end": 2029,
+   "tani": "年度",
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 2
+   },
+   "inyo": "本計画の期間は、令和７年度から令和 11 年度までの５年間とします。",
+   "kihyo": "mihon"
+  }
+ ],
+ "zengo": [
+  {
+   "mae_tsugi": "mae",
+   "aite": {
+    "yobikata": "第２期見本計画"
+   },
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 2
+   },
+   "inyo": "前の計画である「第２期見本計画」を継承します。",
+   "kihyo": "mihon"
+  }
+ ],
+ "keika": [
+  {
+   "na": "見本計画パブリックコメント",
+   "jiki_ji": "2024.5.24～6.14",
+   "jiki": "2024-05-24/2024-06-14",
+   "shurui": "ikenboshu",
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 2
+   },
+   "inyo": "2024.5.24～6.14見本計画パブリックコメント",
+   "kihyo": "mihon"
+  },
+  {
+   "na": "第１回 見本会議",
+   "jiki_ji": "令和６年 10 月２日",
+   "jiki": "2024-10-02",
+   "shurui": "kaigi",
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 2
+   },
+   "inyo": "令和６年 10 月２日 ★第１回 見本会議",
+   "kihyo": "mihon"
+  }
+ ],
+ "sogo": []
+}

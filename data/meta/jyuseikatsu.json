@@ -8,7 +8,7 @@
    "yomu": true
   }
  ],
- "zu_yomenai": 9,
+ "zu_yomenai": 8,
  "keifu": [
   {
    "series": "jyuseikatsu",
@@ -42,9 +42,9 @@
     "file": "honpen.pdf",
     "page": 6
    },
-   "inyo": "本計画は、国の住生活基本計画（全国計画）及び滋賀県住生活基本計画を踏まえ、第6次日野町総合計画の住宅・住環境に関する部門計画として位置づけ策定します。",
+   "inyo": "本計画は、国の住⽣活基本計画（全国計画）及び滋賀県住⽣活基本計画を踏まえ、第6次⽇野町総合計画の住宅・住環境に関する部⾨計画として位置づけ策定します。",
    "go": [
-    "第6次日野町総合計画の住宅・住環境に関する部門計画"
+    "第6次⽇野町総合計画の住宅・住環境に関する部⾨計画"
    ],
    "kihyo": "ai2"
   }
@@ -55,10 +55,10 @@
     "file": "honpen.pdf",
     "page": 6
    },
-   "inyo": "本計画は、国の住生活基本計画（全国計画）及び滋賀県住生活基本計画を踏まえ、第6次日野町総合計画の住宅・住環境に関する部門計画として位置づけ策定します。",
+   "inyo": "本計画は、国の住⽣活基本計画（全国計画）及び滋賀県住⽣活基本計画を踏まえ、第6次⽇野町総合計画の住宅・住環境に関する部⾨計画として位置づけ策定します。",
    "go": "踏まえ",
    "aite": {
-    "yobikata": "住生活基本計画（全国計画）",
+    "yobikata": "住⽣活基本計画（全国計画）",
     "hakko": "国"
    },
    "shurui": "fumaeru",
@@ -69,13 +69,200 @@
     "file": "honpen.pdf",
     "page": 6
    },
-   "inyo": "本計画は、国の住生活基本計画（全国計画）及び滋賀県住生活基本計画を踏まえ、第6次日野町総合計画の住宅・住環境に関する部門計画として位置づけ策定します。",
+   "inyo": "本計画は、国の住⽣活基本計画（全国計画）及び滋賀県住⽣活基本計画を踏まえ、第6次⽇野町総合計画の住宅・住環境に関する部⾨計画として位置づけ策定します。",
    "go": "踏まえ",
    "aite": {
-    "yobikata": "滋賀県住生活基本計画",
+    "yobikata": "滋賀県住⽣活基本計画",
     "hakko": "県"
    },
    "shurui": "fumaeru",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 6
+   },
+   "inyo": "住⽣活基本計画（全国計画） 令和12年度（2030年度）",
+   "go": "上位",
+   "aite": {
+    "yobikata": "住⽣活基本計画（全国計画）"
+   },
+   "muki": "aite",
+   "midashi": {
+    "page": 6,
+    "inyo": "○上位計画の⽬標年次は次のとおりです。"
+   },
+   "shurui": "joui",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 6
+   },
+   "inyo": "滋賀県住⽣活基本計画 令和12年度（2030年度）",
+   "go": "上位",
+   "aite": {
+    "yobikata": "滋賀県住⽣活基本計画",
+    "hakko": "県"
+   },
+   "muki": "aite",
+   "midashi": {
+    "page": 6,
+    "inyo": "○上位計画の⽬標年次は次のとおりです。"
+   },
+   "shurui": "joui",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 9
+   },
+   "inyo": "（１）滋賀県住⽣活基本計画（平成18年度（2006年度）策定・令和4年（2022年）3⽉改定）",
+   "go": "上位・関連",
+   "aite": {
+    "yobikata": "滋賀県住⽣活基本計画",
+    "hakko": "県"
+   },
+   "midashi": {
+    "page": 7,
+    "inyo": "第1章 上位・関連計画の整理"
+   },
+   "shurui": "joui_kanren",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 10
+   },
+   "inyo": "（１）第6次⽇野町総合計画（令和3年（2021年）3⽉）",
+   "go": "上位・関連",
+   "aite": {
+    "yobikata": "第6次⽇野町総合計画",
+    "id": "sogo6",
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
+   },
+   "midashi": {
+    "page": 7,
+    "inyo": "第1章 上位・関連計画の整理"
+   },
+   "shurui": "joui_kanren",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 12
+   },
+   "inyo": "（３）⽇野町都市計画マスタープラン（令和4年（2022年）4⽉）",
+   "go": "上位・関連",
+   "aite": {
+    "yobikata": "⽇野町都市計画マスタープラン",
+    "id": "toshimaster",
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
+   },
+   "midashi": {
+    "page": 7,
+    "inyo": "第1章 上位・関連計画の整理"
+   },
+   "shurui": "joui_kanren",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 16
+   },
+   "inyo": "（４）⽇野町⾼齢者福祉介護保険事業計画（第８期）（令和3年（2021年）3⽉）",
+   "go": "上位・関連",
+   "aite": {
+    "yobikata": "⽇野町⾼齢者福祉介護保険事業計画（第８期）",
+    "hakko": "町"
+   },
+   "midashi": {
+    "page": 7,
+    "inyo": "第1章 上位・関連計画の整理"
+   },
+   "shurui": "joui_kanren",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 17
+   },
+   "inyo": "（５）⽇野町障がい者計画（平成30年（2018年）3⽉）",
+   "go": "上位・関連",
+   "aite": {
+    "yobikata": "⽇野町障がい者計画",
+    "hakko": "町",
+    "ate": {
+     "dan": "ki",
+     "series": "shogai-keikaku",
+     "kijun": "2023-03",
+     "aite_kikan": "2018-2023",
+     "riyu": "策定の年月の時点で計画期間の中にある版",
+     "lin": "shogai-keikaku/2"
+    }
+   },
+   "midashi": {
+    "page": 7,
+    "inyo": "第1章 上位・関連計画の整理"
+   },
+   "shurui": "joui_kanren",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 18
+   },
+   "inyo": "（６）⽇野町地域福祉計画（令和3年（2021年）3⽉）",
+   "go": "上位・関連",
+   "aite": {
+    "yobikata": "⽇野町地域福祉計画",
+    "hakko": "町",
+    "id": "chiiki-fukushi4",
+    "ate": {
+     "dan": "ki",
+     "series": "chiiki-fukushi",
+     "kijun": "2023-03",
+     "aite_kikan": "2021-2026",
+     "riyu": "策定の年月の時点で計画期間の中にある版"
+    }
+   },
+   "midashi": {
+    "page": 7,
+    "inyo": "第1章 上位・関連計画の整理"
+   },
+   "shurui": "joui_kanren",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 19
+   },
+   "inyo": "（７）⽇野町健康づくり⾷育計画（令和3年（2021年）3⽉)",
+   "go": "上位・関連",
+   "aite": {
+    "yobikata": "⽇野町健康づくり⾷育計画",
+    "hakko": "町"
+   },
+   "midashi": {
+    "page": 7,
+    "inyo": "第1章 上位・関連計画の整理"
+   },
+   "shurui": "joui_kanren",
    "kihyo": "ai2"
   }
  ],
@@ -85,9 +272,9 @@
     "file": "honpen.pdf",
     "page": 1
    },
-   "inyo": "令和5年3月",
+   "inyo": "令和5年3⽉",
    "shu": "",
-   "ji": "令和5年3月",
+   "ji": "令和5年3⽉",
    "ym": "2023-03",
    "kihyo": "ai2"
   }
@@ -106,21 +293,7 @@
    "kihyo": "ai2"
   }
  ],
- "zengo": [
-  {
-   "shutten": {
-    "file": "honpen.pdf",
-    "page": 5
-   },
-   "inyo": "今回は、平成24年度（2012年度）に策定した「日野町住生活基本計画」(以下「旧日野町住生活基本計画」という)の計画期間が満了するとともに、上記のとおり国や滋賀県の住生活基本計画が改定され、これに合わせて計画を見直すことが必要となったことから、本町の住宅・住環境の実態と動向の再調査を行い、「旧住生活基本計画」の改定を行うことを目的とします。",
-   "mae_tsugi": "mae",
-   "aite": {
-    "yobikata": "日野町住生活基本計画",
-    "hakko": "町"
-   },
-   "kihyo": "ai2"
-  }
- ],
+ "zengo": [],
  "keika": [],
  "sogo": []
 }

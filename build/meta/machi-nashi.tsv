@@ -3,19 +3,20 @@ yobikata	kazu	kara	shu	shutten
 日野町学校施設の長寿命化計画	3	sogo6(関連する個別計画)		sogo6.json honpen-03 p.8-9 sogo6.json honpen-03 p.13 sogo6.json honpen-05 p.22
 日野町空家等対策計画	3	bunkazai,sogo6(関連する個別計画)		bunkazai/honpen-02.pdf p.8 sogo6.json honpen-05 p.10 sogo6.json honpen-05 p.20
 日野町立地区公民館長寿命化計画	3	sogo6(関連する個別計画)		sogo6.json honpen-03 p.13 sogo6.json honpen-03 p.17 sogo6.json honpen-05 p.22
-日野町障がい者活躍推進計画	3	katsuyaku-cho,katsuyaku-kyo,sogo6(関連する個別計画)		katsuyaku-cho/honpen.pdf p.2 katsuyaku-kyo/honpen.pdf p.2 sogo6.json honpen-05 p.24
 日野町高齢者福祉・介護保険事業計画	3	sogo6(関連する個別計画)		sogo6.json honpen-04 p.16 sogo6.json honpen-04 p.18 sogo6.json honpen-04 p.20
 町民会館わたむきホール虹長寿命化計画	3	sogo6(関連する個別計画)		sogo6.json honpen-03 p.13 sogo6.json honpen-03 p.17 sogo6.json honpen-05 p.22
 日野町下水道ストックマネジメント計画	2	sogo6(関連する個別計画)		sogo6.json honpen-05 p.12 sogo6.json honpen-05 p.22
 日野町公園施設長寿命化計画	2	sogo6(関連する個別計画)		sogo6.json honpen-03 p.13 sogo6.json honpen-05 p.22
 日野町国民健康保険保健事業実施計画（データヘルス計画）及び特定健康診査等実施計画	2	kenko-shokuiku4,sogo6(関連する個別計画)		kenko-shokuiku4/honpen.pdf p.8 sogo6.json honpen-04 p.18
+日野町地域福祉・健康づくり・食育計画（第３期）	2	kenko-shokuiku4		kenko-shokuiku4/honpen.pdf p.3 kenko-shokuiku4/honpen.pdf p.7
 日野町水道事業基本計画	2	sogo6(関連する個別計画)		sogo6.json honpen-05 p.12 sogo6.json honpen-05 p.22
 日野町水道事業管路耐震化・更新計画	2	sogo6(関連する個別計画)		sogo6.json honpen-05 p.12 sogo6.json honpen-05 p.22
 日野町水道事業資産管理(アセットマネジメント)	2	sogo6(関連する個別計画)		sogo6.json honpen-05 p.12 sogo6.json honpen-05 p.22
 日野町農業集落排水施設最適整備構想	2	sogo6(関連する個別計画)		sogo6.json honpen-05 p.12 sogo6.json honpen-05 p.22
+日野町障がい者活躍推進計画	2	katsuyaku-kyo,sogo6(関連する個別計画)		katsuyaku-kyo/honpen.pdf p.2 sogo6.json honpen-05 p.24
 日野農業振興地域整備計画	2	sogo6(関連する個別計画)		sogo6.json honpen-04 p.2 sogo6.json honpen-05 p.6
-第２期計画	2	katsuyaku-cho,katsuyaku-kyo		katsuyaku-cho/honpen.pdf p.2 katsuyaku-kyo/honpen.pdf p.2
 第６期日野町障がい福祉計画（第２期日野町障がい児福祉計画）	2	chiiki-fukushi4,shogai-fukushi7		chiiki-fukushi4/honpen.pdf p.8 shogai-fukushi7/honpen.pdf p.5
+行動計画	2	kyoryo		kyoryo/keikaku.pdf p.3 kyoryo/keikaku.pdf p.3
 地域公共交通計画(R4策定予定)	1	sogo6(関連する個別計画)		sogo6.json honpen-05 p.8
 女性職員の活躍の推進に関する特定事業主行動計画	1	sogo6(関連する個別計画)		sogo6.json honpen-05 p.24
 日野町いのちと生活を守るネットワーク計画	1	inochi2		inochi2/honpen.pdf p.3
@@ -24,8 +25,8 @@ yobikata	kazu	kara	shu	shutten
 日野町交通安全計画	1	sogo6(関連する個別計画)		sogo6.json honpen-05 p.2
 日野町人材育成基本方針	1	sogo6(関連する個別計画)		sogo6.json honpen-05 p.24
 日野町人権学習推進指針	1	sogo6(関連する個別計画)		sogo6.json honpen-03 p.19
+⽇野町健康づくり⾷育計画	1	jyuseikatsu		jyuseikatsu/honpen.pdf p.19
 日野町債権管理マニュアル	1	sogo6(関連する個別計画)		sogo6.json honpen-05 p.26
-日野町地域福祉・健康づくり・食育計画（第３期）	1	kenko-shokuiku4		kenko-shokuiku4/honpen.pdf p.3
 日野町地域福祉活動計画(日野町社会福祉協議会)	1	sogo6(関連する個別計画)		sogo6.json honpen-04 p.16
 日野町地域福祉計画	1	kenko-shokuiku4		kenko-shokuiku4/honpen.pdf p.8
 日野町子ども読書活動推進計画	1	sogo6(関連する個別計画)		sogo6.json honpen-03 p.15
@@ -34,21 +35,18 @@ yobikata	kazu	kara	shu	shutten
 日野町水道事業経営戦略	1	sogo6(関連する個別計画)		sogo6.json honpen-05 p.22
 日野町水道施設耐震診断基礎調査及び耐震基本計画	1	sogo6(関連する個別計画)		sogo6.json honpen-05 p.22
 日野町生活排水対策推進計画	1	sogo6(関連する個別計画)		sogo6.json honpen-04 p.26
+日野町男女共同参画行動計画～ひのパートナープラン 2019～	1	partner		partner/honpen-02.pdf p.1
 日野町町税・国民健康保険税滞納整理基本方針	1	sogo6(関連する個別計画)		sogo6.json honpen-05 p.26
 日野町立図書館長寿命化計画	1	sogo6(関連する個別計画)		sogo6.json honpen-05 p.22
 日野町農道施設(トンネル)長寿命化計画	1	sogo6(関連する個別計画)		sogo6.json honpen-05 p.22
 日野町農道施設(橋梁)長寿命化計画	1	sogo6(関連する個別計画)		sogo6.json honpen-05 p.22
 日野町道路舗装修繕計画	1	sogo6(関連する個別計画)		sogo6.json honpen-05 p.22
-日野町重層的支援体制整備事業実施計画	1	inochi2		inochi2/honpen.pdf p.8
 日野町集約化推進計画	1	sogo6(関連する個別計画)		sogo6.json honpen-04 p.4
-日野町高齢者福祉計画・日野町介護保険事業計画（第８期）	1	kaigo9		kaigo9/honpen.pdf p.7
-第３期日野町地域福祉・健康づくり・食育計画	1	chiiki-fukushi4		chiiki-fukushi4/honpen.pdf p.3
-管理計画	1	kyoryo		kyoryo/keikaku.pdf p.3
+⽇野町⾼齢者福祉介護保険事業計画（第８期）	1	jyuseikatsu		jyuseikatsu/honpen.pdf p.16
+暮らし安心ひとづくり総合戦略	1	jyutaku-choju		jyutaku-choju/honpen.pdf p.23
+滋賀地域交通ビジョン	1	koutsu		koutsu/honpen.pdf p.24
 農業経営基盤の強化の促進に関する基本的な構想	1	sogo6(関連する個別計画)		sogo6.json honpen-04 p.2
-日野町住生活基本計画	1	jyuseikatsu	述べている計画の系列の前の版(版のつながりに無い)	jyuseikatsu/honpen.pdf p.5
-日野町国土強靭化地域計画	1	kyojin	述べている計画の系列の前の版(版のつながりに無い)	kyojin/honpen.pdf p.3
+近江鉄道沿線地域公共交通計画	1	koutsu		koutsu/honpen.pdf p.24
 日野町既存建築物耐震改修促進計画	1	taishin	述べている計画の系列の前の版(版のつながりに無い)	taishin/honpen.pdf p.3
 日野町水道ビジョン	1	suido2	述べている計画の系列の前の版(版のつながりに無い)	suido2/honpen.pdf p.5
-日野町町営住宅長寿命化計画	1	jyutaku-choju	述べている計画の系列の前の版(版のつながりに無い)	jyutaku-choju/honpen.pdf p.5
-橋梁長寿命化修繕計画	1	kyoryo	述べている計画の系列の前の版(版のつながりに無い)	kyoryo/keikaku.pdf p.8
 第２期日野町教育振興基本計画	1	kyoiku3	述べている計画の系列の前の版(版のつながりに無い)	kyoiku3/honpen.pdf p.7

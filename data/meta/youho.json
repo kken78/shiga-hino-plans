@@ -13,7 +13,7 @@
    "riyu": "前の版(令和7年3月策定の版)"
   }
  ],
- "zu_yomenai": 5,
+ "zu_yomenai": 6,
  "keifu": [
   {
    "series": "youho",
@@ -44,22 +44,21 @@
  "jiko": [],
  "kankei": [
   {
-   "go": "踏襲",
+   "go": "最上位",
    "aite": {
-    "yobikata": "第２期 日野町子ども・子育て支援事業計画",
+    "yobikata": "第６次日野町総合計画",
+    "id": "sogo6",
     "hakko": "町",
     "ate": {
-     "dan": "betsumei",
-     "series": "kodomo",
-     "lin": "kodomo/2"
+     "dan": "yomite"
     }
    },
    "shutten": {
     "file": "honpen.pdf",
-    "page": 4
+    "page": 3
    },
-   "inyo": "「第２期 日野町子ども・子育て支援事業計画」では、教育・保育提供区域として町内全域を設定しているため、本計画においてもこの区域を踏襲します。",
-   "shurui": "sonota",
+   "inyo": "町の最上位計画である「第６次日野町総合計画」では、「１．未来を担うひとづくり」を政策の柱に、めざす姿として、「子育てを地域全体で支える気風があり、対話で築く地域保育サービスのなかで、どの子も安心して健やかに育つことができるまち」としています。",
+   "shurui": "saijoui",
    "kihyo": "ai2"
   }
  ],
@@ -67,23 +66,23 @@
   {
    "shu": "",
    "ji": "令和７年３月",
-   "ym": "2025-03",
    "shutten": {
     "file": "honpen.pdf",
     "page": 1
    },
    "inyo": "令和７年３月",
+   "ym": "2025-03",
    "kihyo": "ai2"
   },
   {
    "shu": "一部改正",
    "ji": "令和８年６月",
-   "ym": "2026-06",
    "shutten": {
     "file": "honpen.pdf",
     "page": 1
    },
    "inyo": "令和８年６月一部改正",
+   "ym": "2026-06",
    "kihyo": "ai2"
   }
  ],

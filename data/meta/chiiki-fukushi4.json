@@ -18,7 +18,7 @@
    "yomu": true
   }
  ],
- "zu_yomenai": 2,
+ "zu_yomenai": 9,
  "keifu": [
   {
    "series": "chiiki-fukushi",
@@ -78,7 +78,6 @@
    "aite": {
     "yobikata": "第６次日野町総合計画",
     "id": "sogo6",
-    "hakko": "町",
     "ate": {
      "dan": "yomite"
     }
@@ -95,8 +94,7 @@
    "go": "上位",
    "muki": "jibun",
    "aite": {
-    "yobikata": "第６期日野町障がい福祉計画（第２期日野町障がい児福祉計画）",
-    "hakko": "町"
+    "yobikata": "第６期日野町障がい福祉計画（第２期日野町障がい児福祉計画）"
    },
    "shutten": {
     "file": "honpen.pdf",
@@ -111,7 +109,6 @@
    "muki": "jibun",
    "aite": {
     "yobikata": "日野町高齢者福祉計画・介護保険事業計画（第８期）",
-    "hakko": "町",
     "ate": {
      "dan": "betsumei",
      "series": "kaigo",
@@ -131,7 +128,6 @@
    "muki": "jibun",
    "aite": {
     "yobikata": "日野町子ども・子育て支援事業計画",
-    "hakko": "町",
     "ate": {
      "dan": "ki",
      "series": "kodomo",
@@ -155,7 +151,6 @@
    "aite": {
     "yobikata": "日野町健康づくり・食育計画（第４期）",
     "id": "kenko-shokuiku4",
-    "hakko": "町",
     "ate": {
      "dan": "yomite"
     }
@@ -187,12 +182,12 @@
   {
    "shu": "",
    "ji": "令和３年３月",
-   "ym": "2021-03",
    "shutten": {
     "file": "honpen.pdf",
     "page": 1
    },
    "inyo": "令和３年３月",
+   "ym": "2021-03",
    "kihyo": "ai2"
   }
  ],
@@ -203,68 +198,85 @@
     "file": "honpen.pdf",
     "page": 9
    },
-   "inyo": "本計画の期間は、令和３（2021）年度から令和８（2026）年度までの６年間とし、必要に応じて見直しを行います。",
+   "inyo": "本計画の期間は、令和３（2021）年度から令和８（2026）年度までの６年間とし、",
    "tani": "年度",
    "start": 2021,
    "end": 2026,
    "kihyo": "ai2"
   }
  ],
- "zengo": [
-  {
-   "mae_tsugi": "mae",
-   "aite": {
-    "yobikata": "第３期日野町地域福祉・健康づくり・食育計画",
-    "hakko": "町"
-   },
-   "shutten": {
-    "file": "honpen.pdf",
-    "page": 3
-   },
-   "inyo": "日野町では、平成２８年３月に「第３期日野町地域福祉・健康づくり・食育計画」を策定し、地域福祉の推進を図ってまいりましたが、５年間の計画期間が満了することから、これまでの取り組みについての評価を行うとともに、国・県の動向を踏まえ、今後ますます多様化していく福祉課題に対応していくため、「第４期日野町地域福祉計画」を策定いたしました。",
-   "kihyo": "ai2"
-  }
- ],
+ "zengo": [],
  "keika": [
   {
-   "na": "第１回",
+   "na": "地域福祉計画策定委員会",
+   "jiki_ji": "",
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 47
+   },
+   "inyo": "本計画では、地域福祉計画策定委員会により計画を策定し、その計画に基づき、町民、地域の団体・機関、行政などが協働して地域福祉の推進に向けた様々な活動を実施していきます。",
+   "shurui": "kaigi",
+   "jiki": "",
+   "kihyo": "ai2"
+  },
+  {
+   "na": "日野町地域福祉計画策定委員会 第１回",
    "jiki_ji": "令和２年７月16日",
-   "jiki": "2020-07-16",
    "shutten": {
     "file": "honpen.pdf",
     "page": 51
    },
    "inyo": "令和２年７月16日＜第１回＞",
-   "shurui": "sonota",
+   "midashi": {
+    "page": 51,
+    "inyo": "３ 日野町地域福祉計画策定委員会開催概要"
+   },
+   "shurui": "kaigi",
+   "jiki": "2020-07-16",
+   "dogu_yomi": [
+    "名前を見出しの会議の名前と引用の回の字から作った"
+   ],
    "kihyo": "ai2"
   },
   {
-   "na": "第２回",
+   "na": "日野町地域福祉計画策定委員会 第２回",
    "jiki_ji": "10月23日",
-   "jiki": "2020-10-23",
    "shutten": {
     "file": "honpen.pdf",
     "page": 51
    },
    "inyo": "10月23日＜第２回＞",
-   "shurui": "sonota",
+   "midashi": {
+    "page": 51,
+    "inyo": "３ 日野町地域福祉計画策定委員会開催概要"
+   },
+   "shurui": "kaigi",
+   "jiki": "2020-10-23",
    "nen_hikitsugi": "令和2年",
    "dogu_yomi": [
+    "名前を見出しの会議の名前と引用の回の字から作った",
     "時期の字を引用の頭から取った",
     "年の字が行に無く、上の行の年を引き継いだ"
    ],
    "kihyo": "ai2"
   },
   {
-   "na": "第３回",
+   "na": "日野町地域福祉計画策定委員会 第３回",
    "jiki_ji": "令和３年２月19日",
-   "jiki": "2021-02-19",
    "shutten": {
     "file": "honpen.pdf",
     "page": 51
    },
    "inyo": "令和３年２月19日＜第３回＞",
-   "shurui": "sonota",
+   "midashi": {
+    "page": 51,
+    "inyo": "３ 日野町地域福祉計画策定委員会開催概要"
+   },
+   "shurui": "kaigi",
+   "jiki": "2021-02-19",
+   "dogu_yomi": [
+    "名前を見出しの会議の名前と引用の回の字から作った"
+   ],
    "kihyo": "ai2"
   }
  ],

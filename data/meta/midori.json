@@ -1,0 +1,271 @@
+{
+ "schema": 1,
+ "id": "midori",
+ "genten": "あり",
+ "files": [
+  {
+   "file": "honpen.pdf",
+   "yomu": true
+  },
+  {
+   "file": "gaiyo.pdf",
+   "yomu": false,
+   "riyu": "概要版"
+  }
+ ],
+ "zu_yomenai": 7,
+ "keifu": [
+  {
+   "series": "midori",
+   "edition": "",
+   "name": "日野町緑の基本計画",
+   "start_fy": null,
+   "end_fy": null,
+   "dedokoro": "hino-ronten ref/lineage.tsv 1c34ba0(hino-ronten の依頼者が確定した表)",
+   "mae_han": []
+  }
+ ],
+ "betsumei": [
+  {
+   "go": "日野町緑の基本計画",
+   "kind": "正式名",
+   "series": "midori",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "緑の基本計画",
+   "kind": "略称",
+   "series": "midori",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  }
+ ],
+ "konkyo": [
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 7
+   },
+   "inyo": "本計画は、都市緑地法第４条に基づく「市町村の緑地の保全及び緑化の推進に関する基本計画」として策定するものです。",
+   "horei": "都市緑地法",
+   "jo": "第４条",
+   "hojo_na": "市町村の緑地の保全及び緑化の推進に関する基本計画",
+   "kihyo": "ai2"
+  }
+ ],
+ "hotei": [],
+ "jiko": [
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 7
+   },
+   "inyo": "本計画は、都市緑地法第４条に基づく「市町村の緑地の保全及び緑化の推進に関する基本計画」として策定するものです。",
+   "go": [
+    "都市緑地法第４条に基づく「市町村の緑地の保全及び緑化の推進に関する基本計画」"
+   ],
+   "kihyo": "ai2"
+  }
+ ],
+ "kankei": [
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 7
+   },
+   "inyo": "また、「第 6 次日野町総合計画」、「日野町国土利用計画（第６次）」を上位計画とし、「日野町都市計画マスタープラン」と適合し、「近江八幡八日市都市計画都市計画区域の整備、開発及び保全の方針」に即するとともに、他の関連計画とも整合を図ったものとなっています。",
+   "go": "上位",
+   "aite": {
+    "yobikata": "第 6 次日野町総合計画",
+    "id": "sogo6",
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
+   },
+   "muki": "aite",
+   "shurui": "joui",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 7
+   },
+   "inyo": "また、「第 6 次日野町総合計画」、「日野町国土利用計画（第６次）」を上位計画とし、「日野町都市計画マスタープラン」と適合し、「近江八幡八日市都市計画都市計画区域の整備、開発及び保全の方針」に即するとともに、他の関連計画とも整合を図ったものとなっています。",
+   "go": "上位",
+   "aite": {
+    "yobikata": "日野町国土利用計画（第６次）",
+    "id": "kokudoriyou",
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
+   },
+   "muki": "aite",
+   "shurui": "joui",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 7
+   },
+   "inyo": "また、「第 6 次日野町総合計画」、「日野町国土利用計画（第６次）」を上位計画とし、「日野町都市計画マスタープラン」と適合し、「近江八幡八日市都市計画都市計画区域の整備、開発及び保全の方針」に即するとともに、他の関連計画とも整合を図ったものとなっています。",
+   "go": "適合",
+   "aite": {
+    "yobikata": "日野町都市計画マスタープラン",
+    "id": "toshimaster",
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
+   },
+   "shurui": "tekigo",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 7
+   },
+   "inyo": "また、「第 6 次日野町総合計画」、「日野町国土利用計画（第６次）」を上位計画とし、「日野町都市計画マスタープラン」と適合し、「近江八幡八日市都市計画都市計画区域の整備、開発及び保全の方針」に即するとともに、他の関連計画とも整合を図ったものとなっています。",
+   "go": "即",
+   "aite": {
+    "yobikata": "近江八幡八日市都市計画都市計画区域の整備、開発及び保全の方針"
+   },
+   "shurui": "sokusu",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 15
+   },
+   "inyo": "２.１ 第６次日野町総合計画",
+   "go": "上位・関連",
+   "aite": {
+    "yobikata": "第６次日野町総合計画",
+    "id": "sogo6",
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
+   },
+   "midashi": {
+    "page": 15,
+    "inyo": "第２章 上位・関連計画"
+   },
+   "shurui": "joui_kanren",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 17
+   },
+   "inyo": "２.２ 日野町国土利用計画(第６次)",
+   "go": "上位・関連",
+   "aite": {
+    "yobikata": "日野町国土利用計画(第６次)",
+    "id": "kokudoriyou",
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
+   },
+   "midashi": {
+    "page": 15,
+    "inyo": "第２章 上位・関連計画"
+   },
+   "shurui": "joui_kanren",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 19
+   },
+   "inyo": "２.３ 日野町都市計画マスタープラン",
+   "go": "上位・関連",
+   "aite": {
+    "yobikata": "日野町都市計画マスタープラン",
+    "id": "toshimaster",
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
+   },
+   "midashi": {
+    "page": 15,
+    "inyo": "第２章 上位・関連計画"
+   },
+   "shurui": "joui_kanren",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 21
+   },
+   "inyo": "２.４ 近江八幡八日市都市計画都市計画区域の整備、開発及び保全の方針",
+   "go": "上位・関連",
+   "aite": {
+    "yobikata": "近江八幡八日市都市計画都市計画区域の整備、開発及び保全の方針"
+   },
+   "midashi": {
+    "page": 15,
+    "inyo": "第２章 上位・関連計画"
+   },
+   "shurui": "joui_kanren",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 15
+   },
+   "inyo": "第６次⽇野町総合計画は、時代の変化に的確に対応しながら、これまでのまちづくりの成果と課題を⼟台に更なる前進を重ねていくために、住⺠と⾏政の中⻑期的な指針となる総合的な計画で、本町の最上位計画となります。",
+   "go": "最上位",
+   "aite": {
+    "yobikata": "第６次⽇野町総合計画",
+    "id": "sogo6",
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
+   },
+   "shurui": "saijoui",
+   "kihyo": "ai2"
+  }
+ ],
+ "sakutei": [
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 1
+   },
+   "inyo": "令和７年１２月",
+   "shu": "",
+   "ji": "令和７年１２月",
+   "ym": "2025-12",
+   "kihyo": "ai2"
+  }
+ ],
+ "kikan": [
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 7
+   },
+   "inyo": "本計画の⽬標年次は、令和 7（2025）年から 20 年後の令和 27（2045）年とします。",
+   "ji": "令和 7（2025）年から 20 年後の令和 27（2045）年",
+   "tani": "年",
+   "start": 2025,
+   "end": 2045,
+   "kihyo": "ai2"
+  }
+ ],
+ "zengo": [],
+ "keika": [],
+ "sogo": []
+}

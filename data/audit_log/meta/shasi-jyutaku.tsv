@@ -1,0 +1,5 @@
+key	tab	block_no	btype	block_label	label	value	unit	source	checked	reviewer	date	note
+# 計画のメタデータの台帳(PLAN_SCHEMA §13.9)。auto:ai は「読み手2人の読みが同じで、引用が原典の文字にある」の意。原典の画像とは照らしていない。人の確認は未了(reviewer が人の名前の行だけが人の確認)。
+19dafae0e186930b	meta	0	meta.sakutei	策定・改定の年月	年月/令和４年１月/2022-01	令和４年１月		keikaku.pdf p.1	✓	auto:ai	2026-11-30	原典の文字で照合(ページの画像は見ていない)。人の確認は未了
+b90952e673e5895b	meta	1	meta.sakutei	策定・改定の年月	改訂/令和７年１２月/2025-12	令和７年１２月改訂		keikaku.pdf p.1	✓	auto:ai	2026-11-30	原典の文字で照合(ページの画像は見ていない)。人の確認は未了
+13a50fdc7c90979e	meta	0	meta.kikan	計画期間	令和０４年度 〜 令和０８年度 (5年間)/2022-2026年度	計画の期間 令和０４年度 〜 令和０８年度 (5年間)		seibikeikaku.pdf p.1	✓	auto:ai	2026-11-30	原典の文字で照合(ページの画像は見ていない)。人の確認は未了

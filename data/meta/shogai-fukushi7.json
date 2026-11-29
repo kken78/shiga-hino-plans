@@ -1,0 +1,356 @@
+{
+ "schema": 1,
+ "id": "shogai-fukushi7",
+ "genten": "あり",
+ "files": [
+  {
+   "file": "honpen.pdf",
+   "yomu": true
+  },
+  {
+   "file": "gaiyo.pdf",
+   "yomu": false,
+   "riyu": "概要版"
+  }
+ ],
+ "zu_yomenai": 9,
+ "keifu": [
+  {
+   "series": "shogai-fukushi",
+   "edition": "7",
+   "name": "第7期 障がい福祉計画",
+   "start_fy": 2024,
+   "end_fy": 2026,
+   "dedokoro": "hino-ronten ref/lineage.tsv 1c34ba0(hino-ronten の依頼者が確定した表)",
+   "mae_han": [
+    {
+     "edition": "5",
+     "name": "第5期障がい福祉計画",
+     "start_fy": 2018,
+     "end_fy": 2020,
+     "source": "shogai-fukushi7/gaiyo.pdf p.2"
+    },
+    {
+     "edition": "6",
+     "name": "第6期日野町障がい福祉計画",
+     "start_fy": 2021,
+     "end_fy": 2023,
+     "source": "shogai-fukushi7/gaiyo.pdf p.2"
+    }
+   ]
+  },
+  {
+   "series": "shogai-jifukushi",
+   "edition": "3",
+   "name": "第3期 障がい児福祉計画",
+   "start_fy": 2024,
+   "end_fy": 2026,
+   "dedokoro": "hino-ronten ref/lineage.tsv 1c34ba0(hino-ronten の依頼者が確定した表)",
+   "mae_han": [
+    {
+     "edition": "1",
+     "name": "第1期障がい児福祉計画",
+     "start_fy": 2018,
+     "end_fy": 2020,
+     "source": "shogai-fukushi7/gaiyo.pdf p.2"
+    },
+    {
+     "edition": "2",
+     "name": "第2期日野町障がい児福祉計画",
+     "start_fy": 2021,
+     "end_fy": 2023,
+     "source": "shogai-fukushi7/gaiyo.pdf p.2"
+    }
+   ]
+  }
+ ],
+ "betsumei": [
+  {
+   "go": "日野町障がい福祉計画",
+   "kind": "正式名",
+   "series": "shogai-fukushi",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "障がい福祉計画",
+   "kind": "正式名",
+   "series": "shogai-fukushi",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "障害福祉計画",
+   "kind": "略称",
+   "series": "shogai-fukushi",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "日野町障がい児福祉計画",
+   "kind": "正式名",
+   "series": "shogai-jifukushi",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "障がい児福祉計画",
+   "kind": "正式名",
+   "series": "shogai-jifukushi",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "障害児福祉計画",
+   "kind": "略称",
+   "series": "shogai-jifukushi",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  }
+ ],
+ "konkyo": [
+  {
+   "horei": "障害者総合支援法",
+   "jo": "第 88 条",
+   "hojo_na": "市町村障害福祉計画",
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 5
+   },
+   "inyo": "障がい福祉計画は「障害者総合支援法」第 88 条に基づく「市町村障害福祉計画」、障がい児福祉計画は、「児童福祉法」第 33 条の 20 に基づく「市町村障害児福祉計画」にあたる計画です。",
+   "kihyo": "ai2"
+  },
+  {
+   "horei": "児童福祉法",
+   "jo": "第 33 条の 20",
+   "hojo_na": "市町村障害児福祉計画",
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 5
+   },
+   "inyo": "障がい福祉計画は「障害者総合支援法」第 88 条に基づく「市町村障害福祉計画」、障がい児福祉計画は、「児童福祉法」第 33 条の 20 に基づく「市町村障害児福祉計画」にあたる計画です。",
+   "kihyo": "ai2"
+  }
+ ],
+ "hotei": [],
+ "jiko": [],
+ "kankei": [
+  {
+   "go": "上位",
+   "muki": "aite",
+   "aite": {
+    "yobikata": "日野町総合計画",
+    "hakko": "町",
+    "id": "sogo6",
+    "ate": {
+     "dan": "ki",
+     "series": "sogo",
+     "kijun": "2024-03",
+     "aite_kikan": "2021-2030",
+     "riyu": "策定の年月の時点で計画期間の中にある版"
+    }
+   },
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 6
+   },
+   "inyo": "本計画は、本町の「日野町総合計画」と「地域福祉計画」を上位計画として、他の福祉計画との整合性を図った計画策定を行います。",
+   "shurui": "joui",
+   "kihyo": "ai2"
+  },
+  {
+   "go": "上位",
+   "muki": "aite",
+   "aite": {
+    "yobikata": "地域福祉計画",
+    "hakko": "町",
+    "id": "chiiki-fukushi4",
+    "ate": {
+     "dan": "ki",
+     "series": "chiiki-fukushi",
+     "kijun": "2024-03",
+     "aite_kikan": "2021-2026",
+     "riyu": "策定の年月の時点で計画期間の中にある版"
+    }
+   },
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 6
+   },
+   "inyo": "本計画は、本町の「日野町総合計画」と「地域福祉計画」を上位計画として、他の福祉計画との整合性を図った計画策定を行います。",
+   "shurui": "joui",
+   "kihyo": "ai2"
+  },
+  {
+   "go": "踏まえ",
+   "aite": {
+    "yobikata": "障害者基本計画",
+    "hakko": "国"
+   },
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 6
+   },
+   "inyo": "また、国の「障害者基本計画」および滋賀県の「滋賀県障害者プラン」を踏まえた策定を行います。",
+   "shurui": "fumaeru",
+   "kihyo": "ai2"
+  },
+  {
+   "go": "踏まえ",
+   "aite": {
+    "yobikata": "滋賀県障害者プラン",
+    "hakko": "県"
+   },
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 6
+   },
+   "inyo": "また、国の「障害者基本計画」および滋賀県の「滋賀県障害者プラン」を踏まえた策定を行います。",
+   "shurui": "fumaeru",
+   "kihyo": "ai2"
+  },
+  {
+   "go": "上位",
+   "muki": "aite",
+   "aite": {
+    "yobikata": "日野町障がい者計画",
+    "ate": {
+     "dan": "ki",
+     "series": "shogai-keikaku",
+     "kijun": "2024-03",
+     "aite_kikan": "2018-2023",
+     "riyu": "策定の年月の時点で計画期間の中にある版",
+     "lin": "shogai-keikaku/2"
+    }
+   },
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 45
+   },
+   "inyo": "本計画は、上位計画である日野町障がい者計画と一体的に推進し、関係部局、関係機関・団体、障がい当事者等と連携を図りながら、総合的かつ効果的な計画の推進を図ります。",
+   "shurui": "joui",
+   "kihyo": "ai2"
+  },
+  {
+   "go": "一体",
+   "aite": {
+    "yobikata": "日野町障がい者計画",
+    "ate": {
+     "dan": "ki",
+     "series": "shogai-keikaku",
+     "kijun": "2024-03",
+     "aite_kikan": "2018-2023",
+     "riyu": "策定の年月の時点で計画期間の中にある版",
+     "lin": "shogai-keikaku/2"
+    }
+   },
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 45
+   },
+   "inyo": "本計画は、上位計画である日野町障がい者計画と一体的に推進し、関係部局、関係機関・団体、障がい当事者等と連携を図りながら、総合的かつ効果的な計画の推進を図ります。",
+   "shurui": "ittai",
+   "kihyo": "ai2"
+  }
+ ],
+ "sakutei": [
+  {
+   "shu": "",
+   "ji": "令和6年3月",
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 1
+   },
+   "inyo": "令和6年3月",
+   "ym": "2024-03",
+   "kihyo": "ai2"
+  }
+ ],
+ "kikan": [
+  {
+   "ji": "令和６年度～８年度の３年間",
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 6
+   },
+   "inyo": "本計画の計画期間は、令和６年度～８年度の３年間とします。",
+   "tani": "年度",
+   "start": 2024,
+   "end": 2026,
+   "dogu_yomi": [
+    "元号の無い年を、前の元号で読んだ"
+   ],
+   "kihyo": "ai2"
+  }
+ ],
+ "zengo": [
+  {
+   "mae_tsugi": "mae",
+   "aite": {
+    "yobikata": "第６期日野町障がい福祉計画（第２期日野町障がい児福祉計画）"
+   },
+   "ji": "令和３年３月",
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 5
+   },
+   "inyo": "日野町においても、「ノーマライゼーション」と「リハビリテーション」の理念のもと、令和３年３月に策定した「第６期日野町障がい福祉計画（第２期日野町障がい児福祉計画）」において、障がい福祉サービス等の必要量や確保の方策、成果目標・数値目標の設定等を行い、障害のある人に対する多様なサービス提供体制の確保に向けた取り組みを推進してきました。",
+   "ym": "2021-03",
+   "kihyo": "ai2"
+  }
+ ],
+ "keika": [
+  {
+   "na": "日野町障害者計画・障害福祉計画策定委員会 第１回",
+   "jiki_ji": "令和５年３月 23 日",
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 46
+   },
+   "inyo": "第１回令和５年３月 23 日",
+   "midashi": {
+    "page": 46,
+    "inyo": "１．日野町障害者計画・障害福祉計画策定委員会の経緯"
+   },
+   "shurui": "kaigi",
+   "jiki": "2023-03-23",
+   "dogu_yomi": [
+    "名前を見出しの会議の名前と引用の回の字から作った"
+   ],
+   "kihyo": "ai2"
+  },
+  {
+   "na": "日野町障害者計画・障害福祉計画策定委員会 第２回",
+   "jiki_ji": "令和５年10 月 10 日",
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 46
+   },
+   "inyo": "第２回令和５年10 月 10 日",
+   "midashi": {
+    "page": 46,
+    "inyo": "１．日野町障害者計画・障害福祉計画策定委員会の経緯"
+   },
+   "shurui": "kaigi",
+   "jiki": "2023-10-10",
+   "dogu_yomi": [
+    "名前を見出しの会議の名前と引用の回の字から作った"
+   ],
+   "kihyo": "ai2"
+  },
+  {
+   "na": "日野町障害者計画・障害福祉計画策定委員会 第３回",
+   "jiki_ji": "令和６年１月 22 日",
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 46
+   },
+   "inyo": "第３回令和６年１月 22 日",
+   "midashi": {
+    "page": 46,
+    "inyo": "１．日野町障害者計画・障害福祉計画策定委員会の経緯"
+   },
+   "shurui": "kaigi",
+   "jiki": "2024-01-22",
+   "dogu_yomi": [
+    "名前を見出しの会議の名前と引用の回の字から作った"
+   ],
+   "kihyo": "ai2"
+  }
+ ],
+ "sogo": []
+}

@@ -1,0 +1,69 @@
+{
+ "schema": 1,
+ "id": "security",
+ "genten": "あり",
+ "files": [
+  {
+   "file": "honpen.pdf",
+   "yomu": true
+  }
+ ],
+ "zu_yomenai": 0,
+ "keifu": [
+  {
+   "series": "security",
+   "edition": "",
+   "name": "日野町情報セキュリティポリシー",
+   "start_fy": null,
+   "end_fy": null,
+   "dedokoro": "hino-ronten ref/lineage.tsv 1c34ba0(hino-ronten の依頼者が確定した表)",
+   "mae_han": []
+  }
+ ],
+ "betsumei": [
+  {
+   "go": "日野町情報セキュリティポリシー",
+   "kind": "正式名",
+   "series": "security",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "情報セキュリティポリシー",
+   "kind": "略称",
+   "series": "security",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  }
+ ],
+ "konkyo": [],
+ "hotei": [],
+ "jiko": [],
+ "kankei": [],
+ "sakutei": [
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 1
+   },
+   "inyo": "平成１６年２月２７日 策定",
+   "shu": "策定",
+   "ji": "平成１６年２月２７日",
+   "ym": "2004-02",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 1
+   },
+   "inyo": "令和 8 年 3 月 18 日 改訂",
+   "shu": "改訂",
+   "ji": "令和 8 年 3 月 18 日",
+   "ym": "2026-03",
+   "kihyo": "ai2"
+  }
+ ],
+ "kikan": [],
+ "zengo": [],
+ "keika": [],
+ "sogo": []
+}

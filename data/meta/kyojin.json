@@ -1,0 +1,126 @@
+{
+ "schema": 1,
+ "id": "kyojin",
+ "genten": "あり",
+ "files": [
+  {
+   "file": "honpen.pdf",
+   "yomu": true
+  },
+  {
+   "file": "kokudokyoujinnkatiikikeikaku.pdf",
+   "yomu": false,
+   "riyu": "前の版(令和2年6月策定)"
+  }
+ ],
+ "zu_yomenai": 0,
+ "keifu": [
+  {
+   "series": "kyojin",
+   "edition": "",
+   "name": "日野町国土強靭化地域計画",
+   "start_fy": 2025,
+   "end_fy": 2029,
+   "dedokoro": "hino-ronten ref/lineage.tsv 1c34ba0(hino-ronten の依頼者が確定した表)",
+   "mae_han": []
+  }
+ ],
+ "betsumei": [
+  {
+   "go": "日野町国土強靭化地域計画",
+   "kind": "正式名",
+   "series": "kyojin",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "国土強靭化地域計画",
+   "kind": "略称",
+   "series": "kyojin",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "国土強靭化日野町地域計画",
+   "kind": "略称",
+   "series": "kyojin",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "国土強靱化地域計画",
+   "kind": "略称",
+   "series": "kyojin",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "国土強靱化日野町地域計画",
+   "kind": "略称",
+   "series": "kyojin",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "日野町国土強靱化地域計画",
+   "kind": "略称",
+   "series": "kyojin",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  }
+ ],
+ "konkyo": [
+  {
+   "horei": "強くしなやかな国民生活の実現を図るための防災・減災等に資する国土強靱化基本法",
+   "jo": "第13条",
+   "hojo_na": "国土強靱化地域計画",
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 3
+   },
+   "inyo": "町地域計画は、基本法第13条の規定に基づく国土強靱化地域計画として、本町における国土強靱化に関する施策を総合的かつ計画的に推進するための指針として策定します。",
+   "kihyo": "ai2"
+  }
+ ],
+ "hotei": [],
+ "jiko": [],
+ "kankei": [
+  {
+   "go": "調和",
+   "aite": {
+    "yobikata": "国・県基本計画"
+   },
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 3
+   },
+   "inyo": "また、基本法第14条の規定に基づき、町地域計画は国・県基本計画と調和が保たれたものとします。",
+   "shurui": "sonota",
+   "kihyo": "ai2"
+  }
+ ],
+ "sakutei": [
+  {
+   "shu": "",
+   "ji": "令和７年３月",
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 1
+   },
+   "inyo": "令和７年３月",
+   "ym": "2025-03",
+   "kihyo": "ai2"
+  }
+ ],
+ "kikan": [
+  {
+   "ji": "令和７年度(2025年度)から令和１１年度(2029年度)までの５年間",
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 4
+   },
+   "inyo": "地域計画の計画期間は、令和７年度(2025年度)から令和１１年度(2029年度)までの５年間とします。",
+   "tani": "年度",
+   "start": 2025,
+   "end": 2029,
+   "kihyo": "ai2"
+  }
+ ],
+ "zengo": [],
+ "keika": [],
+ "sogo": []
+}

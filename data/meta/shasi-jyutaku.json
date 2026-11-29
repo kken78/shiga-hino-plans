@@ -1,0 +1,102 @@
+{
+ "schema": 1,
+ "id": "shasi-jyutaku",
+ "genten": "あり",
+ "files": [
+  {
+   "file": "zizencyekkushito.pdf",
+   "yomu": false,
+   "riyu": "事前評価チェックシート"
+  },
+  {
+   "file": "keikaku.pdf",
+   "yomu": true
+  },
+  {
+   "file": "zumenn.pdf",
+   "yomu": false,
+   "riyu": "位置図"
+  },
+  {
+   "file": "seibikeikaku.pdf",
+   "yomu": true
+  }
+ ],
+ "zu_yomenai": 0,
+ "keifu": [
+  {
+   "series": "shasi-jyutaku",
+   "edition": "",
+   "name": "社会資本総合整備計画（地域住宅整備計画）",
+   "start_fy": 2022,
+   "end_fy": 2026,
+   "dedokoro": "hino-ronten ref/lineage.tsv 1c34ba0(hino-ronten の依頼者が確定した表)",
+   "mae_han": []
+  }
+ ],
+ "betsumei": [
+  {
+   "go": "社会資本総合整備計画(地域住宅整備計画)",
+   "kind": "正式名",
+   "series": "shasi-jyutaku",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "地域住宅整備計画",
+   "kind": "略称",
+   "series": "shasi-jyutaku",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "日野町地域住宅整備計画",
+   "kind": "略称",
+   "series": "shasi-jyutaku",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  }
+ ],
+ "konkyo": [],
+ "hotei": [],
+ "jiko": [],
+ "kankei": [],
+ "sakutei": [
+  {
+   "shutten": {
+    "file": "keikaku.pdf",
+    "page": 1
+   },
+   "inyo": "令和４年１月",
+   "shu": "",
+   "ji": "令和４年１月",
+   "ym": "2022-01",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "keikaku.pdf",
+    "page": 1
+   },
+   "inyo": "令和７年１２月改訂",
+   "shu": "改訂",
+   "ji": "令和７年１２月",
+   "ym": "2025-12",
+   "kihyo": "ai2"
+  }
+ ],
+ "kikan": [
+  {
+   "shutten": {
+    "file": "seibikeikaku.pdf",
+    "page": 1
+   },
+   "inyo": "計画の期間 令和０４年度 〜 令和０８年度 (5年間)",
+   "ji": "令和０４年度 〜 令和０８年度 (5年間)",
+   "tani": "年度",
+   "start": 2022,
+   "end": 2026,
+   "kihyo": "ai2"
+  }
+ ],
+ "zengo": [],
+ "keika": [],
+ "sogo": []
+}

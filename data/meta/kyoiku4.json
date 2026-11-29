@@ -1,0 +1,160 @@
+{
+ "schema": 1,
+ "id": "kyoiku4",
+ "genten": "あり",
+ "files": [
+  {
+   "file": "honpen-01.pdf",
+   "yomu": true
+  },
+  {
+   "file": "honpen-02.pdf",
+   "yomu": true
+  }
+ ],
+ "zu_yomenai": 0,
+ "keifu": [
+  {
+   "series": "kyoiku",
+   "edition": "4",
+   "name": "第4期 日野町教育振興基本計画",
+   "start_fy": 2025,
+   "end_fy": 2029,
+   "dedokoro": "hino-ronten ref/lineage.tsv 1c34ba0(hino-ronten の依頼者が確定した表)",
+   "mae_han": []
+  }
+ ],
+ "betsumei": [
+  {
+   "go": "日野町教育振興基本計画",
+   "kind": "正式名",
+   "series": "kyoiku",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "教育振興基本計画",
+   "kind": "略称",
+   "series": "kyoiku",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  }
+ ],
+ "konkyo": [],
+ "hotei": [],
+ "jiko": [],
+ "kankei": [
+  {
+   "shutten": {
+    "file": "honpen-02.pdf",
+    "page": 4
+   },
+   "inyo": "今回の計画のもととなる「第3期日野町教育振興基本計画」が策定された翌年の令和3年3月には、町の最上位計画である「第６次日野町総合計画」が策定されました。",
+   "go": "最上位",
+   "aite": {
+    "yobikata": "第６次日野町総合計画",
+    "id": "sogo6",
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
+   },
+   "shurui": "saijoui",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen-02.pdf",
+    "page": 4
+   },
+   "inyo": "今回の振興計画の策定に際しては「第６次日野町総合計画」の政策の柱の一つである「未来を担うひとづくり」の政策の「子育てにやさしい風土づくり」の政策、「生涯にわたる学びと活躍の推進」の政策を中心に、総合計画にある基本施策の柱立てに基づいて、１０の施策の視点から日野町の教育施策を総合的に推進していくこととします。",
+   "go": "基づ",
+   "aite": {
+    "yobikata": "第６次日野町総合計画",
+    "id": "sogo6",
+    "ate": {
+     "dan": "yomite"
+    }
+   },
+   "shurui": "motozuku",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen-02.pdf",
+    "page": 6
+   },
+   "inyo": "このような情勢のもと、日野町の教育の基本目標である『夢と志をもち、共に育ち共に生きる、活力ある人づくり』の推進を図るために、国の「教育振興基本計画」、「第４期滋賀県教育振興基本計画」を参酌しつつも、",
+   "go": "参酌",
+   "aite": {
+    "yobikata": "教育振興基本計画",
+    "hakko": "国"
+   },
+   "shurui": "sonota",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen-02.pdf",
+    "page": 6
+   },
+   "inyo": "このような情勢のもと、日野町の教育の基本目標である『夢と志をもち、共に育ち共に生きる、活力ある人づくり』の推進を図るために、国の「教育振興基本計画」、「第４期滋賀県教育振興基本計画」を参酌しつつも、",
+   "go": "参酌",
+   "aite": {
+    "yobikata": "第４期滋賀県教育振興基本計画",
+    "hakko": "県"
+   },
+   "shurui": "sonota",
+   "kihyo": "ai2"
+  }
+ ],
+ "sakutei": [
+  {
+   "shutten": {
+    "file": "honpen-01.pdf",
+    "page": 1
+   },
+   "inyo": "令和７年（2025 年）４月",
+   "shu": "",
+   "ji": "令和７年（2025 年）４月",
+   "ym": "2025-04",
+   "kihyo": "ai2"
+  }
+ ],
+ "kikan": [],
+ "zengo": [
+  {
+   "shutten": {
+    "file": "honpen-02.pdf",
+    "page": 1
+   },
+   "inyo": "日野町では、令和２年（2020年）3月「第３期日野町教育振興基本計画」を策定しこれまでの間、様々な教育施策を推進してきました。",
+   "mae_tsugi": "mae",
+   "aite": {
+    "yobikata": "第３期日野町教育振興基本計画",
+    "id": "kyoiku3",
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
+   },
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen-02.pdf",
+    "page": 4
+   },
+   "inyo": "今回の計画のもととなる「第3期日野町教育振興基本計画」が策定された翌年の令和3年3月には、町の最上位計画である「第６次日野町総合計画」が策定されました。",
+   "mae_tsugi": "mae",
+   "aite": {
+    "yobikata": "第3期日野町教育振興基本計画",
+    "id": "kyoiku3",
+    "ate": {
+     "dan": "yomite"
+    }
+   },
+   "kihyo": "ai2"
+  }
+ ],
+ "keika": [],
+ "sogo": []
+}

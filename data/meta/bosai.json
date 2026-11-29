@@ -1,0 +1,73 @@
+{
+ "schema": 1,
+ "id": "bosai",
+ "genten": "あり",
+ "files": [
+  {
+   "file": "honpen-01.pdf",
+   "yomu": true
+  },
+  {
+   "file": "honpen-02.pdf",
+   "yomu": true
+  }
+ ],
+ "zu_yomenai": 0,
+ "keifu": [
+  {
+   "series": "bosai",
+   "edition": "",
+   "name": "日野町地域防災計画",
+   "start_fy": null,
+   "end_fy": null,
+   "dedokoro": "hino-ronten ref/lineage.tsv 1c34ba0(hino-ronten の依頼者が確定した表)",
+   "mae_han": []
+  }
+ ],
+ "betsumei": [
+  {
+   "go": "日野町地域防災計画",
+   "kind": "正式名",
+   "series": "bosai",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "地域防災計画",
+   "kind": "略称",
+   "series": "bosai",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  }
+ ],
+ "konkyo": [
+  {
+   "horei": "災害対策基本法",
+   "jo": "第 42 条",
+   "shutten": {
+    "file": "honpen-01.pdf",
+    "page": 13
+   },
+   "inyo": "この計画は、災害対策基本法第 42 条の規定に基づき、毎年検討を加え、必要があるときはこれを修正し、町防災会議に提出する。",
+   "kihyo": "ai2"
+  }
+ ],
+ "hotei": [],
+ "jiko": [],
+ "kankei": [],
+ "sakutei": [
+  {
+   "shu": "",
+   "ji": "令和６年３月",
+   "ym": "2024-03",
+   "shutten": {
+    "file": "honpen-01.pdf",
+    "page": 1
+   },
+   "inyo": "令和６年３月",
+   "kihyo": "ai2"
+  }
+ ],
+ "kikan": [],
+ "zengo": [],
+ "keika": [],
+ "sogo": []
+}

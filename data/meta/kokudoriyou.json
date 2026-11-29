@@ -1,0 +1,118 @@
+{
+ "schema": 1,
+ "id": "kokudoriyou",
+ "genten": "あり",
+ "files": [
+  {
+   "file": "honpen.pdf",
+   "yomu": true
+  },
+  {
+   "file": "shiryo.pdf",
+   "yomu": true
+  }
+ ],
+ "zu_yomenai": 0,
+ "keifu": [
+  {
+   "series": "kokudoriyou",
+   "edition": "6",
+   "name": "日野町国土利用計画",
+   "start_fy": null,
+   "end_fy": null,
+   "dedokoro": "hino-ronten ref/lineage.tsv 1c34ba0(hino-ronten の依頼者が確定した表)",
+   "mae_han": []
+  }
+ ],
+ "betsumei": [
+  {
+   "go": "日野町国土利用計画",
+   "kind": "正式名",
+   "series": "kokudoriyou",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "国土利用計画",
+   "kind": "略称",
+   "series": "kokudoriyou",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  }
+ ],
+ "konkyo": [
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 2
+   },
+   "inyo": "本計画は、国土利用計画法（昭和49年法律第92号）第8条の規定に基づき、全国計画および県計画を基本とし、町土の利用に関する必要な事項について定めるものである。",
+   "horei": "国土利用計画法",
+   "jo": "第8条",
+   "kihyo": "ai2"
+  }
+ ],
+ "hotei": [],
+ "jiko": [],
+ "kankei": [
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 2
+   },
+   "inyo": "本計画は、国土利用計画法（昭和49年法律第92号）第8条の規定に基づき、全国計画および県計画を基本とし、町土の利用に関する必要な事項について定めるものである。",
+   "go": "基本と",
+   "aite": {
+    "yobikata": "全国計画"
+   },
+   "shurui": "motozuku",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 2
+   },
+   "inyo": "本計画は、国土利用計画法（昭和49年法律第92号）第8条の規定に基づき、全国計画および県計画を基本とし、町土の利用に関する必要な事項について定めるものである。",
+   "go": "基本と",
+   "aite": {
+    "yobikata": "県計画",
+    "hakko": "県"
+   },
+   "shurui": "motozuku",
+   "kihyo": "ai2"
+  }
+ ],
+ "sakutei": [
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 1
+   },
+   "inyo": "令和 4 年（2022 年）4 月",
+   "shu": "",
+   "ji": "令和 4 年（2022 年）4 月",
+   "ym": "2022-04",
+   "kihyo": "ai2"
+  }
+ ],
+ "kikan": [
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 2
+   },
+   "inyo": "令和3年を基準年次とし、令和13年を目標年次とする。",
+   "ji": "令和3年を基準年次とし、令和13年を目標年次",
+   "tani": "年",
+   "start": 2021,
+   "end": 2031,
+   "go": [
+    "基準年次",
+    "目標年次"
+   ],
+   "kihyo": "ai2"
+  }
+ ],
+ "zengo": [],
+ "keika": [],
+ "sogo": []
+}

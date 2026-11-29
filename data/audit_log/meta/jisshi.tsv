@@ -1,0 +1,3 @@
+key	tab	block_no	btype	block_label	label	value	unit	source	checked	reviewer	date	note
+# 計画のメタデータの台帳(PLAN_SCHEMA §13.9)。auto:ai は「読み手2人の読みが同じで、引用が原典の文字にある」の意。原典の画像とは照らしていない。人の確認は未了(reviewer が人の名前の行だけが人の確認)。
+420dc470723a68db	meta	0	meta.sakutei	策定・改定の年月	年月/令和８年４月/2026-04	令和８年４月		honpen.pdf p.1	✓	auto:ai	2026-11-30	原典の文字で照合(ページの画像は見ていない)。人の確認は未了

@@ -153,7 +153,7 @@ node tools/validate.mjs docs/index.html   # ハブにもゲートAを適用(ADR-
 1. 準備: `git switch main && git pull`。原典ファイルで、ファイル名(.pdf を除く)が出典idの形
    (`^[a-z][a-z0-9_-]*$`)でないものは、英小文字・数字・`-` だけの名前に変え(数字で始まるものは先頭に `x` を付ける。
    例 `2.pdf`→`x2.pdf`、`marugoto(r5).pdf`→`marugoto-r5.pdf`)、`data/sources_index.tsv` の file 列も直す
-   (台帳の id・file の変更は hino-ronten に影響する。「外部の利用者(hino-ronten)への連絡」)。まとめ用のブランチ
+   (台帳の id・file の変更は hino-ronten に影響する。「外部の利用者(hino-ronten・hino-context)への連絡」)。まとめ用のブランチ
    (例 `batch-<番号>`)に入れる。
 2. 作業ツリー: 計画ごとに `git worktree add /home/kken78/GitHub/hino-wt/<id> -b plan-<id> <まとめ用のブランチ>` を作り、
    `ln -s /home/kken78/GitHub/shiga-hino-plans/sources_raw /home/kken78/GitHub/hino-wt/<id>/sources_raw` でつなぐ。
@@ -224,15 +224,18 @@ for f in <OCRが必要なファイルの stem>; do pdftoppm -r 300 -gray -png $d
 数値・固有名詞・事実関係の誤りの疑いや、基準のどれに当たるか決めきれないものも、依頼者に残す。
 どの扱いでも、指摘は記録に残し、43計画が片付いたあとで町へ一式で提供する。
 
-## 外部の利用者(hino-ronten)への連絡
+## 外部の利用者(hino-ronten・hino-context)への連絡
 
 論点ノート(リポジトリ kken78/hino-ronten、2026-10-10 作成)は、計画・議会だより・会議録を横断して計画への言及を台帳にまとめる。
+hino-context(論点ノートの作り直し。2026-11)も、このリポジトリを `inputs.lock.json` で固定したコミットで読むだけで、書き込まない。
+計画のメタデータ(`data/meta/`。PLAN_SCHEMA §13・DESIGN.md ADR-19)は、hino-context が論点に載せる町の資料の並びを決めるのに読む。
+下の事前に知らせる変更は、hino-context にも同じく知らせる(hino-context のリポジトリに書くのではなく、依頼者に知らせる)。
 このリポジトリを読むだけで、書き込まない。読んでいるのは `data/manifest.json`・`data/plans/*.json`・`data/sources_index.tsv`・
 `sources_raw/<id>/` の原典PDF で、読む版は特定のコミットに固定している(2026-10-19 時点は 43edc96)。
 原典の文字 `data/text/`・`data/text_raw/`(PLAN_SCHEMA §10・DESIGN.md ADR-10。2026-10-26 に依頼者が決めた。2026-10-26 に入れた。PR #78)を作ったあとは、
 hino-ronten は計画の文の引用をそれで照らす(計画の JSON の文は平易に書き直したものがあり、引用の照らし先にしない)。
 
-**事前に知らせる変更**(8種類。2026-10-11、依頼者の指定。6 は 2026-10-19、7 は 2026-10-26、8 は 2026-11-09 に追加):
+**事前に知らせる変更**(9種類。2026-10-11、依頼者の指定。6 は 2026-10-19、7 は 2026-10-26、8 は 2026-11-09、9 は 2026-11-30 に追加):
 1. manifest の name(hino-ronten は照合に使う)
 2. 計画の id(変更・追加・削除)
 3. manifest の start・end(periodNote を含む)
@@ -244,8 +247,10 @@ hino-ronten は計画の文の引用をそれで照らす(計画の JSON の文�
    台帳の列(text_method・text_date・text_chars)、改正の前の版の行(file の名前の改め方)
 8. 公共施設等総合管理計画の施設概要の表(PLAN_SCHEMA §12)の id(`kokyo-kanri-202203`)、施設の行の key(`s001`〜)、ファイルの置き場所
    (`data/shisetsu/<id>.json`)
+9. 計画のメタデータ(PLAN_SCHEMA §13)の置き場所(`data/meta/<id>.json`)、欄の名前、関係の種類と策定の経過の種類の語彙(§13.5・§13.7)、
+   台帳の置き場所(`data/audit_log/meta/<id>.tsv`)、照合の一覧(`build/meta/`)の列(2026-11-30 に追加)
 
-これらを含むプルリクエストは、本文に「hino-ronten に影響」と書いて変更点を挙げ、マージの前に依頼者に知らせる。
+これらを含むプルリクエストは、本文に「hino-ronten に影響」(9 は「hino-context・hino-ronten に影響」)と書いて変更点を挙げ、マージの前に依頼者に知らせる。
 
 **済んだら知らせる作業**(hino-ronten の後の工程の材料になる):
 - [x] jisshi(第6次総合計画 実施計画)の主要事業を、事業の単位(programs ブロック。概算事業費を含む)で構造化すること。
@@ -404,6 +409,19 @@ text_method(原典の文字を作った道具。空欄は作っていない行)/
   - OCR の下書き(`data/ocr/`。PLAN_SCHEMA §10.4): いまは作らない。hino-ronten で sogo6 などを引く必要が出たときに依頼者が決める
 
 **作業として残っているもの**
+- [ ] 計画のメタデータ(PLAN_SCHEMA §13・DESIGN.md ADR-19。2026-11-30 に文書と道具を入れた)。材料・束・指示の文は
+  `python3 tools/keikaku_meta.py --zairyo`(リポジトリの外の /home/claude/yomi/meta に作る)、取り込みは `--torikomi <束> <a> <b>`、
+  読み直しの束は `--naoshi`、hino-ronten の別名と版のつながりを入れ直すときは `--hino-ronten /home/kken78/GitHub/hino-ronten`、
+  相手の当て直しは `--ate`、照合の一覧は `--ichiran`。
+  2026-11-30 の状態: 束0〜8 と読み直しの束10〜14(21計画。同じ計画は束10〜14 の読みを使う)を取り込んだ。項目は368(根拠 27、自分の位置 32、
+  関係 138、年月 41、期間 31、前の計画 12、経過 87。法定か任意かの字は0)。計画どうしの関係(関係と前の計画)は150件で、
+  相手を id で指せたものは74件(読み手 54・策定の時点の版 20)、manifest に無い前の期の版に当てたものは13件。総合計画の関連する個別計画(§13.8)は、
+  作業ブランチ keikaku-meta-sogo を取り込み、sogo6.json から写した96項目がある(id で指せたもの 15、系列だけ 23。項目は全部で464)。開催の表の行の名前は、道具が
+  見出しの会議の名前と引用の回の字から作る形にした(§13.7)。残っていること:
+  - 2人の読みが分かれた項目(違いの一覧 /home/claude/yomi/meta/chigai-<束>.tsv。束10〜14 で 133項目。発行者の字の有無だけの違いが多い)を、
+    人が原典で決める(決めた項目は `kihyo: "hito"`)。
+  - 人が確かめる行の選び方(DESIGN.md ADR-19)と、台帳の人の確認。
+  - hino-context・hino-ronten への連絡(事前に知らせる変更の9)。
 - [ ] 公共施設等総合管理計画の施設概要の表(PLAN_SCHEMA §12・DESIGN.md ADR-17。2026-11-09 に文書を入れた)の道具とデータのコミット。
   道具: validate_schema.py の §12 の検証、`tools/shisetsu.py`(検算・読み替えの列・照合表・段1・誤りを入れたコピー)、検収の道具が `data/shisetsu/` も
   読む直し、見本 `data/shisetsu/_shisetsutest.json`、check.yml の行。データ: `data/shisetsu/kokyo-kanri-202203.json`(99行)、台帳のベースライン、
@@ -413,7 +431,7 @@ text_method(原典の文字を作った道具。空欄は作っていない行)/
 - [ ] kodomo と kokyo-kanri の出典 honpen の url が町の掲載ページのままなので、台帳 `data/sources_index.tsv` の本編の PDF の URL に直す
   (koutsu は ADR-9 の作業で直した)。
 - [ ] README の古い記述(定型フロー)を直す。計画数と kodomo の検収状況は、照合の状況の表示(ADR-11 段B)のプルリクエストで直した。
-- [ ] hino-ronten への連絡(「外部の利用者(hino-ronten)への連絡」の節):
+- [ ] hino-ronten への連絡(「外部の利用者(hino-ronten・hino-context)への連絡」の節):
   - sogo6 の施策体系の構造化が済んだら知らせる(jisshi の構造化と検収は issue #1・#2、附表の構造化と検収は issue #4 で知らせ済み)
   - 原典の文字(`data/text/`・`data/text_raw/`)と youho の前の版が入ったこと(PR #78)を知らせる。まだ知らせていない
   - 事業へ直接リンクする仕組み(id とタブ・折りたたみを開く処理)は、hino-ronten で必要と決まったときに別に行う

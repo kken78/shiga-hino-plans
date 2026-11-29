@@ -1,0 +1,174 @@
+{
+ "schema": 1,
+ "id": "kyoryo",
+ "genten": "あり",
+ "files": [
+  {
+   "file": "tyoujumyoukakeikakur6-4.pdf",
+   "yomu": false,
+   "riyu": "文字化け(取り出した文字が読めない)"
+  },
+  {
+   "file": "keikaku.pdf",
+   "yomu": true
+  },
+  {
+   "file": "tenkenkekka202603.pdf",
+   "yomu": false,
+   "riyu": "橋梁点検結果"
+  }
+ ],
+ "zu_yomenai": 4,
+ "keifu": [
+  {
+   "series": "kyoryo",
+   "edition": "",
+   "name": "橋梁長寿命化修繕計画",
+   "start_fy": null,
+   "end_fy": null,
+   "dedokoro": "hino-ronten ref/lineage.tsv 1c34ba0(hino-ronten の依頼者が確定した表)",
+   "mae_han": []
+  }
+ ],
+ "betsumei": [
+  {
+   "go": "橋梁長寿命化修繕計画",
+   "kind": "正式名",
+   "series": "kyoryo",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "日野町橋梁長寿命化修繕計画",
+   "kind": "略称",
+   "series": "kyoryo",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "橋梁長寿命化計画",
+   "kind": "略称",
+   "series": "kyoryo",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  }
+ ],
+ "konkyo": [],
+ "hotei": [],
+ "jiko": [
+  {
+   "shutten": {
+    "file": "keikaku.pdf",
+    "page": 3
+   },
+   "inyo": "したがって、本計画（：日野町橋梁長寿命化修繕計画（第 3 期））は、上記の管理計画に基づき、町道橋梁における定期点検及び修繕の具体的な対応方針を定めたものであり、行動計画に基づいた個別施設計画（長寿命化修繕計画）として位置付ける。",
+   "go": [
+    "行動計画に基づいた個別施設計画（長寿命化修繕計画）"
+   ],
+   "kihyo": "ai2"
+  }
+ ],
+ "kankei": [
+  {
+   "shutten": {
+    "file": "keikaku.pdf",
+    "page": 3
+   },
+   "inyo": "この行動計画を受け、本町ではインフラ毎に個別施設計画を策定しているが、策定する指針・内容に関しては上位計画である「日野町公共施設等総合管理計画」（令和 4 年 3 月改定）（以下、管理計画という）及び「第 6 次日野町総合計画／実施計画（令和 5 年度〜令和 7 年度）」との整合・連携を図っておくことが必要である。",
+   "go": "受",
+   "aite": {
+    "yobikata": "行動計画"
+   },
+   "shurui": "sonota",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "keikaku.pdf",
+    "page": 3
+   },
+   "inyo": "この行動計画を受け、本町ではインフラ毎に個別施設計画を策定しているが、策定する指針・内容に関しては上位計画である「日野町公共施設等総合管理計画」（令和 4 年 3 月改定）（以下、管理計画という）及び「第 6 次日野町総合計画／実施計画（令和 5 年度〜令和 7 年度）」との整合・連携を図っておくことが必要である。",
+   "go": "上位",
+   "muki": "aite",
+   "aite": {
+    "yobikata": "日野町公共施設等総合管理計画",
+    "id": "kokyo-kanri",
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
+   },
+   "shurui": "joui",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "keikaku.pdf",
+    "page": 3
+   },
+   "inyo": "この行動計画を受け、本町ではインフラ毎に個別施設計画を策定しているが、策定する指針・内容に関しては上位計画である「日野町公共施設等総合管理計画」（令和 4 年 3 月改定）（以下、管理計画という）及び「第 6 次日野町総合計画／実施計画（令和 5 年度〜令和 7 年度）」との整合・連携を図っておくことが必要である。",
+   "go": "整合",
+   "aite": {
+    "yobikata": "日野町公共施設等総合管理計画",
+    "id": "kokyo-kanri",
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
+   },
+   "shurui": "seigo",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "keikaku.pdf",
+    "page": 3
+   },
+   "inyo": "この行動計画を受け、本町ではインフラ毎に個別施設計画を策定しているが、策定する指針・内容に関しては上位計画である「日野町公共施設等総合管理計画」（令和 4 年 3 月改定）（以下、管理計画という）及び「第 6 次日野町総合計画／実施計画（令和 5 年度〜令和 7 年度）」との整合・連携を図っておくことが必要である。",
+   "go": "連携",
+   "aite": {
+    "yobikata": "日野町公共施設等総合管理計画",
+    "id": "kokyo-kanri",
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
+   },
+   "shurui": "renkei",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "keikaku.pdf",
+    "page": 3
+   },
+   "inyo": "したがって、本計画（：日野町橋梁長寿命化修繕計画（第 3 期））は、上記の管理計画に基づき、町道橋梁における定期点検及び修繕の具体的な対応方針を定めたものであり、行動計画に基づいた個別施設計画（長寿命化修繕計画）として位置付ける。",
+   "go": "基づ",
+   "aite": {
+    "yobikata": "行動計画"
+   },
+   "shurui": "motozuku",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "keikaku.pdf",
+    "page": 37
+   },
+   "inyo": "さらに、上位計画（第 6 次日野町総合計画）での計画期間も 5 年単位での設定を基本としていることからも、且つメンテナンスサイクルに合わせた 5 年単位で検討対象期間を設定する。",
+   "go": "上位",
+   "muki": "aite",
+   "aite": {
+    "yobikata": "第 6 次日野町総合計画",
+    "id": "sogo6",
+    "ate": {
+     "dan": "yomite"
+    }
+   },
+   "shurui": "joui",
+   "kihyo": "ai2"
+  }
+ ],
+ "sakutei": [],
+ "kikan": [],
+ "zengo": [],
+ "keika": [],
+ "sogo": []
+}

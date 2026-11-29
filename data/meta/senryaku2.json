@@ -1,0 +1,189 @@
+{
+ "schema": 1,
+ "id": "senryaku2",
+ "genten": "あり",
+ "files": [
+  {
+   "file": "honpen.pdf",
+   "yomu": true
+  },
+  {
+   "file": "r6-3taisyouhyou.pdf",
+   "yomu": false,
+   "riyu": "新旧対照表"
+  },
+  {
+   "file": "sougousenryaku2_r4-12ver.pdf",
+   "yomu": false,
+   "riyu": "前の版(改訂前)"
+  },
+  {
+   "file": "x1.pdf",
+   "yomu": false,
+   "riyu": "前の版(改訂前)"
+  }
+ ],
+ "zu_yomenai": 1,
+ "keifu": [
+  {
+   "series": "senryaku",
+   "edition": "2",
+   "name": "第2期 くらし安心ひとづくり総合戦略",
+   "start_fy": 2021,
+   "end_fy": 2026,
+   "dedokoro": "hino-ronten ref/lineage.tsv 1c34ba0(hino-ronten の依頼者が確定した表)",
+   "mae_han": [
+    {
+     "edition": "1",
+     "name": "第1期「日野町くらし安心ひとづくり総合戦略」",
+     "start_fy": 2015,
+     "end_fy": 2020,
+     "source": "senryaku2/honpen.pdf p.3"
+    }
+   ]
+  }
+ ],
+ "betsumei": [
+  {
+   "go": "くらし安心ひとづくり総合戦略",
+   "kind": "正式名",
+   "series": "senryaku",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "日野町くらし安心ひとづくり総合戦略",
+   "kind": "正式名",
+   "series": "senryaku",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "くらし安心人づくり総合戦略",
+   "kind": "略称",
+   "series": "senryaku",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "日野町くらし安心人づくり総合戦略",
+   "kind": "略称",
+   "series": "senryaku",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "総合戦略",
+   "kind": "略称",
+   "series": "senryaku",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  }
+ ],
+ "konkyo": [
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 8
+   },
+   "inyo": "本戦略は、まち・ひと・しごと創生法第１０条に基づき、国の総合戦略等の方向性を踏まえ、策定するものです。",
+   "horei": "まち・ひと・しごと創生法",
+   "jo": "第１０条",
+   "kihyo": "ai2"
+  }
+ ],
+ "hotei": [],
+ "jiko": [],
+ "kankei": [
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 8
+   },
+   "inyo": "本戦略は、まち・ひと・しごと創生法第１０条に基づき、国の総合戦略等の方向性を踏まえ、策定するものです。",
+   "go": "踏まえ",
+   "aite": {
+    "yobikata": "国の総合戦略",
+    "hakko": "国"
+   },
+   "shurui": "fumaeru",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 8
+   },
+   "inyo": "３．総合戦略の位置づけ（第６次日野町総合計画との関連）",
+   "go": "関連",
+   "aite": {
+    "yobikata": "第６次日野町総合計画",
+    "id": "sogo6",
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
+   },
+   "shurui": "kanren",
+   "kihyo": "ai2"
+  }
+ ],
+ "sakutei": [
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 1
+   },
+   "inyo": "令和３（2021）年３月",
+   "shu": "",
+   "ji": "令和３（2021）年３月",
+   "ym": "2021-03",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 1
+   },
+   "inyo": "令和６(202４)年３月改訂",
+   "shu": "改訂",
+   "ji": "令和６(202４)年３月",
+   "ym": "2024-03",
+   "kihyo": "ai2"
+  }
+ ],
+ "kikan": [
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 8
+   },
+   "inyo": "令和３年度から５年間の計画とします。",
+   "ji": "令和３年度から５年間",
+   "tani": "年度",
+   "start": 2021,
+   "end": null,
+   "kihyo": "ai2"
+  }
+ ],
+ "zengo": [
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 3
+   },
+   "inyo": "そのことにより、日野町では、平成 27 年 10 月に５年間の目標や施策の基本的方向等をまとめた、第１期「日野町くらし安心ひとづくり総合戦略」（平成 27 年度から令和元年度まで）を策定しました。",
+   "mae_tsugi": "mae",
+   "aite": {
+    "yobikata": "日野町くらし安心ひとづくり総合戦略",
+    "hakko": "町",
+    "ate": {
+     "dan": "ki",
+     "series": "senryaku",
+     "kijun": "2024-03",
+     "aite_kikan": "2015-2020",
+     "riyu": "自分の計画期間より前に始まる版のうち、いちばん新しい版",
+     "lin": "senryaku/1"
+    }
+   },
+   "kihyo": "ai2"
+  }
+ ],
+ "keika": [],
+ "sogo": []
+}

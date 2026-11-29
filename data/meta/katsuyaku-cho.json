@@ -1,0 +1,94 @@
+{
+ "schema": 1,
+ "id": "katsuyaku-cho",
+ "genten": "あり",
+ "files": [
+  {
+   "file": "honpen.pdf",
+   "yomu": true
+  }
+ ],
+ "zu_yomenai": 0,
+ "keifu": [
+  {
+   "series": "katsuyaku-cho",
+   "edition": "",
+   "name": "障がい者活躍推進計画（町長部局）",
+   "start_fy": 2026,
+   "end_fy": 2028,
+   "dedokoro": "hino-ronten ref/lineage.tsv 1c34ba0(hino-ronten の依頼者が確定した表)",
+   "mae_han": []
+  }
+ ],
+ "betsumei": [
+  {
+   "go": "障がい者活躍推進計画(町長部局)",
+   "kind": "正式名",
+   "series": "katsuyaku-cho",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "日野町障がい者活躍推進計画(町長部局)",
+   "kind": "略称",
+   "series": "katsuyaku-cho",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  }
+ ],
+ "konkyo": [
+  {
+   "horei": "障害者雇用促進法",
+   "jo": "第７条の３第１項",
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 2
+   },
+   "inyo": "本町では、障害者雇用促進法第７条の３第１項の規定に基づき「日野町障がい者活躍推進計画」を令和２年３月に策定し、障がい者の活躍推進に向けた取組を実施してきました。",
+   "kihyo": "ai2"
+  }
+ ],
+ "hotei": [],
+ "jiko": [
+  {
+   "go": [
+    "第３期の計画"
+   ],
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 2
+   },
+   "inyo": "前回の計画期間が令和５年４月１日から令和８年３月３１日までであることから、本計画は、第３期の計画となります。",
+   "kihyo": "ai2"
+  }
+ ],
+ "kankei": [],
+ "sakutei": [
+  {
+   "shu": "",
+   "ji": "令和８年３月",
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 1
+   },
+   "inyo": "令和８年３月",
+   "ym": "2026-03",
+   "kihyo": "ai2"
+  }
+ ],
+ "kikan": [
+  {
+   "ji": "令和８年４月１日から令和１１年３月３１日までの３年間",
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 3
+   },
+   "inyo": "令和８年４月１日から令和１１年３月３１日までの３年間を計画期間とします。",
+   "tani": "年月日",
+   "start": "2026-04-01",
+   "end": "2029-03-31",
+   "kihyo": "ai2"
+  }
+ ],
+ "zengo": [],
+ "keika": [],
+ "sogo": []
+}

@@ -1,0 +1,649 @@
+{
+ "schema": 1,
+ "id": "bunkazai",
+ "genten": "あり",
+ "files": [
+  {
+   "file": "honpen-01.pdf",
+   "yomu": true
+  },
+  {
+   "file": "honpen-02.pdf",
+   "yomu": true
+  },
+  {
+   "file": "honpen-03.pdf",
+   "yomu": true
+  },
+  {
+   "file": "honpen-04.pdf",
+   "yomu": true
+  },
+  {
+   "file": "honpen-05.pdf",
+   "yomu": true
+  },
+  {
+   "file": "honpen-06.pdf",
+   "yomu": true
+  },
+  {
+   "file": "honpen-07.pdf",
+   "yomu": true
+  },
+  {
+   "file": "honpen-08.pdf",
+   "yomu": true
+  },
+  {
+   "file": "honpen-09.pdf",
+   "yomu": true
+  },
+  {
+   "file": "honpen-10.pdf",
+   "yomu": true
+  },
+  {
+   "file": "shiryo.pdf",
+   "yomu": true
+  },
+  {
+   "file": "hino-bunkazaikeikaku_ppt.pdf",
+   "yomu": false,
+   "riyu": "報道発表資料"
+  }
+ ],
+ "zu_yomenai": 1,
+ "keifu": [
+  {
+   "series": "bunkazai",
+   "edition": "",
+   "name": "日野町文化財保存活用地域計画",
+   "start_fy": 2025,
+   "end_fy": 2034,
+   "dedokoro": "hino-ronten ref/lineage.tsv 1c34ba0(hino-ronten の依頼者が確定した表)",
+   "mae_han": []
+  }
+ ],
+ "betsumei": [
+  {
+   "go": "日野町文化財保存活用地域計画",
+   "kind": "正式名",
+   "series": "bunkazai",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "文化財保存活用地域計画",
+   "kind": "略称",
+   "series": "bunkazai",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "保存活用地域計画",
+   "kind": "略称",
+   "series": "bunkazai",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "文化財保護活用地域計画",
+   "kind": "略称",
+   "series": "bunkazai",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "文化財地域計画",
+   "kind": "略称",
+   "series": "bunkazai",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "文化財保存活動地域計画",
+   "kind": "略称",
+   "series": "bunkazai",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  }
+ ],
+ "konkyo": [
+  {
+   "shutten": {
+    "file": "honpen-02.pdf",
+    "page": 4
+   },
+   "inyo": "文化財保存活用地域計画は、文化財保護法（昭和 25 年法律第 214 号）（以下、法）第 183条の３に基づき作成する「市町村の区域における文化財の保存及び活用に関する総合的な計画」です。",
+   "horei": "文化財保護法",
+   "jo": "第 183条の３",
+   "hojo_na": "市町村の区域における文化財の保存及び活用に関する総合的な計画",
+   "kihyo": "ai2"
+  }
+ ],
+ "hotei": [],
+ "jiko": [
+  {
+   "shutten": {
+    "file": "honpen-02.pdf",
+    "page": 3
+   },
+   "inyo": "以上のような文化財を取り巻く環境と課題をふまえ、第６次日野町総合計画に示す町の将来像である「時代の変化に対応し だれもが輝き ともに創つくるまち“日野”」の実現に向けて、地域・行政・専門家等の多様な主体の連携のもと、当町における文化財の保存・活用を総合的、計画的に推進するための指針かつ行動計画として、「日野町文化財保存活用地域計画」を作成します。",
+   "go": [
+    "計画的に推進するための指針かつ行動計画"
+   ],
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen-02.pdf",
+    "page": 4
+   },
+   "inyo": "当該市町村における文化財の保存・活用に関するマスタープラン（基本計画）かつアクションプラン（行動計画）として法第 183 条の３第２項各号に示す以下の事項等について定めるものです。",
+   "go": [
+    "当該市町村における文化財の保存・活用に関するマスタープラン（基本計画）かつアクションプラン（行動計画）"
+   ],
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen-02.pdf",
+    "page": 5
+   },
+   "inyo": "「日野町文化財保存活用地域計画（以下、本計画）」は、前項に記述する法や国の指針のもと、当町の最上位計画である「第６次日野町総合計画」との整合を図った、当町の文化財行政に係る総合的かつ最上位の計画として位置付けます。",
+   "go": [
+    "当町の文化財行政に係る総合的かつ最上位の計画"
+   ],
+   "kihyo": "ai2"
+  }
+ ],
+ "kankei": [
+  {
+   "shutten": {
+    "file": "honpen-02.pdf",
+    "page": 5
+   },
+   "inyo": "「日野町文化財保存活用地域計画（以下、本計画）」は、前項に記述する法や国の指針のもと、当町の最上位計画である「第６次日野町総合計画」との整合を図った、当町の文化財行政に係る総合的かつ最上位の計画として位置付けます。",
+   "go": "最上位",
+   "aite": {
+    "yobikata": "第６次日野町総合計画",
+    "id": "sogo6",
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
+   },
+   "shurui": "saijoui",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen-02.pdf",
+    "page": 5
+   },
+   "inyo": "「日野町文化財保存活用地域計画（以下、本計画）」は、前項に記述する法や国の指針のもと、当町の最上位計画である「第６次日野町総合計画」との整合を図った、当町の文化財行政に係る総合的かつ最上位の計画として位置付けます。",
+   "go": "整合",
+   "aite": {
+    "yobikata": "第６次日野町総合計画",
+    "id": "sogo6",
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
+   },
+   "shurui": "seigo",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen-02.pdf",
+    "page": 5
+   },
+   "inyo": "また、滋賀県文化財保存活用大綱を勘案しつつ、当町の文化財の保存・活用に関係する町の総合政策をはじめとした、教育・文化・福祉・土地利用・基盤整備・空き家対策・産業・観光・防災・自治・まちづくりなど、様々な分野に係る個別計画や施策、事業等との整合、連携、調整を図ります。",
+   "go": "勘案",
+   "aite": {
+    "yobikata": "滋賀県文化財保存活用大綱",
+    "hakko": "県"
+   },
+   "shurui": "kanan",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen-02.pdf",
+    "page": 5
+   },
+   "inyo": "さらには、昭和 33（1958）年に町民の意見公募により制定され、当町のまちづくりの規範となっている「日野町町民憲章」を尊重して取り組みます。",
+   "go": "尊重",
+   "aite": {
+    "yobikata": "日野町町民憲章",
+    "hakko": "町"
+   },
+   "shurui": "sonota",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen-02.pdf",
+    "page": 6
+   },
+   "inyo": "①第６次日野町総合計画",
+   "go": "上位",
+   "muki": "aite",
+   "midashi": {
+    "page": 6,
+    "inyo": "２）上位計画"
+   },
+   "aite": {
+    "yobikata": "第６次日野町総合計画",
+    "id": "sogo6",
+    "ate": {
+     "dan": "yomite"
+    }
+   },
+   "shurui": "joui",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen-02.pdf",
+    "page": 7
+   },
+   "inyo": "②第３期 日野町教育振興基本計画",
+   "go": "上位",
+   "muki": "aite",
+   "midashi": {
+    "page": 6,
+    "inyo": "２）上位計画"
+   },
+   "aite": {
+    "yobikata": "第３期 日野町教育振興基本計画",
+    "id": "kyoiku3",
+    "ate": {
+     "dan": "yomite"
+    }
+   },
+   "shurui": "joui",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen-02.pdf",
+    "page": 7
+   },
+   "inyo": "①日野町くらし安心ひとづくり総合戦略（第２期）",
+   "go": "関連",
+   "midashi": {
+    "page": 7,
+    "inyo": "３）関連計画"
+   },
+   "aite": {
+    "yobikata": "日野町くらし安心ひとづくり総合戦略（第２期）",
+    "id": "senryaku2",
+    "ate": {
+     "dan": "yomite"
+    }
+   },
+   "shurui": "kanren",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen-02.pdf",
+    "page": 8
+   },
+   "inyo": "②日野町都市計画マスタープラン",
+   "go": "関連",
+   "midashi": {
+    "page": 7,
+    "inyo": "３）関連計画"
+   },
+   "aite": {
+    "yobikata": "日野町都市計画マスタープラン",
+    "id": "toshimaster",
+    "ate": {
+     "dan": "yomite"
+    }
+   },
+   "shurui": "kanren",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen-02.pdf",
+    "page": 8
+   },
+   "inyo": "③日野町空家等対策計画",
+   "go": "関連",
+   "midashi": {
+    "page": 7,
+    "inyo": "３）関連計画"
+   },
+   "aite": {
+    "yobikata": "日野町空家等対策計画"
+   },
+   "shurui": "kanren",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen-02.pdf",
+    "page": 10
+   },
+   "inyo": "また、当町の最上位の計画である第６次日野町総合計画の目標年度である令和12（2030）年度には、次期総合計画の策定に合わせて中間見直しを実施することとし、次期総合計画の基本構想等との整合や本計画での取組を次期総合計画へ反映します。",
+   "go": "最上位",
+   "aite": {
+    "yobikata": "第６次日野町総合計画",
+    "id": "sogo6",
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
+   },
+   "shurui": "saijoui",
+   "kihyo": "ai2"
+  }
+ ],
+ "sakutei": [
+  {
+   "shutten": {
+    "file": "honpen-01.pdf",
+    "page": 1
+   },
+   "inyo": "令和６年 12 月",
+   "shu": "",
+   "ji": "令和６年 12 月",
+   "ym": "2024-12",
+   "kihyo": "ai2"
+  }
+ ],
+ "kikan": [
+  {
+   "shutten": {
+    "file": "honpen-02.pdf",
+    "page": 10
+   },
+   "inyo": "本計画の計画期間は、令和７（2025）年度から令和 16（2034）年度までの 10 年間とします。",
+   "ji": "令和７（2025）年度から令和 16（2034）年度までの 10 年間",
+   "tani": "年度",
+   "start": 2025,
+   "end": 2034,
+   "kihyo": "ai2"
+  }
+ ],
+ "zengo": [],
+ "keika": [
+  {
+   "shutten": {
+    "file": "honpen-02.pdf",
+    "page": 12
+   },
+   "inyo": "本計画を作成するにあたり、文化財保護法第 183 条の９に基づき、学識経験者や歴史文化にかかわる団体、行政（県・町）からなる「日野町文化財保存活用地域計画策定協議会（以下、協議会）」を組織し、令和４（2022）年８月 22 日の第１回協議会以降、計７回の会議を開催しました。",
+   "na": "日野町文化財保存活用地域計画策定協議会",
+   "jiki_ji": "",
+   "shurui": "kaigi",
+   "jiki": "",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen-02.pdf",
+    "page": 12
+   },
+   "inyo": "あわせて、２回にわたって日野町文化財保護審議会から意見を聴取し、計画へ反映しました。",
+   "na": "日野町文化財保護審議会",
+   "jiki_ji": "",
+   "shurui": "kaigi",
+   "jiki": "",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen-02.pdf",
+    "page": 12
+   },
+   "inyo": "また、令和４年度から６年度にかけて、アンケート調査やワークショップ、意見交換会、パブリックコメントを実施し、町民・関係団体等から意見を聴取し、計画へ反映しました。",
+   "na": "アンケート調査",
+   "jiki_ji": "令和４年度から６年度",
+   "shurui": "chosa",
+   "jiki": "2022/2024",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen-02.pdf",
+    "page": 12
+   },
+   "inyo": "また、令和４年度から６年度にかけて、アンケート調査やワークショップ、意見交換会、パブリックコメントを実施し、町民・関係団体等から意見を聴取し、計画へ反映しました。",
+   "na": "ワークショップ",
+   "jiki_ji": "令和４年度から６年度",
+   "shurui": "ws",
+   "jiki": "2022/2024",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen-02.pdf",
+    "page": 12
+   },
+   "inyo": "また、令和４年度から６年度にかけて、アンケート調査やワークショップ、意見交換会、パブリックコメントを実施し、町民・関係団体等から意見を聴取し、計画へ反映しました。",
+   "na": "意見交換会",
+   "jiki_ji": "令和４年度から６年度",
+   "shurui": "ws",
+   "jiki": "2022/2024",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen-02.pdf",
+    "page": 12
+   },
+   "inyo": "また、令和４年度から６年度にかけて、アンケート調査やワークショップ、意見交換会、パブリックコメントを実施し、町民・関係団体等から意見を聴取し、計画へ反映しました。",
+   "na": "パブリックコメント",
+   "jiki_ji": "令和４年度から６年度",
+   "shurui": "ikenboshu",
+   "jiki": "2022/2024",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen-02.pdf",
+    "page": 12
+   },
+   "inyo": "このほか、地域計画作成にあたり、分野横断的に事業や取組を推進するため、庁内の関係課との協議及び調整の場として「日野町文化財保存活用地域計画連絡調整会議」を組織し、調整会議を実施しました。",
+   "na": "日野町文化財保存活用地域計画連絡調整会議",
+   "jiki_ji": "",
+   "shurui": "kaigi",
+   "jiki": "",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen-02.pdf",
+    "page": 13
+   },
+   "inyo": "2022.8.22◆日野町文化財保存活用地域計画策定協議会（第１回）",
+   "na": "日野町文化財保存活用地域計画策定協議会（第１回）",
+   "jiki_ji": "2022.8.22",
+   "shurui": "kaigi",
+   "jiki": "2022-08-22",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen-02.pdf",
+    "page": 13
+   },
+   "inyo": "2022.12.19◆日野町文化財保存活用地域計画策定協議会（第２回）",
+   "na": "日野町文化財保存活用地域計画策定協議会（第２回）",
+   "jiki_ji": "2022.12.19",
+   "shurui": "kaigi",
+   "jiki": "2022-12-19",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen-02.pdf",
+    "page": 13
+   },
+   "inyo": "2023.1.14日野の“たから”大発掘!!ワークショップ",
+   "na": "日野の“たから”大発掘!!ワークショップ",
+   "jiki_ji": "2023.1.14",
+   "shurui": "ws",
+   "jiki": "2023-01-14",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen-02.pdf",
+    "page": 13
+   },
+   "inyo": "2023.2.12日野町文化財保存活用地域計画 講演会",
+   "na": "日野町文化財保存活用地域計画 講演会",
+   "jiki_ji": "2023.2.12",
+   "shurui": "ws",
+   "jiki": "2023-02-12",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen-02.pdf",
+    "page": 13
+   },
+   "inyo": "2023.5.20～7.1日野の“たから”大発掘!!ワークショップ",
+   "na": "日野の“たから”大発掘!!ワークショップ",
+   "jiki_ji": "2023.5.20～7.1",
+   "shurui": "ws",
+   "jiki": "2023-05-20/2023-07-01",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen-02.pdf",
+    "page": 13
+   },
+   "inyo": "2023.6.5◆日野町文化財保存活用地域計画策定協議会（第３回）",
+   "na": "日野町文化財保存活用地域計画策定協議会（第３回）",
+   "jiki_ji": "2023.6.5",
+   "shurui": "kaigi",
+   "jiki": "2023-06-05",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen-02.pdf",
+    "page": 13
+   },
+   "inyo": "2023.7.23 関係団体意見交換会",
+   "na": "関係団体意見交換会",
+   "jiki_ji": "2023.7.23",
+   "shurui": "ws",
+   "jiki": "2023-07-23",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen-02.pdf",
+    "page": 13
+   },
+   "inyo": "2023.10.16◆日野町文化財保存活用地域計画策定協議会（第４回）",
+   "na": "日野町文化財保存活用地域計画策定協議会（第４回）",
+   "jiki_ji": "2023.10.16",
+   "shurui": "kaigi",
+   "jiki": "2023-10-16",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen-02.pdf",
+    "page": 13
+   },
+   "inyo": "2023.12.18 令和５年度 日野町文化財保護審議会",
+   "na": "日野町文化財保護審議会",
+   "jiki_ji": "2023.12.18",
+   "shurui": "kaigi",
+   "jiki": "2023-12-18",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen-02.pdf",
+    "page": 13
+   },
+   "inyo": "2024.1.29◆日野町文化財保存活用地域計画策定協議会（第５回）",
+   "na": "日野町文化財保存活用地域計画策定協議会（第５回）",
+   "jiki_ji": "2024.1.29",
+   "shurui": "kaigi",
+   "jiki": "2024-01-29",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen-02.pdf",
+    "page": 13
+   },
+   "inyo": "2024.3.19◆日野町文化財保存活用地域計画策定協議会（第６回）",
+   "na": "日野町文化財保存活用地域計画策定協議会（第６回）",
+   "jiki_ji": "2024.3.19",
+   "shurui": "kaigi",
+   "jiki": "2024-03-19",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen-02.pdf",
+    "page": 13
+   },
+   "inyo": "2024.5.24～6.14日野町文化財保存活用地域計画パブリックコメント",
+   "na": "日野町文化財保存活用地域計画パブリックコメント",
+   "jiki_ji": "2024.5.24～6.14",
+   "shurui": "ikenboshu",
+   "jiki": "2024-05-24/2024-06-14",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen-02.pdf",
+    "page": 13
+   },
+   "inyo": "2024.6.26◆日野町文化財保存活用地域計画策定協議会（第７回）",
+   "na": "日野町文化財保存活用地域計画策定協議会（第７回）",
+   "jiki_ji": "2024.6.26",
+   "shurui": "kaigi",
+   "jiki": "2024-06-26",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen-02.pdf",
+    "page": 13
+   },
+   "inyo": "2024.8.2 令和６年度 日野町文化財保護審議会",
+   "na": "日野町文化財保護審議会",
+   "jiki_ji": "2024.8.2",
+   "shurui": "kaigi",
+   "jiki": "2024-08-02",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen-02.pdf",
+    "page": 13
+   },
+   "inyo": "2022.11.1～12.31アンケート調査、ヒアリング調査",
+   "na": "アンケート調査",
+   "jiki_ji": "2022.11.1～12.31",
+   "shurui": "chosa",
+   "jiki": "2022-11-01/2022-12-31",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen-02.pdf",
+    "page": 13
+   },
+   "inyo": "2022.11.1～12.31アンケート調査、ヒアリング調査",
+   "na": "ヒアリング調査",
+   "jiki_ji": "2022.11.1～12.31",
+   "shurui": "chosa",
+   "jiki": "2022-11-01/2022-12-31",
+   "kihyo": "ai2"
+  }
+ ],
+ "sogo": []
+}

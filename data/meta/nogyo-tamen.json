@@ -1,0 +1,80 @@
+{
+ "schema": 1,
+ "id": "nogyo-tamen",
+ "genten": "あり",
+ "files": [
+  {
+   "file": "honpen.pdf",
+   "yomu": true
+  },
+  {
+   "file": "bessikuikizu1gou3gou.pdf",
+   "yomu": false,
+   "riyu": "別紙(区域図)"
+  },
+  {
+   "file": "bessikuikizu2gou.pdf",
+   "yomu": false,
+   "riyu": "別紙(区域図)"
+  },
+  {
+   "file": "marugoto-r5.pdf",
+   "yomu": false,
+   "riyu": "年度ごとの計画の概要"
+  },
+  {
+   "file": "marugoto-r6.pdf",
+   "yomu": false,
+   "riyu": "年度ごとの計画の概要"
+  },
+  {
+   "file": "marugoto-r7.pdf",
+   "yomu": false,
+   "riyu": "年度ごとの計画の概要"
+  },
+  {
+   "file": "marugoto-r8.pdf",
+   "yomu": false,
+   "riyu": "年度ごとの計画の概要"
+  },
+  {
+   "file": "x2-r7.pdf",
+   "yomu": false,
+   "riyu": "年度ごとの計画の概要"
+  },
+  {
+   "file": "x3-r7.pdf",
+   "yomu": false,
+   "riyu": "年度ごとの計画の概要"
+  }
+ ],
+ "zu_yomenai": 0,
+ "keifu": [
+  {
+   "series": "nogyo-tamen",
+   "edition": "",
+   "name": "農業の有する多面的機能の発揮の促進に関する計画",
+   "start_fy": null,
+   "end_fy": null,
+   "dedokoro": "hino-ronten ref/lineage.tsv 1c34ba0(hino-ronten の依頼者が確定した表)",
+   "mae_han": []
+  }
+ ],
+ "betsumei": [
+  {
+   "go": "農業の有する多面的機能の発揮の促進に関する計画",
+   "kind": "正式名",
+   "series": "nogyo-tamen",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  }
+ ],
+ "konkyo": [],
+ "hotei": [],
+ "jiko": [],
+ "kankei": [],
+ "sakutei": [],
+ "kikan": [],
+ "zengo": [],
+ "keika": [],
+ "sogo": []
+}

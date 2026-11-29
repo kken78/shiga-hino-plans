@@ -3,6 +3,7 @@
 """validate_schema.py — data/plans/<id>.json のスキーマ検証。
 data/fuhyo/<id>.json(当初予算の附表)は PLAN_SCHEMA §9 で検証する。
 data/shisetsu/<id>.json(公共施設等総合管理計画の施設概要の表)は PLAN_SCHEMA §12 で検証する(tools/shisetsu.py の validate)。
+data/meta/<id>.json(計画のメタデータ)は PLAN_SCHEMA §13 で検証する(tools/keikaku_meta.py の validate)。
 
 PLAN_SCHEMA.md v1 の規則を機械的に強制する。規則を緩めたくなったら
 先に PLAN_SCHEMA.md を改定すること(CLAUDE.md「やってはいけないこと」)。
@@ -10,6 +11,7 @@ PLAN_SCHEMA.md v1 の規則を機械的に強制する。規則を緩めたく�
 使い方: python3 tools/validate_schema.py data/plans/<id>.json [...]
         python3 tools/validate_schema.py data/fuhyo/<id>.json [...]
         python3 tools/validate_schema.py data/shisetsu/<id>.json [...]
+        python3 tools/validate_schema.py data/meta/<id>.json [...]
 終了コード: 0=OK / 1=エラーあり
 """
 import json
@@ -357,6 +359,8 @@ def validate(path):
         return validate_fuhyo(rep, path, d)   # 当初予算の附表(PLAN_SCHEMA §9)
     if Path(path).resolve().parent.name == "shisetsu":
         return validate_shisetsu(rep, path, d)   # 施設概要の表(PLAN_SCHEMA §12)
+    if Path(path).resolve().parent.name == "meta":
+        return validate_meta(rep, path, d)   # 計画のメタデータ(PLAN_SCHEMA §13)
 
     # トップレベル
     if d.get("schema_version") != SCHEMA_VERSION:
@@ -595,6 +599,21 @@ def validate_shisetsu(rep, path, d):
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     import shisetsu  # noqa: E402
     for where, msg in shisetsu.validate(d, path):
+        rep.err(where, msg)
+    return rep
+
+
+def validate_meta(rep, path, d):
+    """計画のメタデータ data/meta/<id>.json の検証(PLAN_SCHEMA §13.4)。台帳との対応(§13.9)も確かめる。"""
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import keikaku_meta  # noqa: E402
+    if Path(path).stem == "_metatest":
+        # 見本は原典が無い。道具が作った字(mihon_context)を原典の文字として照らす
+        errs = keikaku_meta.validate(d, path, *keikaku_meta.mihon_context())
+    else:
+        errs = keikaku_meta.validate(d, path)
+        errs += [("$", m) for m in keikaku_meta.check_ledger(d.get("id"), d)]
+    for where, msg in errs:
         rep.err(where, msg)
     return rep
 

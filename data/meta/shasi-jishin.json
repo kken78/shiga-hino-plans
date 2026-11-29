@@ -1,0 +1,83 @@
+{
+ "schema": 1,
+ "id": "shasi-jishin",
+ "genten": "あり",
+ "files": [
+  {
+   "file": "x0000598658.pdf",
+   "yomu": true
+  },
+  {
+   "file": "seibikeikaku4.pdf",
+   "yomu": false,
+   "riyu": "前の計画"
+  },
+  {
+   "file": "seibi3.pdf",
+   "yomu": false,
+   "riyu": "前の計画"
+  },
+  {
+   "file": "zigo723.pdf",
+   "yomu": false,
+   "riyu": "前の計画の事後評価書"
+  }
+ ],
+ "zu_yomenai": 0,
+ "keifu": [
+  {
+   "series": "shasi-jishin",
+   "edition": "",
+   "name": "社会資本総合整備計画（地震災害に強い住まい・まちづくり）",
+   "start_fy": 2021,
+   "end_fy": 2025,
+   "dedokoro": "hino-ronten ref/lineage.tsv 1c34ba0(hino-ronten の依頼者が確定した表)",
+   "mae_han": []
+  }
+ ],
+ "betsumei": [
+  {
+   "go": "社会資本総合整備計画(地震災害に強い住まい・まちづくり)",
+   "kind": "正式名",
+   "series": "shasi-jishin",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  }
+ ],
+ "konkyo": [],
+ "hotei": [],
+ "jiko": [],
+ "kankei": [
+  {
+   "go": "沿",
+   "aite": {
+    "yobikata": "滋賀県既存建築物耐震改修促進計画",
+    "hakko": "県"
+   },
+   "shutten": {
+    "file": "x0000598658.pdf",
+    "page": 1
+   },
+   "inyo": "２）滋賀県既存建築物耐震改修促進計画を策定し、その計画に沿った目標となっている。",
+   "shurui": "sonota",
+   "kihyo": "ai2"
+  }
+ ],
+ "sakutei": [],
+ "kikan": [
+  {
+   "shutten": {
+    "file": "x0000598658.pdf",
+    "page": 2
+   },
+   "inyo": "計画の期間 令和０３年度 〜 令和０７年度 (5年間)",
+   "ji": "令和０３年度 〜 令和０７年度 (5年間)",
+   "tani": "年度",
+   "start": 2021,
+   "end": 2025,
+   "kihyo": "ai2"
+  }
+ ],
+ "zengo": [],
+ "keika": [],
+ "sogo": []
+}

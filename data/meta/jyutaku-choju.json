@@ -1,0 +1,251 @@
+{
+ "schema": 1,
+ "id": "jyutaku-choju",
+ "genten": "あり",
+ "files": [
+  {
+   "file": "gaiyo.pdf",
+   "yomu": false,
+   "riyu": "概要版"
+  },
+  {
+   "file": "honpen.pdf",
+   "yomu": true
+  }
+ ],
+ "zu_yomenai": 6,
+ "keifu": [
+  {
+   "series": "jyutaku-choju",
+   "edition": "",
+   "name": "町営住宅長寿命化計画",
+   "start_fy": 2023,
+   "end_fy": 2032,
+   "dedokoro": "hino-ronten ref/lineage.tsv 1c34ba0(hino-ronten の依頼者が確定した表)",
+   "mae_han": []
+  }
+ ],
+ "betsumei": [
+  {
+   "go": "町営住宅長寿命化計画",
+   "kind": "正式名",
+   "series": "jyutaku-choju",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "日野町町営住宅長寿命化計画",
+   "kind": "略称",
+   "series": "jyutaku-choju",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  }
+ ],
+ "konkyo": [],
+ "hotei": [],
+ "jiko": [],
+ "kankei": [
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 5
+   },
+   "inyo": "国の「住生活基本計画(全国計画)」「公営住宅等長寿命化計画策定指針」、滋賀県の「滋賀県住生活基本計画」、本町の「第 6 次日野町総合計画」「日野町住生活基本計画」等に基づき「日野町町営住宅長寿命化計画」を改定するものです。",
+   "go": "基づ",
+   "aite": {
+    "yobikata": "住生活基本計画(全国計画)",
+    "hakko": "国"
+   },
+   "shurui": "motozuku",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 5
+   },
+   "inyo": "国の「住生活基本計画(全国計画)」「公営住宅等長寿命化計画策定指針」、滋賀県の「滋賀県住生活基本計画」、本町の「第 6 次日野町総合計画」「日野町住生活基本計画」等に基づき「日野町町営住宅長寿命化計画」を改定するものです。",
+   "go": "基づ",
+   "aite": {
+    "yobikata": "公営住宅等長寿命化計画策定指針",
+    "hakko": "国"
+   },
+   "shurui": "motozuku",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 5
+   },
+   "inyo": "国の「住生活基本計画(全国計画)」「公営住宅等長寿命化計画策定指針」、滋賀県の「滋賀県住生活基本計画」、本町の「第 6 次日野町総合計画」「日野町住生活基本計画」等に基づき「日野町町営住宅長寿命化計画」を改定するものです。",
+   "go": "基づ",
+   "aite": {
+    "yobikata": "滋賀県住生活基本計画",
+    "hakko": "県"
+   },
+   "shurui": "motozuku",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 5
+   },
+   "inyo": "国の「住生活基本計画(全国計画)」「公営住宅等長寿命化計画策定指針」、滋賀県の「滋賀県住生活基本計画」、本町の「第 6 次日野町総合計画」「日野町住生活基本計画」等に基づき「日野町町営住宅長寿命化計画」を改定するものです。",
+   "go": "基づ",
+   "aite": {
+    "yobikata": "第 6 次日野町総合計画",
+    "id": "sogo6",
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
+   },
+   "shurui": "motozuku",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 5
+   },
+   "inyo": "国の「住生活基本計画(全国計画)」「公営住宅等長寿命化計画策定指針」、滋賀県の「滋賀県住生活基本計画」、本町の「第 6 次日野町総合計画」「日野町住生活基本計画」等に基づき「日野町町営住宅長寿命化計画」を改定するものです。",
+   "go": "基づ",
+   "aite": {
+    "yobikata": "日野町住生活基本計画",
+    "id": "jyuseikatsu",
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
+   },
+   "shurui": "motozuku",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 20
+   },
+   "inyo": "3-1．住生活基本計画（全国計画）（平成 18 年（2006 年）9 月策定・令和 3 年（2021 年）3 月改定）",
+   "go": "上位・関連",
+   "aite": {
+    "yobikata": "住生活基本計画（全国計画）"
+   },
+   "midashi": {
+    "page": 20,
+    "inyo": "３．上位・関連計画"
+   },
+   "shurui": "joui_kanren",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 21
+   },
+   "inyo": "3-2．滋賀県住生活基本計画（平成 18 年（2006 年）策定・令和 4 年（2022 年）3 月改定）",
+   "go": "上位・関連",
+   "aite": {
+    "yobikata": "滋賀県住生活基本計画",
+    "hakko": "県"
+   },
+   "midashi": {
+    "page": 20,
+    "inyo": "３．上位・関連計画"
+   },
+   "shurui": "joui_kanren",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 22
+   },
+   "inyo": "3-3．第 6 次日野町総合計画（令和 3 年（2021 年）3 月）",
+   "go": "上位・関連",
+   "aite": {
+    "yobikata": "第 6 次日野町総合計画",
+    "id": "sogo6",
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
+   },
+   "midashi": {
+    "page": 20,
+    "inyo": "３．上位・関連計画"
+   },
+   "shurui": "joui_kanren",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 23
+   },
+   "inyo": "3-4. 暮らし安心ひとづくり総合戦略（令和 3 年（2021 年）3 月）",
+   "go": "上位・関連",
+   "aite": {
+    "yobikata": "暮らし安心ひとづくり総合戦略"
+   },
+   "midashi": {
+    "page": 20,
+    "inyo": "３．上位・関連計画"
+   },
+   "shurui": "joui_kanren",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 24
+   },
+   "inyo": "3-5. 日野町都市計画マスタープラン（令和 4 年（2022 年）4 月）",
+   "go": "上位・関連",
+   "aite": {
+    "yobikata": "日野町都市計画マスタープラン",
+    "id": "toshimaster",
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
+   },
+   "midashi": {
+    "page": 20,
+    "inyo": "３．上位・関連計画"
+   },
+   "shurui": "joui_kanren",
+   "kihyo": "ai2"
+  }
+ ],
+ "sakutei": [
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 1
+   },
+   "inyo": "令和 5 年 3 月",
+   "shu": "",
+   "ji": "令和 5 年 3 月",
+   "ym": "2023-03",
+   "kihyo": "ai2"
+  }
+ ],
+ "kikan": [
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 6
+   },
+   "inyo": "計画期間は、令和 5（2023）年度から令和 14（2032）年度までの 10 年間とします。",
+   "ji": "令和 5（2023）年度から令和 14（2032）年度までの 10 年間",
+   "tani": "年度",
+   "start": 2023,
+   "end": 2032,
+   "kihyo": "ai2"
+  }
+ ],
+ "zengo": [],
+ "keika": [],
+ "sogo": []
+}

@@ -1,0 +1,117 @@
+{
+ "schema": 1,
+ "id": "suido2",
+ "genten": "あり",
+ "files": [
+  {
+   "file": "honpen.pdf",
+   "yomu": true
+  }
+ ],
+ "zu_yomenai": 3,
+ "keifu": [
+  {
+   "series": "suido",
+   "edition": "2",
+   "name": "第2次日野町水道ビジョン",
+   "start_fy": 2019,
+   "end_fy": 2028,
+   "dedokoro": "hino-ronten ref/lineage.tsv 1c34ba0(hino-ronten の依頼者が確定した表)",
+   "mae_han": []
+  }
+ ],
+ "betsumei": [
+  {
+   "go": "日野町水道ビジョン",
+   "kind": "正式名",
+   "series": "suido",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "水道ビジョン",
+   "kind": "略称",
+   "series": "suido",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  }
+ ],
+ "konkyo": [],
+ "hotei": [],
+ "jiko": [],
+ "kankei": [
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 6
+   },
+   "inyo": "第２次日野町水道ビジョンは、今後 10 年間の目標であり、日野町総合計画と整合させるものとします。",
+   "go": "整合",
+   "aite": {
+    "yobikata": "日野町総合計画",
+    "hakko": "町",
+    "ate": {
+     "dan": "ki",
+     "series": "sogo",
+     "kijun": "2019-12",
+     "aite_kikan": "2011-2020",
+     "riyu": "策定の年月の時点で計画期間の中にある版",
+     "lin": "sogo/5"
+    }
+   },
+   "shurui": "seigo",
+   "kihyo": "ai2"
+  }
+ ],
+ "sakutei": [
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 1
+   },
+   "inyo": "令和元年 12 月",
+   "shu": "",
+   "ji": "令和元年 12 月",
+   "ym": "2019-12",
+   "kihyo": "ai2"
+  }
+ ],
+ "kikan": [
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 6
+   },
+   "inyo": "第２次日野町水道ビジョンは、10 年間を計画期間とし、開始年度を令和元年度、計画目標年度を令和 10 年度とします。",
+   "ji": "10 年間を計画期間とし、開始年度を令和元年度、計画目標年度を令和 10 年度",
+   "tani": "年度",
+   "start": 2019,
+   "end": 2028,
+   "go": [
+    "開始年度",
+    "目標年度"
+   ],
+   "kihyo": "ai2"
+  }
+ ],
+ "zengo": [
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 5
+   },
+   "inyo": "日野町では、平成 23 年度から令和２年度までの計画期間である「日野町水道ビジョン」を策定し、これに基づき事業を進めてきました。",
+   "mae_tsugi": "mae",
+   "aite": {
+    "yobikata": "日野町水道ビジョン",
+    "hakko": "町",
+    "ate": {
+     "dan": "ki",
+     "series": "suido",
+     "kekka": "当たる版が無い"
+    }
+   },
+   "kihyo": "ai2"
+  }
+ ],
+ "keika": [],
+ "sogo": []
+}

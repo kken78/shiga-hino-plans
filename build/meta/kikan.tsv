@@ -1,0 +1,44 @@
+id	keikaku_ji	keikaku_start	keikaku_end	tani	manifest_start	manifest_end	periodNote	hantei	shutten
+sogo6					2021	2030		原典の文字なし	
+jisshi					2026	2028		計画の文字に記載を見つけていない	
+senryaku2	令和３年度から５年間	2021		年度	2021	2026		計画は初めの年度だけを述べている(一致)	senryaku2/honpen.pdf p.8
+kokudoriyou	令和3年を基準年次とし、令和13年を目標年次	2021	2031	年				manifest に start・end が無い	kokudoriyou/honpen.pdf p.2
+partner	令和 6 年度から令和 10 年度までの 5 年間	2024	2028	年度	2024	2028		一致	partner/honpen-03.pdf p.1
+toshimaster					2022	2031		原典の文字なし	
+jyuseikatsu	令和5年度（2023年度）から令和14年度（2032年度）までの10年間	2023	2032	年度	2023	2032		一致	jyuseikatsu/honpen.pdf p.6
+jyutaku-choju	令和 5（2023）年度から令和 14（2032）年度までの 10 年間	2023	2032	年度	2023	2032		一致	jyutaku-choju/honpen.pdf p.6
+shasi-jyutaku	令和０４年度 〜 令和０８年度 (5年間)	2022	2026	年度	2022	2026		一致	shasi-jyutaku/seibikeikaku.pdf p.1
+taishin	平成 28 年度から平成 37 年度までの 10 年間	2016	2025	年度			平成28年度〜平成37年度（令和7年度）（10年間。計画書の実施期間による）	manifest に start・end が無い	taishin/honpen.pdf p.5
+shasi-jishin	令和０３年度 〜 令和０７年度 (5年間)	2021	2025	年度	2021	2025	令和3年度〜令和7年度（5年間。第2期計画の整備計画による）	一致	shasi-jishin/x0000598658.pdf p.2
+shasi-koen	令和０４年度 〜 令和０８年度 (5年間)	2022	2026	年度	2022	2026		一致	shasi-koen/r3syakaishihonseibikeikaku.pdf p.1
+koutsu	令和 6 年度から令和 10 年度までの５年間	2024	2028	年度	2024	2028		一致	koutsu/honpen.pdf p.5
+shasi-koutsu	令和０６年度 〜 令和１０年度 (5年間)	2024	2028	年度	2024	2028		一致	shasi-koutsu/honpen.pdf p.1
+kyoryo								計画の文字に記載を見つけていない	
+tsugakuro								計画の文字に記載を見つけていない	
+kankyo	令和７（2025）年度から令和 12（2030）年度までの６年間	2025	2030	年度	2025	2030		一致	kankyo/honpen.pdf p.8
+midori	令和 7（2025）年から 20 年後の令和 27（2045）年	2025	2045	年			令和7年から20年後の令和27年を目標年次とする	manifest に start・end が無い	midori/honpen.pdf p.7
+bunbetsu	令和８年４月を始期とする５年間	2026-04		年月日	2026	2030		計画は年月日で書いている(比べない)	bunbetsu/honpen.pdf p.3
+kaigo9	令和６年度から令和８年度までの３年間	2024	2026	年度	2024	2026		一致	kaigo9/honpen.pdf p.9
+shogai-keikaku	令和６年度～11 年度の６年間	2024	2029	年度	2024	2029		一致	shogai-keikaku/honpen.pdf p.10
+shogai-fukushi7	令和６年度～８年度の３年間	2024	2026	年度	2024	2026		一致	shogai-fukushi7/honpen.pdf p.6
+chiiki-fukushi4	令和３（2021）年度から令和８（2026）年度までの６年間	2021	2026	年度	2021	2026		一致	chiiki-fukushi4/honpen.pdf p.9
+kenko-shokuiku4	令和３（2021）年度から令和８（2026）年度までの 6 年間	2021	2026	年度	2021	2026		一致	kenko-shokuiku4/honpen.pdf p.9
+inochi2	令和 6 年(2024 年)度から令和 8 年(2026 年)度までの 3 年間	2024	2026	年度	2024	2026		一致	inochi2/honpen.pdf p.8
+katsuyaku-cho	令和８年４月１日から令和１１年３月３１日までの３年間	2026-04-01	2029-03-31	年月日	2026	2028		計画は年月日で書いている(比べない)	katsuyaku-cho/honpen.pdf p.3
+katsuyaku-kyo	令和８年４月１日から令和１１年３月３１日までの３年間	2026-04-01	2029-03-31	年月日	2026	2028		計画は年月日で書いている(比べない)	katsuyaku-kyo/honpen.pdf p.3
+kyoiku4					2025	2029		計画の文字に記載を見つけていない	
+kyoiku3	２０２０（令和２）年度から２０２４（令和６）年度までの５年間	2020	2024	年度	2020	2024	第4期（令和7年度〜）へ移行済み	一致	kyoiku3/honpen.pdf p.8
+kodomo	令和７年度～令和 11 年度の５年間	2025	2029	年度	2025	2029		一致	kodomo/honpen.pdf p.9
+youho	令和６年から令和１１年までの６年間	2024	2029	年	2024	2029	令和6年〜令和11年（6年間。計画書は「年」で書いている）	計画は「年」で書いている(比べない)	youho/honpen.pdf p.4
+bunkazai	令和７（2025）年度から令和 16（2034）年度までの 10 年間	2025	2034	年度	2025	2034		一致	bunkazai/honpen-02.pdf p.10
+bosai								計画の文字に記載を見つけていない	
+kyojin	令和７年度(2025年度)から令和１１年度(2029年度)までの５年間	2025	2029	年度	2025	2029		一致	kyojin/honpen.pdf p.4
+kokyo-kanri	平成 29 年度から令和 18年度までの 20 年間	2017	2036	年度			平成29年度〜令和18年度（20年間）	manifest に start・end が無い	kokyo-kanri/honpen.pdf p.5
+suido2	10 年間を計画期間とし、開始年度を令和元年度、計画目標年度を令和 10 年度	2019	2028	年度	2019	2028		一致	suido2/honpen.pdf p.6
+security								計画の文字に記載を見つけていない	
+tokutei-jigyo	令和 8 年 4 月１日から令和 12 年 3 月 31 日までの 4 年間	2026-04-01	2030-03-31	年月日	2026	2029		計画は年月日で書いている(比べない)	tokutei-jigyo/honpen.pdf p.1
+nogyo-tamen								計画の文字に記載を見つけていない	
+shinrin	令和 ５年 ４月 １日 計画期間 至 令和１５年 ３月３１日	2023-04-01	2033-03-31	年月日	2023	2032		計画は年月日で書いている(比べない)	shinrin/honpen.pdf p.1
+chiiki-nogyo								原典の文書なし	
+seibutsu								計画の文字に記載を見つけていない	
+kanbatsu								原典の文書なし	

@@ -1,0 +1,135 @@
+{
+ "schema": 1,
+ "id": "kokyo-kanri",
+ "genten": "あり",
+ "files": [
+  {
+   "file": "honpen.pdf",
+   "yomu": true
+  }
+ ],
+ "zu_yomenai": 3,
+ "keifu": [
+  {
+   "series": "kokyo-kanri",
+   "edition": "",
+   "name": "日野町公共施設等総合管理計画（改定）",
+   "start_fy": 2017,
+   "end_fy": 2036,
+   "dedokoro": "hino-ronten ref/lineage.tsv 1c34ba0(hino-ronten の依頼者が確定した表)",
+   "mae_han": []
+  }
+ ],
+ "betsumei": [
+  {
+   "go": "日野町公共施設等総合管理計画(改定)",
+   "kind": "正式名",
+   "series": "kokyo-kanri",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "公共施設等総合管理計画",
+   "kind": "略称",
+   "series": "kokyo-kanri",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "公共施設総合管理計画",
+   "kind": "略称",
+   "series": "kokyo-kanri",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "日野町公共施設等総合管理計画",
+   "kind": "略称",
+   "series": "kokyo-kanri",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  }
+ ],
+ "konkyo": [],
+ "hotei": [],
+ "jiko": [
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 4
+   },
+   "inyo": "公共施設等総合管理計画は、国土交通省「インフラ長寿命化基本計画(平成 25 年 11 月)」の地方公共団体におけるインフラ長寿命化計画(行動計画)に該当するものとして位置付けられています。",
+   "go": [
+    "国土交通省「インフラ長寿命化基本計画(平成 25 年 11 月)」の地方公共団体におけるインフラ長寿命化計画(行動計画)"
+   ],
+   "kihyo": "ai2"
+  }
+ ],
+ "kankei": [
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 4
+   },
+   "inyo": "なお、今回の計画見直しは、策定から 5 年が経過したことによる施設現状の変化、及び策定された個別施設計画を反映し、平成 30 年 2 月 27 日総務省通知「公共施設等総合管理計画の策定にあたっての指針の改訂について」をふまえて実施するものです。",
+   "go": "ふまえ",
+   "aite": {
+    "yobikata": "公共施設等総合管理計画の策定にあたっての指針の改訂について",
+    "hakko": "国"
+   },
+   "shurui": "fumaeru",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 4
+   },
+   "inyo": "公共施設等総合管理計画は、国土交通省「インフラ長寿命化基本計画(平成 25 年 11 月)」の地方公共団体におけるインフラ長寿命化計画(行動計画)に該当するものとして位置付けられています。",
+   "go": "該当",
+   "aite": {
+    "yobikata": "インフラ長寿命化基本計画(平成 25 年 11 月)",
+    "hakko": "国"
+   },
+   "shurui": "sonota",
+   "kihyo": "ai2"
+  }
+ ],
+ "sakutei": [
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 1
+   },
+   "inyo": "平成 29 年 3 月策定",
+   "shu": "策定",
+   "ji": "平成 29 年 3 月",
+   "ym": "2017-03",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 1
+   },
+   "inyo": "令和 4 年 3 月改定",
+   "shu": "改定",
+   "ji": "令和 4 年 3 月",
+   "ym": "2022-03",
+   "kihyo": "ai2"
+  }
+ ],
+ "kikan": [
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 5
+   },
+   "inyo": "したがって、その時に備えるべく、平成 29 年度から令和 18年度までの 20 年間を計画期間とします。",
+   "ji": "平成 29 年度から令和 18年度までの 20 年間",
+   "tani": "年度",
+   "start": 2017,
+   "end": 2036,
+   "kihyo": "ai2"
+  }
+ ],
+ "zengo": [],
+ "keika": [],
+ "sogo": []
+}

@@ -409,11 +409,19 @@ text_method(原典の文字を作った道具。空欄は作っていない行)/
   - OCR の下書き(`data/ocr/`。PLAN_SCHEMA §10.4): いまは作らない。hino-ronten で sogo6 などを引く必要が出たときに依頼者が決める
 
 **作業として残っているもの**
-- [ ] 計画のメタデータ(PLAN_SCHEMA §13・DESIGN.md ADR-19。2026-11-30 に文書と道具を入れた)の読み取り。束0 を生成AIの読み手2人で読み、
-  `python3 tools/keikaku_meta.py --torikomi` で取り込み、違いの一覧で決まりの不備を見てから、束1〜8 を読む。材料・束・指示の文は
-  `python3 tools/keikaku_meta.py --zairyo`(リポジトリの外の /home/claude/yomi/meta に作る)。2026-11-30: 束0〜8 は取り込み済み(325項目)。
-  決まりを直したので、21計画を読み直しの束10〜14(`--naoshi`)にした。読み終わったら束10〜14 を `--torikomi` で取り込む。
-  hino-ronten の別名と版のつながりを入れ直すときは `--hino-ronten /home/kken78/GitHub/hino-ronten`、相手の当て直しは `--ate`。
+- [ ] 計画のメタデータ(PLAN_SCHEMA §13・DESIGN.md ADR-19。2026-11-30 に文書と道具を入れた)。材料・束・指示の文は
+  `python3 tools/keikaku_meta.py --zairyo`(リポジトリの外の /home/claude/yomi/meta に作る)、取り込みは `--torikomi <束> <a> <b>`、
+  読み直しの束は `--naoshi`、hino-ronten の別名と版のつながりを入れ直すときは `--hino-ronten /home/kken78/GitHub/hino-ronten`、
+  相手の当て直しは `--ate`、照合の一覧は `--ichiran`。
+  2026-11-30 の状態: 束0〜8 と読み直しの束10〜14(21計画。同じ計画は束10〜14 の読みを使う)を取り込んだ。項目は368(根拠 27、自分の位置 32、
+  関係 138、年月 41、期間 31、前の計画 12、経過 87。法定か任意かの字と、総合計画の関連する個別計画は0)。計画どうしの関係(関係と前の計画)は150件で、
+  相手を id で指せたものは74件(読み手 54・策定の時点の版 20)、manifest に無い前の期の版に当てたものは13件。開催の表の行の名前は、道具が
+  見出しの会議の名前と引用の回の字から作る形にした(§13.7)。残っていること:
+  - 2人の読みが分かれた項目(違いの一覧 /home/claude/yomi/meta/chigai-<束>.tsv。束10〜14 で 133項目。発行者の字の有無だけの違いが多い)を、
+    人が原典で決める(決めた項目は `kihyo: "hito"`)。
+  - 人が確かめる行の選び方(DESIGN.md ADR-19)と、台帳の人の確認。
+  - 総合計画の関連する個別計画(§13.8)は、別の作業ブランチ keikaku-meta-sogo で進めている。
+  - hino-context・hino-ronten への連絡(事前に知らせる変更の9)。
 - [ ] 公共施設等総合管理計画の施設概要の表(PLAN_SCHEMA §12・DESIGN.md ADR-17。2026-11-09 に文書を入れた)の道具とデータのコミット。
   道具: validate_schema.py の §12 の検証、`tools/shisetsu.py`(検算・読み替えの列・照合表・段1・誤りを入れたコピー)、検収の道具が `data/shisetsu/` も
   読む直し、見本 `data/shisetsu/_shisetsutest.json`、check.yml の行。データ: `data/shisetsu/kokyo-kanri-202203.json`(99行)、台帳のベースライン、

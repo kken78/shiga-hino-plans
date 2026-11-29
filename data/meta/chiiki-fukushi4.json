@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "id": "chiiki-fukushi4",
+ "genten": "あり",
+ "files": [
+  {
+   "file": "gaiyo-01.pdf",
+   "yomu": false,
+   "riyu": "概要版"
+  },
+  {
+   "file": "gaiyo-02.pdf",
+   "yomu": false,
+   "riyu": "概要版"
+  },
+  {
+   "file": "honpen.pdf",
+   "yomu": true
+  }
+ ],
+ "zu_yomenai": 0,
+ "konkyo": [],
+ "hotei": [],
+ "jiko": [],
+ "kankei": [],
+ "sakutei": [],
+ "kikan": [],
+ "zengo": [],
+ "keika": [],
+ "sogo": []
+}

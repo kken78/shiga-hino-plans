@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "id": "taishin",
+ "genten": "あり",
+ "files": [
+  {
+   "file": "honpen.pdf",
+   "yomu": true
+  },
+  {
+   "file": "actionprogram2025.pdf",
+   "yomu": false,
+   "riyu": "別の文書(アクションプログラム)"
+  }
+ ],
+ "zu_yomenai": 0,
+ "konkyo": [],
+ "hotei": [],
+ "jiko": [],
+ "kankei": [],
+ "sakutei": [],
+ "kikan": [],
+ "zengo": [],
+ "keika": [],
+ "sogo": []
+}

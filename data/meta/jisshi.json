@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "id": "jisshi",
+ "genten": "あり",
+ "files": [
+  {
+   "file": "honpen.pdf",
+   "yomu": true
+  },
+  {
+   "file": "r7-r9jissikeikaku.pdf",
+   "yomu": false,
+   "riyu": "前の版(過去の実施計画)"
+  },
+  {
+   "file": "jissikeikaku_r6-r8.pdf",
+   "yomu": false,
+   "riyu": "前の版(過去の実施計画)"
+  },
+  {
+   "file": "r5-r7.pdf",
+   "yomu": false,
+   "riyu": "前の版(過去の実施計画)"
+  },
+  {
+   "file": "x2.pdf",
+   "yomu": false,
+   "riyu": "前の版(過去の実施計画)"
+  },
+  {
+   "file": "x1.pdf",
+   "yomu": false,
+   "riyu": "前の版(過去の実施計画)"
+  }
+ ],
+ "zu_yomenai": 0,
+ "konkyo": [],
+ "hotei": [],
+ "jiko": [],
+ "kankei": [],
+ "sakutei": [],
+ "kikan": [],
+ "zengo": [],
+ "keika": [],
+ "sogo": []
+}

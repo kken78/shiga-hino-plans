@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "id": "kokudoriyou",
+ "genten": "あり",
+ "files": [
+  {
+   "file": "honpen.pdf",
+   "yomu": true
+  },
+  {
+   "file": "shiryo.pdf",
+   "yomu": true
+  }
+ ],
+ "zu_yomenai": 0,
+ "konkyo": [],
+ "hotei": [],
+ "jiko": [],
+ "kankei": [],
+ "sakutei": [],
+ "kikan": [],
+ "zengo": [],
+ "keika": [],
+ "sogo": []
+}

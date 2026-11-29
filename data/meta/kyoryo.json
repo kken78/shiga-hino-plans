@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "id": "kyoryo",
+ "genten": "あり",
+ "files": [
+  {
+   "file": "tyoujumyoukakeikakur6-4.pdf",
+   "yomu": false,
+   "riyu": "文字化け(取り出した文字が読めない)"
+  },
+  {
+   "file": "keikaku.pdf",
+   "yomu": true
+  },
+  {
+   "file": "tenkenkekka202603.pdf",
+   "yomu": false,
+   "riyu": "橋梁点検結果"
+  }
+ ],
+ "zu_yomenai": 0,
+ "konkyo": [],
+ "hotei": [],
+ "jiko": [],
+ "kankei": [],
+ "sakutei": [],
+ "kikan": [],
+ "zengo": [],
+ "keika": [],
+ "sogo": []
+}

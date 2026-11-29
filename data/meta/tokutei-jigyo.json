@@ -1,0 +1,81 @@
+{
+ "schema": 1,
+ "id": "tokutei-jigyo",
+ "genten": "あり",
+ "files": [
+  {
+   "file": "honpen.pdf",
+   "yomu": true
+  },
+  {
+   "file": "sincyokur6.pdf",
+   "yomu": false,
+   "riyu": "公表の資料(計画の本文でない)"
+  },
+  {
+   "file": "h28-houdai17joukouhyou.pdf",
+   "yomu": false,
+   "riyu": "公表の資料(計画の本文でない)"
+  },
+  {
+   "file": "h29-houdai17jou1.pdf",
+   "yomu": false,
+   "riyu": "公表の資料(計画の本文でない)"
+  },
+  {
+   "file": "h30-houdai17jou1.pdf",
+   "yomu": false,
+   "riyu": "公表の資料(計画の本文でない)"
+  },
+  {
+   "file": "r01-houdai17jou.pdf",
+   "yomu": false,
+   "riyu": "公表の資料(計画の本文でない)"
+  },
+  {
+   "file": "r2-houdai21jou.pdf",
+   "yomu": false,
+   "riyu": "公表の資料(計画の本文でない)"
+  },
+  {
+   "file": "r3-21jou.pdf",
+   "yomu": false,
+   "riyu": "公表の資料(計画の本文でない)"
+  },
+  {
+   "file": "r4-21jou.pdf",
+   "yomu": false,
+   "riyu": "公表の資料(計画の本文でない)"
+  },
+  {
+   "file": "x21jour5.pdf",
+   "yomu": false,
+   "riyu": "公表の資料(計画の本文でない)"
+  },
+  {
+   "file": "x21jour6.pdf",
+   "yomu": false,
+   "riyu": "公表の資料(計画の本文でない)"
+  },
+  {
+   "file": "x21jour7.pdf",
+   "yomu": false,
+   "riyu": "公表の資料(計画の本文でない)"
+  },
+  {
+   "file": "x21jour8.pdf",
+   "yomu": false,
+   "riyu": "公表の資料(計画の本文でない)"
+  }
+ ],
+ "zu_yomenai": 0,
+ "konkyo": [],
+ "hotei": [],
+ "jiko": [],
+ "kankei": [],
+ "sakutei": [],
+ "kikan": [],
+ "zengo": [],
+ "keika": [],
+ "sogo": []
+}

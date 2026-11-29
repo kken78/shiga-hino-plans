@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "id": "shasi-koen",
+ "genten": "あり",
+ "files": [
+  {
+   "file": "seibikeikaku.pdf",
+   "yomu": false,
+   "riyu": "前の計画"
+  },
+  {
+   "file": "jizennhyouka.pdf",
+   "yomu": false,
+   "riyu": "前の計画の事前評価チェックシート"
+  },
+  {
+   "file": "jigohyoukasho.pdf",
+   "yomu": false,
+   "riyu": "前の計画の事後評価書"
+  },
+  {
+   "file": "r3syakaishihonseibikeikaku.pdf",
+   "yomu": true
+  },
+  {
+   "file": "r3jizenhyouka.pdf",
+   "yomu": false,
+   "riyu": "事前評価チェックシート"
+  }
+ ],
+ "zu_yomenai": 0,
+ "konkyo": [],
+ "hotei": [],
+ "jiko": [],
+ "kankei": [],
+ "sakutei": [],
+ "kikan": [],
+ "zengo": [],
+ "keika": [],
+ "sogo": []
+}

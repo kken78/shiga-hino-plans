@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "id": "senryaku2",
+ "genten": "あり",
+ "files": [
+  {
+   "file": "honpen.pdf",
+   "yomu": true
+  },
+  {
+   "file": "r6-3taisyouhyou.pdf",
+   "yomu": false,
+   "riyu": "新旧対照表"
+  },
+  {
+   "file": "sougousenryaku2_r4-12ver.pdf",
+   "yomu": false,
+   "riyu": "前の版(改訂前)"
+  },
+  {
+   "file": "x1.pdf",
+   "yomu": false,
+   "riyu": "前の版(改訂前)"
+  }
+ ],
+ "zu_yomenai": 0,
+ "konkyo": [],
+ "hotei": [],
+ "jiko": [],
+ "kankei": [],
+ "sakutei": [],
+ "kikan": [],
+ "zengo": [],
+ "keika": [],
+ "sogo": []
+}

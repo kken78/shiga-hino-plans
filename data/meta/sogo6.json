@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "id": "sogo6",
+ "genten": "文字なし",
+ "files": [
+  {
+   "file": "honpen-01.pdf",
+   "yomu": true
+  },
+  {
+   "file": "honpen-02.pdf",
+   "yomu": true
+  },
+  {
+   "file": "honpen-03.pdf",
+   "yomu": true
+  },
+  {
+   "file": "honpen-04.pdf",
+   "yomu": true
+  },
+  {
+   "file": "honpen-05.pdf",
+   "yomu": true
+  },
+  {
+   "file": "honpen-06.pdf",
+   "yomu": true
+  },
+  {
+   "file": "honpen-07.pdf",
+   "yomu": true
+  },
+  {
+   "file": "gaiyo.pdf",
+   "yomu": false,
+   "riyu": "概要版"
+  }
+ ],
+ "zu_yomenai": 0,
+ "konkyo": [],
+ "hotei": [],
+ "jiko": [],
+ "kankei": [],
+ "sakutei": [],
+ "kikan": [],
+ "zengo": [],
+ "keika": [],
+ "sogo": []
+}

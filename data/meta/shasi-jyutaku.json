@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "id": "shasi-jyutaku",
+ "genten": "あり",
+ "files": [
+  {
+   "file": "zizencyekkushito.pdf",
+   "yomu": false,
+   "riyu": "事前評価チェックシート"
+  },
+  {
+   "file": "keikaku.pdf",
+   "yomu": true
+  },
+  {
+   "file": "zumenn.pdf",
+   "yomu": false,
+   "riyu": "位置図"
+  },
+  {
+   "file": "seibikeikaku.pdf",
+   "yomu": true
+  }
+ ],
+ "zu_yomenai": 0,
+ "konkyo": [],
+ "hotei": [],
+ "jiko": [],
+ "kankei": [],
+ "sakutei": [],
+ "kikan": [],
+ "zengo": [],
+ "keika": [],
+ "sogo": []
+}

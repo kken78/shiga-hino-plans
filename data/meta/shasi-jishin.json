@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "id": "shasi-jishin",
+ "genten": "あり",
+ "files": [
+  {
+   "file": "x0000598658.pdf",
+   "yomu": true
+  },
+  {
+   "file": "seibikeikaku4.pdf",
+   "yomu": false,
+   "riyu": "前の計画"
+  },
+  {
+   "file": "seibi3.pdf",
+   "yomu": false,
+   "riyu": "前の計画"
+  },
+  {
+   "file": "zigo723.pdf",
+   "yomu": false,
+   "riyu": "前の計画の事後評価書"
+  }
+ ],
+ "zu_yomenai": 0,
+ "konkyo": [],
+ "hotei": [],
+ "jiko": [],
+ "kankei": [],
+ "sakutei": [],
+ "kikan": [],
+ "zengo": [],
+ "keika": [],
+ "sogo": []
+}

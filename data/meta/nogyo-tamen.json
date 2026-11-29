@@ -1,0 +1,61 @@
+{
+ "schema": 1,
+ "id": "nogyo-tamen",
+ "genten": "あり",
+ "files": [
+  {
+   "file": "honpen.pdf",
+   "yomu": true
+  },
+  {
+   "file": "bessikuikizu1gou3gou.pdf",
+   "yomu": false,
+   "riyu": "別紙(区域図)"
+  },
+  {
+   "file": "bessikuikizu2gou.pdf",
+   "yomu": false,
+   "riyu": "別紙(区域図)"
+  },
+  {
+   "file": "marugoto-r5.pdf",
+   "yomu": false,
+   "riyu": "年度ごとの計画の概要"
+  },
+  {
+   "file": "marugoto-r6.pdf",
+   "yomu": false,
+   "riyu": "年度ごとの計画の概要"
+  },
+  {
+   "file": "marugoto-r7.pdf",
+   "yomu": false,
+   "riyu": "年度ごとの計画の概要"
+  },
+  {
+   "file": "marugoto-r8.pdf",
+   "yomu": false,
+   "riyu": "年度ごとの計画の概要"
+  },
+  {
+   "file": "x2-r7.pdf",
+   "yomu": false,
+   "riyu": "年度ごとの計画の概要"
+  },
+  {
+   "file": "x3-r7.pdf",
+   "yomu": false,
+   "riyu": "年度ごとの計画の概要"
+  }
+ ],
+ "zu_yomenai": 0,
+ "konkyo": [],
+ "hotei": [],
+ "jiko": [],
+ "kankei": [],
+ "sakutei": [],
+ "kikan": [],
+ "zengo": [],
+ "keika": [],
+ "sogo": []
+}

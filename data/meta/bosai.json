@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "id": "bosai",
+ "genten": "あり",
+ "files": [
+  {
+   "file": "honpen-01.pdf",
+   "yomu": true
+  },
+  {
+   "file": "honpen-02.pdf",
+   "yomu": true
+  }
+ ],
+ "zu_yomenai": 0,
+ "konkyo": [],
+ "hotei": [],
+ "jiko": [],
+ "kankei": [],
+ "sakutei": [],
+ "kikan": [],
+ "zengo": [],
+ "keika": [],
+ "sogo": []
+}

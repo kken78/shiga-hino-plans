@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "id": "shasi-koutsu",
+ "genten": "あり",
+ "files": [
+  {
+   "file": "honpen.pdf",
+   "yomu": true
+  },
+  {
+   "file": "r07shikkou.pdf",
+   "yomu": false,
+   "riyu": "交付金の執行状況"
+  }
+ ],
+ "zu_yomenai": 0,
+ "konkyo": [],
+ "hotei": [],
+ "jiko": [],
+ "kankei": [],
+ "sakutei": [],
+ "kikan": [],
+ "zengo": [],
+ "keika": [],
+ "sogo": []
+}

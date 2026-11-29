@@ -1,0 +1,66 @@
+{
+ "schema": 1,
+ "id": "bunkazai",
+ "genten": "あり",
+ "files": [
+  {
+   "file": "honpen-01.pdf",
+   "yomu": true
+  },
+  {
+   "file": "honpen-02.pdf",
+   "yomu": true
+  },
+  {
+   "file": "honpen-03.pdf",
+   "yomu": true
+  },
+  {
+   "file": "honpen-04.pdf",
+   "yomu": true
+  },
+  {
+   "file": "honpen-05.pdf",
+   "yomu": true
+  },
+  {
+   "file": "honpen-06.pdf",
+   "yomu": true
+  },
+  {
+   "file": "honpen-07.pdf",
+   "yomu": true
+  },
+  {
+   "file": "honpen-08.pdf",
+   "yomu": true
+  },
+  {
+   "file": "honpen-09.pdf",
+   "yomu": true
+  },
+  {
+   "file": "honpen-10.pdf",
+   "yomu": true
+  },
+  {
+   "file": "shiryo.pdf",
+   "yomu": true
+  },
+  {
+   "file": "hino-bunkazaikeikaku_ppt.pdf",
+   "yomu": false,
+   "riyu": "報道発表資料"
+  }
+ ],
+ "zu_yomenai": 0,
+ "konkyo": [],
+ "hotei": [],
+ "jiko": [],
+ "kankei": [],
+ "sakutei": [],
+ "kikan": [],
+ "zengo": [],
+ "keika": [],
+ "sogo": []
+}

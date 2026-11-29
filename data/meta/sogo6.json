@@ -79,5 +79,2111 @@
  "kikan": [],
  "zengo": [],
  "keika": [],
- "sogo": []
+ "sogo": [
+  {
+   "bunya_no": "①",
+   "bunya": "子ども・子育て",
+   "aite": {
+    "yobikata": "日野町幼児教育・保育カリキュラム"
+   },
+   "shutten": {
+    "file": "honpen-03.pdf",
+    "page": 5,
+    "page_end": 6
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "①",
+   "bunya": "子ども・子育て",
+   "aite": {
+    "yobikata": "日野町障がい者計画",
+    "ate": {
+     "dan": "keiretsu",
+     "series": "shogai-keikaku",
+     "kouho": "shogai-keikaku"
+    }
+   },
+   "shutten": {
+    "file": "honpen-03.pdf",
+    "page": 5,
+    "page_end": 6
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "①",
+   "bunya": "子ども・子育て",
+   "aite": {
+    "yobikata": "日野町子ども・子育て支援事業計画",
+    "ate": {
+     "dan": "keiretsu",
+     "series": "kodomo",
+     "kouho": "kodomo"
+    }
+   },
+   "shutten": {
+    "file": "honpen-03.pdf",
+    "page": 5,
+    "page_end": 6
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "②",
+   "bunya": "学校教育",
+   "aite": {
+    "yobikata": "日野町教育振興基本計画",
+    "ate": {
+     "dan": "keiretsu",
+     "series": "kyoiku",
+     "kouho": "kyoiku4"
+    }
+   },
+   "shutten": {
+    "file": "honpen-03.pdf",
+    "page": 8,
+    "page_end": 9
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "②",
+   "bunya": "学校教育",
+   "aite": {
+    "yobikata": "日野町学校施設の長寿命化計画"
+   },
+   "shutten": {
+    "file": "honpen-03.pdf",
+    "page": 8,
+    "page_end": 9
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "③",
+   "bunya": "地域で子どもを育む",
+   "aite": {
+    "yobikata": "日野町子ども・子育て支援事業計画",
+    "ate": {
+     "dan": "keiretsu",
+     "series": "kodomo",
+     "kouho": "kodomo"
+    }
+   },
+   "shutten": {
+    "file": "honpen-03.pdf",
+    "page": 11
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "③",
+   "bunya": "地域で子どもを育む",
+   "aite": {
+    "yobikata": "日野町教育振興基本計画",
+    "ate": {
+     "dan": "keiretsu",
+     "series": "kyoiku",
+     "kouho": "kyoiku4"
+    }
+   },
+   "shutten": {
+    "file": "honpen-03.pdf",
+    "page": 11
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "④",
+   "bunya": "生涯学習・スポーツ",
+   "aite": {
+    "yobikata": "日野町教育振興基本計画",
+    "ate": {
+     "dan": "keiretsu",
+     "series": "kyoiku",
+     "kouho": "kyoiku4"
+    }
+   },
+   "shutten": {
+    "file": "honpen-03.pdf",
+    "page": 13
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "④",
+   "bunya": "生涯学習・スポーツ",
+   "aite": {
+    "yobikata": "町民会館わたむきホール虹長寿命化計画"
+   },
+   "shutten": {
+    "file": "honpen-03.pdf",
+    "page": 13
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "④",
+   "bunya": "生涯学習・スポーツ",
+   "aite": {
+    "yobikata": "日野町学校施設の長寿命化計画"
+   },
+   "shutten": {
+    "file": "honpen-03.pdf",
+    "page": 13
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "④",
+   "bunya": "生涯学習・スポーツ",
+   "aite": {
+    "yobikata": "日野町公園施設長寿命化計画"
+   },
+   "shutten": {
+    "file": "honpen-03.pdf",
+    "page": 13
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "④",
+   "bunya": "生涯学習・スポーツ",
+   "aite": {
+    "yobikata": "日野町立地区公民館長寿命化計画"
+   },
+   "shutten": {
+    "file": "honpen-03.pdf",
+    "page": 13
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "⑤",
+   "bunya": "図書館",
+   "aite": {
+    "yobikata": "日野町子ども読書活動推進計画"
+   },
+   "shutten": {
+    "file": "honpen-03.pdf",
+    "page": 15
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "⑤",
+   "bunya": "図書館",
+   "aite": {
+    "yobikata": "日野町教育振興基本計画",
+    "ate": {
+     "dan": "keiretsu",
+     "series": "kyoiku",
+     "kouho": "kyoiku4"
+    }
+   },
+   "shutten": {
+    "file": "honpen-03.pdf",
+    "page": 15
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "⑥",
+   "bunya": "歴史文化",
+   "aite": {
+    "yobikata": "日野町教育振興基本計画",
+    "ate": {
+     "dan": "keiretsu",
+     "series": "kyoiku",
+     "kouho": "kyoiku4"
+    }
+   },
+   "shutten": {
+    "file": "honpen-03.pdf",
+    "page": 17
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "⑥",
+   "bunya": "歴史文化",
+   "aite": {
+    "yobikata": "町民会館わたむきホール虹長寿命化計画"
+   },
+   "shutten": {
+    "file": "honpen-03.pdf",
+    "page": 17
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "⑥",
+   "bunya": "歴史文化",
+   "aite": {
+    "yobikata": "日野町立地区公民館長寿命化計画"
+   },
+   "shutten": {
+    "file": "honpen-03.pdf",
+    "page": 17
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "⑦",
+   "bunya": "人権",
+   "aite": {
+    "yobikata": "日野町教育振興基本計画",
+    "ate": {
+     "dan": "keiretsu",
+     "series": "kyoiku",
+     "kouho": "kyoiku4"
+    }
+   },
+   "shutten": {
+    "file": "honpen-03.pdf",
+    "page": 19
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "⑦",
+   "bunya": "人権",
+   "aite": {
+    "yobikata": "日野町人権学習推進指針"
+   },
+   "shutten": {
+    "file": "honpen-03.pdf",
+    "page": 19
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "⑧",
+   "bunya": "男女共同参画",
+   "aite": {
+    "yobikata": "日野町男女共同参画行動計画",
+    "id": "partner",
+    "ate": {
+     "dan": "betsumei",
+     "series": "partner"
+    }
+   },
+   "shutten": {
+    "file": "honpen-03.pdf",
+    "page": 21
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "⑨",
+   "bunya": "農業",
+   "aite": {
+    "yobikata": "日野農業振興地域整備計画"
+   },
+   "shutten": {
+    "file": "honpen-04.pdf",
+    "page": 2
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "⑨",
+   "bunya": "農業",
+   "aite": {
+    "yobikata": "東近江地域鳥獣被害防止計画"
+   },
+   "shutten": {
+    "file": "honpen-04.pdf",
+    "page": 2
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "⑨",
+   "bunya": "農業",
+   "aite": {
+    "yobikata": "農業経営基盤の強化の促進に関する基本的な構想"
+   },
+   "shutten": {
+    "file": "honpen-04.pdf",
+    "page": 2
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "⑨",
+   "bunya": "農業",
+   "aite": {
+    "yobikata": "農業の有する多面的機能の発揮の促進に関する計画",
+    "id": "nogyo-tamen",
+    "ate": {
+     "dan": "seiki"
+    }
+   },
+   "shutten": {
+    "file": "honpen-04.pdf",
+    "page": 2
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "⑩",
+   "bunya": "森林・林業",
+   "aite": {
+    "yobikata": "日野町森林整備計画",
+    "id": "shinrin",
+    "ate": {
+     "dan": "seiki"
+    }
+   },
+   "shutten": {
+    "file": "honpen-04.pdf",
+    "page": 4
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "⑩",
+   "bunya": "森林・林業",
+   "aite": {
+    "yobikata": "日野町集約化推進計画"
+   },
+   "shutten": {
+    "file": "honpen-04.pdf",
+    "page": 4
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "⑯",
+   "bunya": "地域福祉",
+   "aite": {
+    "yobikata": "日野町地域福祉計画",
+    "ate": {
+     "dan": "keiretsu",
+     "series": "chiiki-fukushi",
+     "kouho": "chiiki-fukushi4"
+    }
+   },
+   "shutten": {
+    "file": "honpen-04.pdf",
+    "page": 16
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "⑯",
+   "bunya": "地域福祉",
+   "aite": {
+    "yobikata": "日野町高齢者福祉・介護保険事業計画"
+   },
+   "shutten": {
+    "file": "honpen-04.pdf",
+    "page": 16
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "⑯",
+   "bunya": "地域福祉",
+   "aite": {
+    "yobikata": "日野町健康づくり・食育計画",
+    "ate": {
+     "dan": "keiretsu",
+     "series": "kenko-shokuiku",
+     "kouho": "kenko-shokuiku4"
+    }
+   },
+   "shutten": {
+    "file": "honpen-04.pdf",
+    "page": 16
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "⑯",
+   "bunya": "地域福祉",
+   "aite": {
+    "yobikata": "日野町子ども・子育て支援事業計画",
+    "ate": {
+     "dan": "keiretsu",
+     "series": "kodomo",
+     "kouho": "kodomo"
+    }
+   },
+   "shutten": {
+    "file": "honpen-04.pdf",
+    "page": 16
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "⑯",
+   "bunya": "地域福祉",
+   "aite": {
+    "yobikata": "日野町障がい福祉計画(日野町障がい児福祉計画)"
+   },
+   "shutten": {
+    "file": "honpen-04.pdf",
+    "page": 16
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "⑯",
+   "bunya": "地域福祉",
+   "aite": {
+    "yobikata": "日野町地域福祉活動計画(日野町社会福祉協議会)"
+   },
+   "shutten": {
+    "file": "honpen-04.pdf",
+    "page": 16
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "⑯",
+   "bunya": "地域福祉",
+   "aite": {
+    "yobikata": "日野町障がい者計画",
+    "ate": {
+     "dan": "keiretsu",
+     "series": "shogai-keikaku",
+     "kouho": "shogai-keikaku"
+    }
+   },
+   "shutten": {
+    "file": "honpen-04.pdf",
+    "page": 16
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "⑯",
+   "bunya": "地域福祉",
+   "aite": {
+    "yobikata": "日野町いのちと生活を守るネットワーク計画",
+    "ate": {
+     "dan": "keiretsu",
+     "series": "inochi",
+     "kouho": "inochi2"
+    }
+   },
+   "shutten": {
+    "file": "honpen-04.pdf",
+    "page": 16
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "⑰",
+   "bunya": "健康・医療",
+   "aite": {
+    "yobikata": "日野町健康づくり・食育計画",
+    "ate": {
+     "dan": "keiretsu",
+     "series": "kenko-shokuiku",
+     "kouho": "kenko-shokuiku4"
+    }
+   },
+   "shutten": {
+    "file": "honpen-04.pdf",
+    "page": 18
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "⑰",
+   "bunya": "健康・医療",
+   "aite": {
+    "yobikata": "日野町国民健康保険 保健事業実施計画(データヘルス計画)及び特定健康診査等実施計画"
+   },
+   "shutten": {
+    "file": "honpen-04.pdf",
+    "page": 18
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "⑰",
+   "bunya": "健康・医療",
+   "aite": {
+    "yobikata": "日野町高齢者福祉・介護保険事業計画"
+   },
+   "shutten": {
+    "file": "honpen-04.pdf",
+    "page": 18
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "⑰",
+   "bunya": "健康・医療",
+   "aite": {
+    "yobikata": "日野町地域福祉計画",
+    "ate": {
+     "dan": "keiretsu",
+     "series": "chiiki-fukushi",
+     "kouho": "chiiki-fukushi4"
+    }
+   },
+   "shutten": {
+    "file": "honpen-04.pdf",
+    "page": 18
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "⑱",
+   "bunya": "高齢者福祉",
+   "aite": {
+    "yobikata": "日野町高齢者福祉・介護保険事業計画"
+   },
+   "shutten": {
+    "file": "honpen-04.pdf",
+    "page": 20
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "⑱",
+   "bunya": "高齢者福祉",
+   "aite": {
+    "yobikata": "日野町地域福祉計画",
+    "ate": {
+     "dan": "keiretsu",
+     "series": "chiiki-fukushi",
+     "kouho": "chiiki-fukushi4"
+    }
+   },
+   "shutten": {
+    "file": "honpen-04.pdf",
+    "page": 20
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "⑱",
+   "bunya": "高齢者福祉",
+   "aite": {
+    "yobikata": "日野町健康づくり・食育計画",
+    "ate": {
+     "dan": "keiretsu",
+     "series": "kenko-shokuiku",
+     "kouho": "kenko-shokuiku4"
+    }
+   },
+   "shutten": {
+    "file": "honpen-04.pdf",
+    "page": 20
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "⑲",
+   "bunya": "障がい福祉",
+   "aite": {
+    "yobikata": "日野町障がい福祉計画(日野町障がい児福祉計画)"
+   },
+   "shutten": {
+    "file": "honpen-04.pdf",
+    "page": 22
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "⑲",
+   "bunya": "障がい福祉",
+   "aite": {
+    "yobikata": "日野町地域福祉計画",
+    "ate": {
+     "dan": "keiretsu",
+     "series": "chiiki-fukushi",
+     "kouho": "chiiki-fukushi4"
+    }
+   },
+   "shutten": {
+    "file": "honpen-04.pdf",
+    "page": 22
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "⑲",
+   "bunya": "障がい福祉",
+   "aite": {
+    "yobikata": "日野町障がい者計画",
+    "ate": {
+     "dan": "keiretsu",
+     "series": "shogai-keikaku",
+     "kouho": "shogai-keikaku"
+    }
+   },
+   "shutten": {
+    "file": "honpen-04.pdf",
+    "page": 22
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "⑳",
+   "bunya": "循環型社会",
+   "aite": {
+    "yobikata": "日野町一般廃棄物処理実施計画"
+   },
+   "shutten": {
+    "file": "honpen-04.pdf",
+    "page": 24
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "⑳",
+   "bunya": "循環型社会",
+   "aite": {
+    "yobikata": "食品ロス削減推進計画(県)"
+   },
+   "shutten": {
+    "file": "honpen-04.pdf",
+    "page": 24
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "㉑",
+   "bunya": "環境共生",
+   "aite": {
+    "yobikata": "日野町生活排水対策推進計画"
+   },
+   "shutten": {
+    "file": "honpen-04.pdf",
+    "page": 26
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "㉒",
+   "bunya": "防犯・交通安全",
+   "aite": {
+    "yobikata": "日野町交通安全計画"
+   },
+   "shutten": {
+    "file": "honpen-05.pdf",
+    "page": 2
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "㉓",
+   "bunya": "防災・消防",
+   "aite": {
+    "yobikata": "日野町地域防災計画",
+    "id": "bosai",
+    "ate": {
+     "dan": "seiki"
+    }
+   },
+   "shutten": {
+    "file": "honpen-05.pdf",
+    "page": 4
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "㉓",
+   "bunya": "防災・消防",
+   "aite": {
+    "yobikata": "日野町国土強靱化地域計画",
+    "id": "kyojin",
+    "ate": {
+     "dan": "seiki"
+    }
+   },
+   "shutten": {
+    "file": "honpen-05.pdf",
+    "page": 4
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "㉔",
+   "bunya": "都市計画",
+   "aite": {
+    "yobikata": "日野町国土利用計画",
+    "id": "kokudoriyou",
+    "ate": {
+     "dan": "seiki"
+    }
+   },
+   "shutten": {
+    "file": "honpen-05.pdf",
+    "page": 6
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "㉔",
+   "bunya": "都市計画",
+   "aite": {
+    "yobikata": "日野町都市計画マスタープラン",
+    "id": "toshimaster",
+    "ate": {
+     "dan": "seiki"
+    }
+   },
+   "shutten": {
+    "file": "honpen-05.pdf",
+    "page": 6
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "㉔",
+   "bunya": "都市計画",
+   "aite": {
+    "yobikata": "日野農業振興地域整備計画"
+   },
+   "shutten": {
+    "file": "honpen-05.pdf",
+    "page": 6
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "㉕",
+   "bunya": "公共交通",
+   "aite": {
+    "yobikata": "地域公共交通計画(R4策定予定)"
+   },
+   "shutten": {
+    "file": "honpen-05.pdf",
+    "page": 8
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "㉕",
+   "bunya": "公共交通",
+   "aite": {
+    "yobikata": "日野町都市計画マスタープラン",
+    "id": "toshimaster",
+    "ate": {
+     "dan": "seiki"
+    }
+   },
+   "shutten": {
+    "file": "honpen-05.pdf",
+    "page": 8
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "㉖",
+   "bunya": "住環境",
+   "aite": {
+    "yobikata": "日野町既存建築物耐震改修促進計画",
+    "id": "taishin",
+    "ate": {
+     "dan": "betsumei",
+     "series": "taishin"
+    }
+   },
+   "shutten": {
+    "file": "honpen-05.pdf",
+    "page": 10
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "㉖",
+   "bunya": "住環境",
+   "aite": {
+    "yobikata": "日野町国土強靱化地域計画",
+    "id": "kyojin",
+    "ate": {
+     "dan": "seiki"
+    }
+   },
+   "shutten": {
+    "file": "honpen-05.pdf",
+    "page": 10
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "㉖",
+   "bunya": "住環境",
+   "aite": {
+    "yobikata": "日野町住生活基本計画",
+    "id": "jyuseikatsu",
+    "ate": {
+     "dan": "seiki"
+    }
+   },
+   "shutten": {
+    "file": "honpen-05.pdf",
+    "page": 10
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "㉖",
+   "bunya": "住環境",
+   "aite": {
+    "yobikata": "日野町空家等対策計画"
+   },
+   "shutten": {
+    "file": "honpen-05.pdf",
+    "page": 10
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "㉖",
+   "bunya": "住環境",
+   "aite": {
+    "yobikata": "日野町都市計画マスタープラン",
+    "id": "toshimaster",
+    "ate": {
+     "dan": "seiki"
+    }
+   },
+   "shutten": {
+    "file": "honpen-05.pdf",
+    "page": 10
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "㉗",
+   "bunya": "上水道・下水道",
+   "aite": {
+    "yobikata": "日野町水道事業資産管理(アセットマネジメント)"
+   },
+   "shutten": {
+    "file": "honpen-05.pdf",
+    "page": 12
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "㉗",
+   "bunya": "上水道・下水道",
+   "aite": {
+    "yobikata": "日野町水道事業管路耐震化・更新計画"
+   },
+   "shutten": {
+    "file": "honpen-05.pdf",
+    "page": 12
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "㉗",
+   "bunya": "上水道・下水道",
+   "aite": {
+    "yobikata": "日野町水道事業基本計画"
+   },
+   "shutten": {
+    "file": "honpen-05.pdf",
+    "page": 12
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "㉗",
+   "bunya": "上水道・下水道",
+   "aite": {
+    "yobikata": "日野町水道ビジョン",
+    "ate": {
+     "dan": "keiretsu",
+     "series": "suido",
+     "kouho": "suido2"
+    }
+   },
+   "shutten": {
+    "file": "honpen-05.pdf",
+    "page": 12
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "㉗",
+   "bunya": "上水道・下水道",
+   "aite": {
+    "yobikata": "日野町下水道ストックマネジメント計画"
+   },
+   "shutten": {
+    "file": "honpen-05.pdf",
+    "page": 12
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "㉗",
+   "bunya": "上水道・下水道",
+   "aite": {
+    "yobikata": "日野町農業集落排水施設最適整備構想"
+   },
+   "shutten": {
+    "file": "honpen-05.pdf",
+    "page": 12
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "㉘",
+   "bunya": "景観",
+   "aite": {
+    "yobikata": "ふるさと滋賀の風景を守り育てる条例"
+   },
+   "shutten": {
+    "file": "honpen-05.pdf",
+    "page": 14
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "㉘",
+   "bunya": "景観",
+   "aite": {
+    "yobikata": "滋賀県屋外広告物条例"
+   },
+   "shutten": {
+    "file": "honpen-05.pdf",
+    "page": 14
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "㉚",
+   "bunya": "進取のまちづくり",
+   "aite": {
+    "yobikata": "日野町教育振興基本計画",
+    "ate": {
+     "dan": "keiretsu",
+     "series": "kyoiku",
+     "kouho": "kyoiku4"
+    }
+   },
+   "shutten": {
+    "file": "honpen-05.pdf",
+    "page": 18
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "㉛",
+   "bunya": "交流・移住",
+   "aite": {
+    "yobikata": "日野町空家等対策計画"
+   },
+   "shutten": {
+    "file": "honpen-05.pdf",
+    "page": 20
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "㉜",
+   "bunya": "公共施設",
+   "aite": {
+    "yobikata": "日野町公共施設等総合管理計画",
+    "id": "kokyo-kanri",
+    "ate": {
+     "dan": "betsumei",
+     "series": "kokyo-kanri"
+    }
+   },
+   "shutten": {
+    "file": "honpen-05.pdf",
+    "page": 22
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "㉜",
+   "bunya": "公共施設",
+   "aite": {
+    "yobikata": "日野町林道施設長寿命化計画"
+   },
+   "shutten": {
+    "file": "honpen-05.pdf",
+    "page": 22
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "㉜",
+   "bunya": "公共施設",
+   "aite": {
+    "yobikata": "町民会館わたむきホール虹長寿命化計画"
+   },
+   "shutten": {
+    "file": "honpen-05.pdf",
+    "page": 22
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "㉜",
+   "bunya": "公共施設",
+   "aite": {
+    "yobikata": "日野町下水道ストックマネジメント計画"
+   },
+   "shutten": {
+    "file": "honpen-05.pdf",
+    "page": 22
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "㉜",
+   "bunya": "公共施設",
+   "aite": {
+    "yobikata": "日野町学校施設の長寿命化計画"
+   },
+   "shutten": {
+    "file": "honpen-05.pdf",
+    "page": 22
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "㉜",
+   "bunya": "公共施設",
+   "aite": {
+    "yobikata": "日野町農業集落排水施設最適整備構想"
+   },
+   "shutten": {
+    "file": "honpen-05.pdf",
+    "page": 22
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "㉜",
+   "bunya": "公共施設",
+   "aite": {
+    "yobikata": "日野町公園施設長寿命化計画"
+   },
+   "shutten": {
+    "file": "honpen-05.pdf",
+    "page": 22
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "㉜",
+   "bunya": "公共施設",
+   "aite": {
+    "yobikata": "日野町水道事業基本計画"
+   },
+   "shutten": {
+    "file": "honpen-05.pdf",
+    "page": 22
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "㉜",
+   "bunya": "公共施設",
+   "aite": {
+    "yobikata": "日野町町営住宅長寿命化計画",
+    "id": "jyutaku-choju",
+    "ate": {
+     "dan": "betsumei",
+     "series": "jyutaku-choju"
+    }
+   },
+   "shutten": {
+    "file": "honpen-05.pdf",
+    "page": 22
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "㉜",
+   "bunya": "公共施設",
+   "aite": {
+    "yobikata": "日野町水道事業管路耐震化・更新計画"
+   },
+   "shutten": {
+    "file": "honpen-05.pdf",
+    "page": 22
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "㉜",
+   "bunya": "公共施設",
+   "aite": {
+    "yobikata": "日野町立地区公民館長寿命化計画"
+   },
+   "shutten": {
+    "file": "honpen-05.pdf",
+    "page": 22
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "㉜",
+   "bunya": "公共施設",
+   "aite": {
+    "yobikata": "日野町水道事業資産管理(アセットマネジメント)"
+   },
+   "shutten": {
+    "file": "honpen-05.pdf",
+    "page": 22
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "㉜",
+   "bunya": "公共施設",
+   "aite": {
+    "yobikata": "日野町立図書館長寿命化計画"
+   },
+   "shutten": {
+    "file": "honpen-05.pdf",
+    "page": 22
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "㉜",
+   "bunya": "公共施設",
+   "aite": {
+    "yobikata": "日野町水道ビジョン",
+    "ate": {
+     "dan": "keiretsu",
+     "series": "suido",
+     "kouho": "suido2"
+    }
+   },
+   "shutten": {
+    "file": "honpen-05.pdf",
+    "page": 22
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "㉜",
+   "bunya": "公共施設",
+   "aite": {
+    "yobikata": "日野町橋梁長寿命化修繕計画",
+    "id": "kyoryo",
+    "ate": {
+     "dan": "betsumei",
+     "series": "kyoryo"
+    }
+   },
+   "shutten": {
+    "file": "honpen-05.pdf",
+    "page": 22
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "㉜",
+   "bunya": "公共施設",
+   "aite": {
+    "yobikata": "日野町水道施設耐震診断基礎調査及び耐震基本計画"
+   },
+   "shutten": {
+    "file": "honpen-05.pdf",
+    "page": 22
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "㉜",
+   "bunya": "公共施設",
+   "aite": {
+    "yobikata": "日野町道路舗装修繕計画"
+   },
+   "shutten": {
+    "file": "honpen-05.pdf",
+    "page": 22
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "㉜",
+   "bunya": "公共施設",
+   "aite": {
+    "yobikata": "日野町水道事業経営戦略"
+   },
+   "shutten": {
+    "file": "honpen-05.pdf",
+    "page": 22
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "㉜",
+   "bunya": "公共施設",
+   "aite": {
+    "yobikata": "日野町農道施設(トンネル)長寿命化計画"
+   },
+   "shutten": {
+    "file": "honpen-05.pdf",
+    "page": 22
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "㉜",
+   "bunya": "公共施設",
+   "aite": {
+    "yobikata": "日野町農道施設(橋梁)長寿命化計画"
+   },
+   "shutten": {
+    "file": "honpen-05.pdf",
+    "page": 22
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "㉝",
+   "bunya": "行政運営",
+   "aite": {
+    "yobikata": "日野町人材育成基本方針"
+   },
+   "shutten": {
+    "file": "honpen-05.pdf",
+    "page": 24
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "㉝",
+   "bunya": "行政運営",
+   "aite": {
+    "yobikata": "日野町障がい者活躍推進計画"
+   },
+   "shutten": {
+    "file": "honpen-05.pdf",
+    "page": 24
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "㉝",
+   "bunya": "行政運営",
+   "aite": {
+    "yobikata": "女性職員の活躍の推進に関する特定事業主行動計画"
+   },
+   "shutten": {
+    "file": "honpen-05.pdf",
+    "page": 24
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "㉞",
+   "bunya": "財政基盤",
+   "aite": {
+    "yobikata": "日野町町税・国民健康保険税滞納整理基本方針"
+   },
+   "shutten": {
+    "file": "honpen-05.pdf",
+    "page": 26
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "㉞",
+   "bunya": "財政基盤",
+   "aite": {
+    "yobikata": "日野町債権管理マニュアル"
+   },
+   "shutten": {
+    "file": "honpen-05.pdf",
+    "page": 26
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  },
+  {
+   "bunya_no": "㉞",
+   "bunya": "財政基盤",
+   "aite": {
+    "yobikata": "日野町中長期財政見通し"
+   },
+   "shutten": {
+    "file": "honpen-05.pdf",
+    "page": 26
+   },
+   "kihyo": "dash",
+   "kenshu": {
+    "intro": "照合表に行なし",
+    "jigyosu": {
+     "checked": "✓",
+     "reviewer": "kken78",
+     "date": "2026-10-12"
+    }
+   }
+  }
+ ]
 }

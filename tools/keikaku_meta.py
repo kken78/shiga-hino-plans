@@ -164,6 +164,125 @@ def check_date_parts(machine, ji):
     return None
 
 
+# 年・年度・年月日の読み(§13.6)。原文の字から道具が読む。読み手の値は使わない
+YEAR_NOTE = re.compile(r"\((?:\d{4}|令和(?:元|\d{1,2})|平成(?:元|\d{1,2})|昭和\d{1,2})(?:年度|年)?\)")
+DATE_TOK = re.compile(r"(?:(令和|平成|昭和)?(元|\d{1,4})年(?!間|後)(度)?)?(?:(\d{1,2})月(?:(\d{1,2})日)?)?")
+KIKAN_GO = ["基準年次", "目標年次", "目標年度", "開始年度", "始期", "終期"]
+
+
+def _prep_date(s):
+    n = re.sub(r"\s+", "", unicodedata.normalize("NFKC", s or ""))
+    n = re.sub(r"(\d{4})\.(\d{1,2})\.(\d{1,2})", r"\1年\2月\3日", n)       # 2022.8.22
+    n = re.sub(r"(?<=[~〜～\-])(\d{1,2})\.(\d{1,2})", r"\1月\2日", n)          # ～12.31
+    return YEAR_NOTE.sub("", n)                                                 # 令和5年度(2023年度)・令和7(2025)年度・令和6年(2024年)度
+
+
+def date_tokens(s, inherit_year=None):
+    """字の中の年・年度・年月・年月日を、出てくる順に読む。[{y, do, m, d, gengo}]。
+    元号の無い2桁までの年は、前の元号を引き継ぐ(gengo に印)。年の無い月は、前の年か inherit_year を引き継ぐ。"""
+    n = _prep_date(s)
+    out, era, year = [], None, inherit_year
+    for m in DATE_TOK.finditer(n):
+        e, y, do, mo, d = m.groups()
+        if y is None and mo is None:
+            continue
+        note = ""
+        if y is not None:
+            if e:
+                era, yv = e, ERA[e] + (1 if y == "元" else int(y))
+            elif len(y) == 4:
+                era, yv = None, int(y)
+            elif era:
+                yv, note = ERA[era] + int(y), "gengo"
+            else:
+                continue
+            year = yv
+        else:
+            if year is None:
+                continue
+            yv, note = year, "nen"
+        out.append({"y": yv, "do": bool(do), "m": int(mo) if mo else None, "d": int(d) if d else None, "hiki": note,
+                    "end": m.end()})
+    return out
+
+
+def _fmt(t):
+    return f"{t['y']}" + (f"-{t['m']:02d}" if t["m"] else "") + (f"-{t['d']:02d}" if t["d"] else "")
+
+
+def read_kikan(ji):
+    """計画期間の字 ji から {tani, start, end, go, dogu_yomi}。読めなければ None。"""
+    toks = date_tokens(ji)
+    if not toks:
+        return None
+    n = _prep_date(ji)
+    if any(t["m"] for t in toks):
+        tani, val = "年月日", _fmt
+    elif all(t["do"] for t in toks):
+        tani, val = "年度", (lambda t: t["y"])
+    else:
+        tani, val = "年", (lambda t: t["y"])
+    if len(toks) >= 2:
+        start, end = val(toks[0]), val(toks[-1])
+    else:
+        tail = n[toks[0]["end"]:]
+        if any(w in tail[:6] for w in ("目標年次", "目標年度", "まで", "終期")) or "至" in n[:n.find(tail) if tail else len(n)]:
+            start, end = None, val(toks[0])
+        else:
+            start, end = val(toks[0]), None
+    notes = []
+    if any(t["hiki"] == "gengo" for t in toks):
+        notes.append("元号の無い年を、前の元号で読んだ")
+    go = sorted((w for w in KIKAN_GO if w in n), key=n.find)
+    return {"tani": tani, "start": start, "end": end, **({"go": go} if go else {}), **({"dogu_yomi": notes} if notes else {})}
+
+
+def read_ym(ji):
+    toks = date_tokens(ji)
+    return _fmt({**toks[0], "d": None}) if toks else None
+
+
+HEAD_NOTE = "時期の字を引用の頭から取った"
+NEN_RE = re.compile(r"(?:令和|平成|昭和)(?:元|\d{1,2})年|(?<!\d)(?:19|20)\d\d(?:年|\.)")
+
+
+def read_keika_jiki(it, pid, pages):
+    """経過の時期。jiki_ji が空で、引用の頭が月日なら jiki_ji を引用の頭から取る。年の無い時期は、出典のページで引用より前にある
+    最後の年の字を引き継ぐ(nen_hikitsugi)。(jiki_ji, jiki, nen_hikitsugi, dogu_yomi)"""
+    ji, notes = it.get("jiki_ji", ""), []
+    q = norm(it.get("inyo", ""))
+    if ji and HEAD_NOTE in (it.get("dogu_yomi") or []):   # 前に道具が引用の頭から取った字(検証で読み直すとき)
+        m = re.match(r"\d{1,2}月(?:\d{1,2}日)?", q)
+        if m and m.group(0) == ji:
+            notes.append(HEAD_NOTE)
+    if not ji:
+        m = re.match(r"\d{1,2}月(?:\d{1,2}日)?", q)
+        if not m:
+            return "", "", None, []
+        ji = m.group(0)
+        notes.append(HEAD_NOTE)
+    toks = date_tokens(ji)
+    nen = None
+    if not toks and pages is not None:
+        s = it.get("shutten") or {}
+        for t in pages.joined(pid, s.get("file"), s.get("page"), s.get("page_end", s.get("page"))) \
+                if _s(s.get("file")) and isinstance(s.get("page"), int) and pages.count(pid, s["file"]) >= s.get("page_end", s["page"]) else []:
+            i = t.find(q)
+            if i < 0:
+                continue
+            found = NEN_RE.findall(t[:i])
+            if found:
+                nen = found[-1].rstrip(".")
+                if nen.isdigit():
+                    nen += "年"
+                toks = date_tokens(ji, inherit_year=date_tokens(nen)[0]["y"])
+                notes.append("年の字が行に無く、上の行の年を引き継いだ")
+            break
+    if not toks:
+        return ji, "", None, notes
+    return ji, "/".join(_fmt(t) for t in toks[:2]), nen, notes
+
+
 def kankei_shurui(go, muki):
     for w, k in KANKEI_GO:
         if w in go:
@@ -400,9 +519,9 @@ def check_item(lst, it, pid, yomu, pages, manifest, mihon):
     # 見出しの引用(§13.4): 一覧の見出し(「３）関連計画」など)の下に並ぶ項目は、関係の言葉が見出しにある。見出しの字を別に持つ
     mid = it.get("midashi")
     if mid is not None:
-        if lst != "kankei" or not isinstance(mid, dict) or not isinstance(mid.get("page"), int) \
+        if lst not in ("kankei", "keika") or not isinstance(mid, dict) or not isinstance(mid.get("page"), int) \
                 or not _s(mid.get("inyo")) or not mid["inyo"]:
-            errs.append("midashi は kankei だけに、{page, inyo} の形で書く")
+            errs.append("midashi は kankei・keika だけに、{page, inyo} の形で書く")
         elif isinstance(s, dict) and s.get("file") in yomu:
             mp = mid["page"]
             if not (1 <= mp <= pages.count(pid, s["file"])) or mp > s.get("page", 0):
@@ -420,7 +539,7 @@ def check_item(lst, it, pid, yomu, pages, manifest, mihon):
                 errs.append(f"horei の字 {it['horei']!r} が出典のページに無い")
         if _need_str(it, "jo", errs, allow_empty=True):
             _in_inyo(it, "jo", it["jo"], errs)
-        if "hojo_na" in it and _need_str(it, "hojo_na", errs):
+        if "hojo_na" in it and _need_str(it, "hojo_na", errs):   # 書かれていなければ欄を省く(空の字は道具が除く)
             _in_inyo(it, "hojo_na", it["hojo_na"], errs)
     elif lst == "hotei":
         if _need_str(it, "go", errs):
@@ -452,48 +571,39 @@ def check_item(lst, it, pid, yomu, pages, manifest, mihon):
             _in_inyo(it, "shu", it["shu"], errs)
         if _need_str(it, "ji", errs):
             _in_inyo(it, "ji", it["ji"], errs)
-            ym = it.get("ym")
-            if not _s(ym) or not re.fullmatch(r"\d{4}(-\d{2})?", ym):
-                errs.append(f"ym は YYYY か YYYY-MM: {ym!r}")
-            else:
-                why = check_date_parts(ym, it["ji"])
-                if why:
-                    errs.append(f"ym: {why}")
+            want = read_ym(it["ji"])
+            if want is None:
+                errs.append(f"ji {it['ji']!r} から年月が読めない")
+            elif it.get("ym") != want:
+                errs.append(f"ym は {want!r}(ji から道具が読む。§13.6): {it.get('ym')!r}")
     elif lst == "kikan":
         if _need_str(it, "ji", errs):
             _in_inyo(it, "ji", it["ji"], errs)
-            ys = years_in(it["ji"])
-            for k in ("start", "end"):
-                v = it.get(k)
-                if v is None:
-                    continue
-                if not isinstance(v, int) or v not in ys:
-                    errs.append(f"{k} {v!r} が原文の字 {it['ji']!r} の年(西暦に換えたもの)に無い")
-            if it.get("start") is None and it.get("end") is None:
-                errs.append("start と end の少なくとも一方が要る")
-            if it.get("tani") not in ("年度", "年"):
-                errs.append(f"tani は「年度」か「年」: {it.get('tani')!r}")
-            elif it["tani"] not in unicodedata.normalize("NFKC", it["ji"]):
-                errs.append(f"tani の字 {it['tani']!r} が ji に無い")
+            want = read_kikan(it["ji"])
+            if want is None:
+                errs.append(f"ji {it['ji']!r} から期間が読めない")
+            else:
+                for k in ("start", "end", "tani", "go", "dogu_yomi"):
+                    if it.get(k) != want.get(k):
+                        errs.append(f"{k} は {want.get(k)!r}(ji から道具が読む。§13.6): {it.get(k)!r}")
     elif lst == "zengo":
         if it.get("mae_tsugi") not in ("mae", "tsugi"):
             errs.append(f"mae_tsugi は mae か tsugi: {it.get('mae_tsugi')!r}")
         check_aite(it, manifest, errs, mihon)
     elif lst == "keika":
         if _need_str(it, "na", errs):
-            _in_inyo(it, "na", it["na"], errs)
+            _in_inyo(it, "na", it["na"], errs, midashi=True)
             want = keika_shurui(it["na"])
             if it.get("shurui") != want:
                 errs.append(f"shurui は {want!r}(na から道具が付ける。§13.7): {it.get('shurui')!r}")
         if _need_str(it, "jiki_ji", errs, allow_empty=True):
             _in_inyo(it, "jiki_ji", it["jiki_ji"], errs)
-            jk = it.get("jiki")
-            if not _s(jk) or bool(jk) != bool(it["jiki_ji"]):
-                errs.append(f"jiki は jiki_ji があるときだけ、無いときは \"\": {jk!r}")
-            else:
-                why = check_date_parts(jk, it["jiki_ji"])
-                if why:
-                    errs.append(f"jiki: {why}")
+            ji, jk, nen, notes = read_keika_jiki(it, pid, pages)
+            if it["jiki_ji"] and not jk:
+                errs.append(f"jiki_ji {it['jiki_ji']!r} から時期が読めない")
+            for k, v in (("jiki_ji", ji), ("jiki", jk), ("nen_hikitsugi", nen), ("dogu_yomi", notes or None)):
+                if it.get(k) != v:
+                    errs.append(f"{k} は {v!r}(道具が原文の字から読む。§13.7): {it.get(k)!r}")
     elif lst == "sogo":
         for k in ("bunya_no", "bunya"):
             if _need_str(it, k, errs):
@@ -504,9 +614,11 @@ def check_item(lst, it, pid, yomu, pages, manifest, mihon):
 
 FIELDS = {"konkyo": ["horei", "jo", "hojo_na"], "hotei": ["go"], "jiko": ["go"],
           "kankei": ["go", "muki", "shurui", "aite"], "sakutei": ["shu", "ji", "ym"],
-          "kikan": ["ji", "start", "end", "tani"], "zengo": ["mae_tsugi", "aite"],
-          "keika": ["na", "jiki_ji", "jiki", "shurui"], "sogo": ["bunya_no", "bunya", "aite"]}
-DERIVED = {"kankei": ["shurui"], "keika": ["shurui"]}   # 道具が付ける欄(読み手は書かない。照合にも使わない)
+          "kikan": ["ji", "start", "end", "tani", "go", "dogu_yomi"], "zengo": ["mae_tsugi", "aite"],
+          "keika": ["na", "jiki_ji", "jiki", "shurui", "nen_hikitsugi", "dogu_yomi"], "sogo": ["bunya_no", "bunya", "aite"]}
+# 道具が原文の字から付ける欄(読み手の値は上書きする。2人の読みの照合にも使わない。§13.1)
+DERIVED = {"kankei": ["shurui"], "keika": ["shurui", "jiki", "nen_hikitsugi", "dogu_yomi"], "sakutei": ["ym"],
+           "kikan": ["start", "end", "tani", "go", "dogu_yomi"]}
 
 
 def _cmp_val(v):
@@ -528,11 +640,35 @@ def item_key(lst, it):
             m.get("page"), norm(m.get("inyo", "")))
 
 
-def fill_derived(lst, it):
+def fill_derived(lst, it, pid=None, pages=None):
+    """道具が原文の字から付ける欄(§13.1 の表の「道具」)。読み手の値は上書きする。"""
+    if not isinstance(it, dict):
+        return it
     if lst == "kankei" and _s(it.get("go")):
         it["shurui"] = kankei_shurui(it["go"], it.get("muki"))
     if lst == "keika" and _s(it.get("na")):
         it["shurui"] = keika_shurui(it["na"])
+    if lst == "konkyo" and it.get("hojo_na") == "":
+        it.pop("hojo_na")    # 空の字は、欄を省いたのと同じ(§13.1)
+    if lst == "sakutei" and _s(it.get("ji")):
+        ym = read_ym(it["ji"])
+        if ym:
+            it["ym"] = ym
+    if lst == "kikan" and _s(it.get("ji")):
+        for k in ("start", "end", "tani", "go", "dogu_yomi"):
+            it.pop(k, None)
+        r = read_kikan(it["ji"])
+        if r:
+            it.update(r)
+    if lst == "keika" and _s(it.get("inyo")):
+        ji, jk, nen, notes = read_keika_jiki(it, pid, pages)
+        it["jiki_ji"], it["jiki"] = ji, jk
+        it.pop("nen_hikitsugi", None)
+        it.pop("dogu_yomi", None)
+        if nen:
+            it["nen_hikitsugi"] = nen
+        if notes:
+            it["dogu_yomi"] = notes
     return it
 
 
@@ -554,27 +690,32 @@ def ledger_rows(d):
 
 
 def item_label(lst, it):
+    """台帳の label(項目の要点)と value(照らすもの = 原文の引用。見出しがあれば「見出し｜引用」)。"""
     a = it.get("aite") or {}
     aite = f"{a.get('id') or '-'}:{a.get('yobikata', '')}"
     if lst == "konkyo":
-        return f"{it['horei']}{it['jo']}", it.get("hojo_na", "")
-    if lst in ("hotei",):
-        return it["go"], it["go"]
-    if lst == "jiko":
-        return "・".join(it["go"]), "・".join(it["go"])
-    if lst == "kankei":
-        return f"{KANKEI_JA[it['shurui']]}/{aite}", it["go"]
-    if lst == "sakutei":
-        return f"{it['shu'] or '年月'}/{it['ji']}", it["ym"]
-    if lst == "kikan":
-        return it["ji"], f"{it.get('start') or ''}-{it.get('end') or ''}{it['tani']}"
-    if lst == "zengo":
-        return f"{'前の計画' if it['mae_tsugi'] == 'mae' else '次の計画'}/{aite}", it["mae_tsugi"]
-    if lst == "keika":
-        return f"{KEIKA_JA[it['shurui']]}/{it['na']}", it["jiki"]
-    if lst == "sogo":
-        return f"{it['bunya_no']}{it['bunya']}/{aite}", a.get("id", "")
-    raise ValueError(lst)
+        label = f"{it['horei']}{it['jo']}" + (f"/{it['hojo_na']}" if it.get("hojo_na") else "")
+    elif lst in ("hotei",):
+        label = it["go"]
+    elif lst == "jiko":
+        label = "・".join(it["go"])
+    elif lst == "kankei":
+        label = f"{KANKEI_JA[it['shurui']]}/{it['go']}/{aite}"
+    elif lst == "sakutei":
+        label = f"{it['shu'] or '年月'}/{it['ji']}/{it['ym']}"
+    elif lst == "kikan":
+        label = f"{it['ji']}/{it.get('start') or ''}-{it.get('end') or ''}{it['tani']}"
+    elif lst == "zengo":
+        label = f"{'前の計画' if it['mae_tsugi'] == 'mae' else '次の計画'}/{aite}"
+    elif lst == "keika":
+        label = f"{KEIKA_JA[it['shurui']]}/{it['na']}/{it['jiki']}"
+    elif lst == "sogo":
+        label = f"{it['bunya_no']}{it['bunya']}/{aite}"
+    else:
+        raise ValueError(lst)
+    m = it.get("midashi")
+    value = (f"{m['inyo']}｜" if isinstance(m, dict) else "") + it["inyo"]
+    return label, value.replace("\t", " ").replace("\n", " ")
 
 
 def write_ledger(pid, d, date):
@@ -653,7 +794,8 @@ def ichiran(metas, manifest):
         gy = ""
         if r[3] and r[3] in metas:
             back = sorted(by_pair.get((r[3], r[0]), set()))
-            gy = ",".join(back) if back else "(相手は述べていない)"
+            g = metas[r[3]].get("genten")
+            gy = ",".join(back) if back else ("(相手は述べていない)" if g == "あり" else f"(相手の原典は{g})")
         ja = KANKEI_JA.get(r[1], {"mae": "前の計画", "tsugi": "次の計画"}.get(r[1], "総合計画の分野"))
         kankei.append([r[0], r[1], ja, r[2], r[3], r[4], r[5], gy, r[6]])
     nashi = [["kara", "shurui", "aite_yobikata", "hakko", "shutten"]]
@@ -689,8 +831,13 @@ def ichiran(metas, manifest):
         for it in its:
             if ms == "" and me == "":
                 h = "manifest に start・end が無い"
+            elif it["tani"] == "年月日":
+                h = "計画は年月日で書いている(比べない)"
             elif it["tani"] != "年度":
                 h = "計画は「年」で書いている(比べない)"
+            elif it.get("end") is None or it.get("start") is None:
+                k, v = ("start", ms) if it.get("end") is None else ("end", me)
+                h = f"計画は{'初め' if k == 'start' else '終わり'}の年度だけを述べている(" + ("一致" if it.get(k) == (v or None) else "不一致") + ")"
             else:
                 h = "一致" if (it.get("start"), it.get("end")) == (ms or None, me or None) else "不一致"
             kikan.append([pid, it["ji"], it.get("start") or "", it.get("end") or "", it["tani"], ms, me,
@@ -698,8 +845,54 @@ def ichiran(metas, manifest):
     return {"kankei.tsv": kankei, "aite-nashi.tsv": nashi, "mujun.tsv": mujun, "kikan.tsv": kikan}
 
 
+def name_key(s):
+    """計画の名前を当てるための字(§13.8): NFKC・空白を除く・「日野町」と期(第N期・第N次)と「」を除く。"""
+    n = re.sub(r"\s+", "", unicodedata.normalize("NFKC", s or ""))
+    n = re.sub(r"\(?第\d+[期次]\)?", "", n.replace("日野町", ""))
+    return n.replace("「", "").replace("」", "")
+
+
+def sogo6_kobetsu(manifest):
+    """第６次日野町総合計画の分野ごとの「関連する個別計画」(sogo6.json の programs の intro)を、計画の id に当てた表(§13.8)。
+    原典の文字が無いので、メタデータには入れない。当てるのは名前の字(name_key)が manifest の名前と同じときだけ。"""
+    d = json.loads((ROOT / "data" / "plans" / "sogo6.json").read_text(encoding="utf-8"))
+    keys = defaultdict(list)
+    for pid, m in manifest.items():
+        keys[name_key(m["name"])].append(pid)
+    led = {}
+    lp = ROOT / "data" / "audit_log" / "sogo6.tsv"
+    for line in lp.read_text(encoding="utf-8").splitlines()[2:]:
+        c = line.split("\t")
+        if len(c) > 10 and c[3] == "programs" and c[5] == "事業数":
+            led[c[8]] = c[10]
+    rows = [["bunya_no", "bunya", "jun", "yobikata", "id", "kouho", "shutten", "kenshu"]]
+    for t in d["tabs"]:
+        for b in t["blocks"]:
+            if b.get("type") != "programs":
+                continue
+            for g in b["groups"]:
+                for x in [g] + g.get("subgroups", []):
+                    for e in x.get("intro", []) or []:
+                        if e.get("h") != "関連する個別計画":
+                            continue
+                        for j, name in enumerate(e["b"].split("／"), 1):
+                            ids = keys.get(name_key(name), [])
+                            # 期のある計画(manifest の名前に第N期・第N次がある)を、期の無い呼び方で挙げたときは当てない(§13.3)
+                            if ids and not re.search(r"第\d+[期次]", unicodedata.normalize("NFKC", name)) and \
+                                    any(re.search(r"第\d+[期次]", unicodedata.normalize("NFKC", manifest[i]["name"])) for i in ids):
+                                ids = ids + [""]
+                            rv = led.get(b["source"], "")
+                            ken = ("照合表に行なし(同じブロックの事業数の行は"
+                                   + ("人の確認 " + rv if rv and not rv.startswith("auto:") else (rv or "台帳に行なし")) + ")")
+                            real = [i for i in ids if i]
+                            rows.append([g["no"], g["name"], j, name, real[0] if len(ids) == 1 else "",
+                                         ",".join(real) if len(ids) > 1 else "", f"sogo6.json {b['source']}", ken])
+    return rows
+
+
 def cmd_ichiran():
     tables = ichiran(load_all_meta(), load_manifest())
+    tables["sogo6-kobetsu.tsv"] = sogo6_kobetsu(load_manifest())
     BUILD.mkdir(parents=True, exist_ok=True)
     for name, rows in tables.items():
         (BUILD / name).write_text("".join("\t".join(str(c) for c in r) + "\n" for r in rows), encoding="utf-8")
@@ -967,7 +1160,7 @@ def check_out(o, manifest, index, pages, zairyo_rec=None):
             errs.append(f"{pid}: data/meta/{pid}.json が無い(--init)")
             continue
         base = json.loads(metap.read_text(encoding="utf-8"))
-        d = to_meta(base, k, "ai2")
+        d = to_meta(base, k, "ai2", pages)
         for w, m in validate(d, metap, pages, manifest, index):
             errs.append(f"{pid} {w}: {m}")
         for key in k:
@@ -976,7 +1169,7 @@ def check_out(o, manifest, index, pages, zairyo_rec=None):
     return errs
 
 
-def to_meta(base, k, kihyo):
+def to_meta(base, k, kihyo, pages=None):
     d = {kk: v for kk, v in base.items()}
     d["zu_yomenai"] = k.get("zu_yomenai", 0)
     for lst in LISTS:
@@ -984,7 +1177,7 @@ def to_meta(base, k, kihyo):
         for it in k.get(lst, []) or []:
             it = dict(it) if isinstance(it, dict) else it
             if isinstance(it, dict):
-                fill_derived(lst, it)
+                fill_derived(lst, it, base.get("id"), pages)
                 it["kihyo"] = kihyo
             items.append(it)
         d[lst] = items
@@ -1008,8 +1201,15 @@ def cmd_check_out(path, yomi):
     return 1 if errs else 0
 
 
-def compare(ka, kb):
-    """2人の読み(計画1つ分)を照らす。(同じ項目の並び {lst: [...]}, 違いの行の並び)"""
+def compare(ka, kb, pid=None, pages=None):
+    """2人の読み(計画1つ分)を照らす。道具が原文の字から付ける欄を、2人の読みの両方に付けてから照らす。
+    (同じ項目の並び {lst: [...]}, 違いの行の並び)"""
+    import copy
+    ka, kb = copy.deepcopy(ka), copy.deepcopy(kb)
+    for k in (ka, kb):
+        for lst in LISTS:
+            for it in k.get(lst, []) or []:
+                fill_derived(lst, it, pid, pages)
     same, diff = {}, []
     for lst in LISTS:
         ia = {item_key(lst, it): it for it in ka.get(lst, []) or []}
@@ -1051,7 +1251,7 @@ def cmd_torikomi(taba, fa, fb, yomi, date):
     n_same = n_diff = 0
     for pid in sorted(oa["keikaku"]):
         ka, kb = oa["keikaku"][pid], ob["keikaku"].get(pid, {})
-        same, diff = compare(ka, kb)
+        same, diff = compare(ka, kb, pid, pages)
         base = json.loads((META_DIR / f"{pid}.json").read_text(encoding="utf-8"))
         hito = {lst: [it for it in base.get(lst, []) if it.get("kihyo") == "hito"] for lst in LISTS}
         k = {lst: same[lst] for lst in LISTS}
@@ -1059,7 +1259,7 @@ def cmd_torikomi(taba, fa, fb, yomi, date):
         k["zu_yomenai"] = za if za == zb else base.get("zu_yomenai", 0)
         if za != zb:
             rows.append([taba, pid, "zu_yomenai", "a・b", "", "", f"a {za}・b {zb}"])
-        d = to_meta(base, k, "ai2")
+        d = to_meta(base, k, "ai2", pages)
         for lst in LISTS:   # 人が決めた項目は残し、同じ鍵の ai2 は入れない
             hk = {item_key(lst, it) for it in hito[lst]}
             d[lst] = hito[lst] + [it for it in d[lst] if item_key(lst, it) not in hk]
@@ -1097,7 +1297,8 @@ def mihon_context():
           "「見本町地域福祉計画」と整合を図り、\n当町の見本行政に係る総合的な計画として位置付けます。\n"
           "２ 計画の期間\n本計画の期間は、令和７年度から令和 11 年度までの５年間とします。\n"
           "前の計画である「第２期見本計画」を継承します。\n"
-          "３ 策定の経過\n2024.5.24\n～6.14\n見本計画\nパブリックコメント\n令和６年 10 月２日 ★第１回 見本会議\n")
+          "３ 策定の経過\n2024.5.24\n～6.14\n見本計画\nパブリックコメント\n令和６年 10 月２日 ★第１回 見本会議\n"
+          "11 月５日 ★第２回\n")
     fake = {("_metatest", "honpen.pdf", "text_raw"): [p1, p2], ("_metatest", "honpen.pdf", "text"): [p1, p2],
             ("_metatest", "gaiyo.pdf", "text_raw"): [""], ("_metatest", "gaiyo.pdf", "text"): [""]}
     manifest = {"sogo6": {}, "chiiki-fukushi4": {}}
@@ -1133,10 +1334,11 @@ def selftest():
     expect(mut(lambda d: d["kankei"][1]["aite"].__setitem__("id", "nai")), "manifest に無い", "相手の id が manifest に無い")
     expect(mut(lambda d: d["kankei"][1].__setitem__("shurui", "seigo")), "shurui は", "関係の種類が言葉と合わない")
     expect(mut(lambda d: d["kankei"][1].pop("muki")), "muki", "上位の言葉に向きが無い")
-    expect(mut(lambda d: d["sakutei"][0].__setitem__("ym", "2025-04")), "月 4", "年月の月が原文と違う")
-    expect(mut(lambda d: d["sakutei"][0].__setitem__("ym", "2024-03")), "年 2024", "年月の年が原文と違う")
-    expect(mut(lambda d: d["kikan"][0].__setitem__("end", 2030)), "end 2030", "期間の終わりが原文と違う")
-    expect(mut(lambda d: d["keika"][0].__setitem__("jiki", "2024-05-25/2024-06-14")), "日 25", "経過の日が原文と違う")
+    expect(mut(lambda d: d["sakutei"][0].__setitem__("ym", "2025-04")), "ym は", "年月の月が原文と違う")
+    expect(mut(lambda d: d["sakutei"][0].__setitem__("ym", "2024-03")), "ym は", "年月の年が原文と違う")
+    expect(mut(lambda d: d["kikan"][0].__setitem__("end", 2030)), "end は", "期間の終わりが原文と違う")
+    expect(mut(lambda d: d["kikan"][0].__setitem__("tani", "年")), "tani は", "期間の単位が原文と違う")
+    expect(mut(lambda d: d["keika"][0].__setitem__("jiki", "2024-05-25/2024-06-14")), "jiki は", "経過の日が原文と違う")
     expect(mut(lambda d: d["keika"][0].__setitem__("shurui", "kaigi")), "shurui は", "経過の種類が名前と合わない")
     expect(mut(lambda d: d["konkyo"][0].__setitem__("jo", "第 11 条")), "jo の字", "条が引用に無い")
     expect(mut(lambda d: d["konkyo"][0].__setitem__("horei", "別の法")), "horei の字", "法令の名前がページに無い")
@@ -1162,6 +1364,37 @@ def selftest():
         midashi_ok2(d)
         d["kankei"][2].pop("midashi")
     expect(mut(midashi_ng), "go の字 '位置付け'", "見出しが無い")
+    # 期間・年月・時期の読み(§13.6・§13.7)
+    for ji, want in (("令和６年度～11 年度の６年間", (2024, 2029, "年度")), ("令和 4 年度 ～ 8 年度", (2022, 2026, "年度")),
+                     ("令和 6 年(2024 年)度から令和 8 年(2026 年)度までの 3 年間", (2024, 2026, "年度")),
+                     ("令和８年４月１日から令和１１年３月３１日までの３年間", ("2026-04-01", "2029-03-31", "年月日")),
+                     ("令和3年を基準年次とし、令和13年を目標年次", (2021, 2031, "年")),
+                     ("２０２０（令和２）年度から２０２４（令和６）年度までの５年間", (2020, 2024, "年度")),
+                     ("令和３年度から５年間", (2021, None, "年度")), ("令和 7（2025）年から 20 年後の令和 27（2045）年", (2025, 2045, "年"))):
+        r = read_kikan(ji)
+        got = (r["start"], r["end"], r["tani"]) if r else None
+        if got == want:
+            n_ok += 1
+        else:
+            n_ng += 1
+            print(f"NG 期間の読み {ji}: {got}(期待 {want})")
+    row = {"na": "第２回", "jiki_ji": "", "shutten": {"file": "honpen.pdf", "page": 2}, "inyo": "11 月５日 ★第２回"}
+    fill_derived("keika", row, "_metatest", pages)
+    if (row["jiki_ji"], row["jiki"], row.get("nen_hikitsugi")) == ("11月5日", "2024-11-05", "令和6年"):
+        n_ok += 1
+    else:
+        n_ng += 1
+        print(f"NG 上の行の年の引き継ぎ: {row}")
+    d = copy.deepcopy(mihon)
+    d["keika"].append(row | {"kihyo": "mihon", "midashi": {"page": 2, "inyo": "３ 策定の経過"}})
+    expect(d, None, "年を引き継いだ経過の行が通る")
+    k = {"horei": "見本法", "jo": "", "hojo_na": ""}
+    fill_derived("konkyo", k)
+    if "hojo_na" not in k:
+        n_ok += 1
+    else:
+        n_ng += 1
+        print("NG 空の hojo_na が残った")
     # 関係の種類の付け方
     for go, muki, want in (("上位計画", "aite", "joui"), ("上位計画", "jibun", "kai"), ("最上位計画", None, "saijoui"),
                            ("整合を図", None, "seigo"), ("勘案し", None, "kanan"), ("即する", None, "sokusu"),

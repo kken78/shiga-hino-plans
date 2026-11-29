@@ -411,7 +411,9 @@ text_method(原典の文字を作った道具。空欄は作っていない行)/
 **作業として残っているもの**
 - [ ] 計画のメタデータ(PLAN_SCHEMA §13・DESIGN.md ADR-19。2026-11-30 に文書と道具を入れた)の読み取り。束0 を生成AIの読み手2人で読み、
   `python3 tools/keikaku_meta.py --torikomi` で取り込み、違いの一覧で決まりの不備を見てから、束1〜8 を読む。材料・束・指示の文は
-  `python3 tools/keikaku_meta.py --zairyo`(リポジトリの外の /home/claude/yomi/meta に作る)。
+  `python3 tools/keikaku_meta.py --zairyo`(リポジトリの外の /home/claude/yomi/meta に作る)。2026-11-30: 束0〜8 は取り込み済み(325項目)。
+  決まりを直したので、21計画を読み直しの束10〜14(`--naoshi`)にした。読み終わったら束10〜14 を `--torikomi` で取り込む。
+  hino-ronten の別名と版のつながりを入れ直すときは `--hino-ronten /home/kken78/GitHub/hino-ronten`、相手の当て直しは `--ate`。
 - [ ] 公共施設等総合管理計画の施設概要の表(PLAN_SCHEMA §12・DESIGN.md ADR-17。2026-11-09 に文書を入れた)の道具とデータのコミット。
   道具: validate_schema.py の §12 の検証、`tools/shisetsu.py`(検算・読み替えの列・照合表・段1・誤りを入れたコピー)、検収の道具が `data/shisetsu/` も
   読む直し、見本 `data/shisetsu/_shisetsutest.json`、check.yml の行。データ: `data/shisetsu/kokyo-kanri-202203.json`(99行)、台帳のベースライン、

@@ -14,6 +14,51 @@
   }
  ],
  "zu_yomenai": 3,
+ "keifu": [
+  {
+   "series": "kodomo",
+   "edition": "3",
+   "name": "第3期 日野町子ども・子育て支援事業計画",
+   "start_fy": 2025,
+   "end_fy": 2029,
+   "dedokoro": "hino-ronten ref/lineage.tsv 1c34ba0(hino-ronten の依頼者が確定した表)",
+   "mae_han": [
+    {
+     "edition": "2",
+     "name": "第2期日野町子ども・子育て支援事業計画",
+     "start_fy": 2020,
+     "end_fy": 2024,
+     "source": "kodomo/honpen.pdf p.9"
+    }
+   ]
+  }
+ ],
+ "betsumei": [
+  {
+   "go": "日野町子ども・子育て支援事業計画",
+   "kind": "正式名",
+   "series": "kodomo",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "子ども・子育て支援事業計画",
+   "kind": "略称",
+   "series": "kodomo",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "子ども子育て支援事業計画",
+   "kind": "略称",
+   "series": "kodomo",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "子育て支援事業計画",
+   "kind": "略称",
+   "series": "kodomo",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  }
+ ],
  "konkyo": [
   {
    "shutten": {
@@ -92,7 +137,12 @@
    "go": "継承",
    "aite": {
     "yobikata": "第２期日野町子ども・子育て支援事業計画",
-    "hakko": "町"
+    "hakko": "町",
+    "ate": {
+     "dan": "betsumei",
+     "series": "kodomo",
+     "lin": "kodomo/2"
+    }
    },
    "shurui": "keisho",
    "kihyo": "ai2"
@@ -147,7 +197,15 @@
    "go": "最上位",
    "aite": {
     "yobikata": "日野町総合計画",
-    "hakko": "町"
+    "hakko": "町",
+    "id": "sogo6",
+    "ate": {
+     "dan": "ki",
+     "series": "sogo",
+     "kijun": "2025-03",
+     "aite_kikan": "2021-2030",
+     "riyu": "策定の年月の時点で計画期間の中にある版"
+    }
    },
    "shurui": "saijoui",
    "kihyo": "ai2"
@@ -161,7 +219,15 @@
    "go": "整合",
    "aite": {
     "yobikata": "日野町総合計画",
-    "hakko": "町"
+    "hakko": "町",
+    "id": "sogo6",
+    "ate": {
+     "dan": "ki",
+     "series": "sogo",
+     "kijun": "2025-03",
+     "aite_kikan": "2021-2030",
+     "riyu": "策定の年月の時点で計画期間の中にある版"
+    }
    },
    "shurui": "seigo",
    "kihyo": "ai2"
@@ -176,7 +242,15 @@
    "muki": "aite",
    "aite": {
     "yobikata": "日野町地域福祉計画",
-    "hakko": "町"
+    "hakko": "町",
+    "id": "chiiki-fukushi4",
+    "ate": {
+     "dan": "ki",
+     "series": "chiiki-fukushi",
+     "kijun": "2025-03",
+     "aite_kikan": "2021-2026",
+     "riyu": "策定の年月の時点で計画期間の中にある版"
+    }
    },
    "shurui": "joui",
    "kihyo": "ai2"
@@ -190,7 +264,15 @@
    "go": "整合",
    "aite": {
     "yobikata": "日野町地域福祉計画",
-    "hakko": "町"
+    "hakko": "町",
+    "id": "chiiki-fukushi4",
+    "ate": {
+     "dan": "ki",
+     "series": "chiiki-fukushi",
+     "kijun": "2025-03",
+     "aite_kikan": "2021-2026",
+     "riyu": "策定の年月の時点で計画期間の中にある版"
+    }
    },
    "shurui": "seigo",
    "kihyo": "ai2"
@@ -233,7 +315,12 @@
    "mae_tsugi": "mae",
    "aite": {
     "yobikata": "第２期日野町子ども・子育て支援事業計画",
-    "hakko": "町"
+    "hakko": "町",
+    "ate": {
+     "dan": "betsumei",
+     "series": "kodomo",
+     "lin": "kodomo/2"
+    }
    },
    "kihyo": "ai2"
   },
@@ -246,7 +333,12 @@
    "mae_tsugi": "mae",
    "aite": {
     "yobikata": "第２期子ども・子育て支援事業計画",
-    "hakko": "町"
+    "hakko": "町",
+    "ate": {
+     "dan": "betsumei",
+     "series": "kodomo",
+     "lin": "kodomo/2"
+    }
    },
    "kihyo": "ai2"
   }
@@ -334,6 +426,18 @@
    "jiki_ji": "令和７年３月５日",
    "jiki": "2025-03-05",
    "shurui": "kaigi",
+   "kihyo": "ai2"
+  },
+  {
+   "shutten": {
+    "file": "honpen.pdf",
+    "page": 88
+   },
+   "inyo": "令和７年１月～２月★パブリックコメント",
+   "na": "パブリックコメント",
+   "jiki_ji": "令和７年１月～２月",
+   "jiki": "2025-01/2025-02",
+   "shurui": "ikenboshu",
    "kihyo": "ai2"
   }
  ],

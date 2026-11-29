@@ -13,7 +13,95 @@
    "riyu": "概要版"
   }
  ],
- "zu_yomenai": 0,
+ "zu_yomenai": 9,
+ "keifu": [
+  {
+   "series": "shogai-fukushi",
+   "edition": "7",
+   "name": "第7期 障がい福祉計画",
+   "start_fy": 2024,
+   "end_fy": 2026,
+   "dedokoro": "hino-ronten ref/lineage.tsv 1c34ba0(hino-ronten の依頼者が確定した表)",
+   "mae_han": [
+    {
+     "edition": "5",
+     "name": "第5期障がい福祉計画",
+     "start_fy": 2018,
+     "end_fy": 2020,
+     "source": "shogai-fukushi7/gaiyo.pdf p.2"
+    },
+    {
+     "edition": "6",
+     "name": "第6期日野町障がい福祉計画",
+     "start_fy": 2021,
+     "end_fy": 2023,
+     "source": "shogai-fukushi7/gaiyo.pdf p.2"
+    }
+   ]
+  },
+  {
+   "series": "shogai-jifukushi",
+   "edition": "3",
+   "name": "第3期 障がい児福祉計画",
+   "start_fy": 2024,
+   "end_fy": 2026,
+   "dedokoro": "hino-ronten ref/lineage.tsv 1c34ba0(hino-ronten の依頼者が確定した表)",
+   "mae_han": [
+    {
+     "edition": "1",
+     "name": "第1期障がい児福祉計画",
+     "start_fy": 2018,
+     "end_fy": 2020,
+     "source": "shogai-fukushi7/gaiyo.pdf p.2"
+    },
+    {
+     "edition": "2",
+     "name": "第2期日野町障がい児福祉計画",
+     "start_fy": 2021,
+     "end_fy": 2023,
+     "source": "shogai-fukushi7/gaiyo.pdf p.2"
+    }
+   ]
+  }
+ ],
+ "betsumei": [
+  {
+   "go": "日野町障がい福祉計画",
+   "kind": "正式名",
+   "series": "shogai-fukushi",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "障がい福祉計画",
+   "kind": "正式名",
+   "series": "shogai-fukushi",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "障害福祉計画",
+   "kind": "略称",
+   "series": "shogai-fukushi",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "日野町障がい児福祉計画",
+   "kind": "正式名",
+   "series": "shogai-jifukushi",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "障がい児福祉計画",
+   "kind": "正式名",
+   "series": "shogai-jifukushi",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "障害児福祉計画",
+   "kind": "略称",
+   "series": "shogai-jifukushi",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  }
+ ],
  "konkyo": [
   {
    "horei": "障害者総合支援法",
@@ -58,7 +146,15 @@
    "muki": "aite",
    "aite": {
     "yobikata": "日野町総合計画",
-    "hakko": "町"
+    "hakko": "町",
+    "id": "sogo6",
+    "ate": {
+     "dan": "ki",
+     "series": "sogo",
+     "kijun": "2024-03",
+     "aite_kikan": "2021-2030",
+     "riyu": "策定の年月の時点で計画期間の中にある版"
+    }
    },
    "shutten": {
     "file": "honpen.pdf",
@@ -73,7 +169,15 @@
    "muki": "aite",
    "aite": {
     "yobikata": "地域福祉計画",
-    "hakko": "町"
+    "hakko": "町",
+    "id": "chiiki-fukushi4",
+    "ate": {
+     "dan": "ki",
+     "series": "chiiki-fukushi",
+     "kijun": "2024-03",
+     "aite_kikan": "2021-2026",
+     "riyu": "策定の年月の時点で計画期間の中にある版"
+    }
    },
    "shutten": {
     "file": "honpen.pdf",
@@ -116,7 +220,15 @@
    "muki": "aite",
    "aite": {
     "yobikata": "日野町障がい者計画",
-    "hakko": "町"
+    "hakko": "町",
+    "ate": {
+     "dan": "ki",
+     "series": "shogai-keikaku",
+     "kijun": "2024-03",
+     "aite_kikan": "2018-2023",
+     "riyu": "策定の年月の時点で計画期間の中にある版",
+     "lin": "shogai-keikaku/2"
+    }
    },
    "shutten": {
     "file": "honpen.pdf",
@@ -130,7 +242,15 @@
    "go": "一体",
    "aite": {
     "yobikata": "日野町障がい者計画",
-    "hakko": "町"
+    "hakko": "町",
+    "ate": {
+     "dan": "ki",
+     "series": "shogai-keikaku",
+     "kijun": "2024-03",
+     "aite_kikan": "2018-2023",
+     "riyu": "策定の年月の時点で計画期間の中にある版",
+     "lin": "shogai-keikaku/2"
+    }
    },
    "shutten": {
     "file": "honpen.pdf",

@@ -4,6 +4,31 @@
  "genten": "文書なし",
  "files": [],
  "zu_yomenai": 0,
+ "keifu": [
+  {
+   "series": "kanbatsu",
+   "edition": "",
+   "name": "日野町特定間伐等促進計画",
+   "start_fy": null,
+   "end_fy": null,
+   "dedokoro": "hino-ronten ref/lineage.tsv 1c34ba0(hino-ronten の依頼者が確定した表)",
+   "mae_han": []
+  }
+ ],
+ "betsumei": [
+  {
+   "go": "日野町特定間伐等促進計画",
+   "kind": "正式名",
+   "series": "kanbatsu",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "特定間伐等促進計画",
+   "kind": "略称",
+   "series": "kanbatsu",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  }
+ ],
  "konkyo": [],
  "hotei": [],
  "jiko": [],

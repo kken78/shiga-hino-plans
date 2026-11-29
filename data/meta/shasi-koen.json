@@ -29,12 +29,44 @@
   }
  ],
  "zu_yomenai": 0,
+ "keifu": [
+  {
+   "series": "shasi-koen",
+   "edition": "",
+   "name": "社会資本総合整備計画（安全で安心な都市公園づくり）",
+   "start_fy": 2022,
+   "end_fy": 2026,
+   "dedokoro": "hino-ronten ref/lineage.tsv 1c34ba0(hino-ronten の依頼者が確定した表)",
+   "mae_han": []
+  }
+ ],
+ "betsumei": [
+  {
+   "go": "社会資本総合整備計画(安全で安心な都市公園づくり)",
+   "kind": "正式名",
+   "series": "shasi-koen",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  }
+ ],
  "konkyo": [],
  "hotei": [],
  "jiko": [],
  "kankei": [],
  "sakutei": [],
- "kikan": [],
+ "kikan": [
+  {
+   "shutten": {
+    "file": "r3syakaishihonseibikeikaku.pdf",
+    "page": 1
+   },
+   "inyo": "計画の期間 令和０４年度 〜 令和０８年度 (5年間)",
+   "ji": "令和０４年度 〜 令和０８年度 (5年間)",
+   "tani": "年度",
+   "start": 2022,
+   "end": 2026,
+   "kihyo": "ai2"
+  }
+ ],
  "zengo": [],
  "keika": [],
  "sogo": []

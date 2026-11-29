@@ -13,7 +13,38 @@
    "riyu": "別の文書(アクションプログラム)"
   }
  ],
- "zu_yomenai": 0,
+ "zu_yomenai": 3,
+ "keifu": [
+  {
+   "series": "taishin",
+   "edition": "",
+   "name": "既存建築物耐震改修促進計画",
+   "start_fy": 2016,
+   "end_fy": 2025,
+   "dedokoro": "hino-ronten ref/lineage.tsv 1c34ba0(hino-ronten の依頼者が確定した表)",
+   "mae_han": []
+  }
+ ],
+ "betsumei": [
+  {
+   "go": "既存建築物耐震改修促進計画",
+   "kind": "正式名",
+   "series": "taishin",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "日野町既存建築物耐震改修促進計画",
+   "kind": "略称",
+   "series": "taishin",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "耐震改修促進計画",
+   "kind": "略称",
+   "series": "taishin",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  }
+ ],
  "konkyo": [
   {
    "shutten": {
@@ -88,7 +119,10 @@
    "aite": {
     "yobikata": "日野町地域防災計画",
     "id": "bosai",
-    "hakko": "町"
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
    },
    "shurui": "joui",
    "kihyo": "ai2"
@@ -103,7 +137,10 @@
    "aite": {
     "yobikata": "日野町地域防災計画",
     "id": "bosai",
-    "hakko": "町"
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
    },
    "shurui": "sonota",
    "kihyo": "ai2"

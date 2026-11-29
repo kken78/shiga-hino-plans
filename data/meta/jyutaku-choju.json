@@ -13,7 +13,32 @@
    "yomu": true
   }
  ],
- "zu_yomenai": 0,
+ "zu_yomenai": 6,
+ "keifu": [
+  {
+   "series": "jyutaku-choju",
+   "edition": "",
+   "name": "町営住宅長寿命化計画",
+   "start_fy": 2023,
+   "end_fy": 2032,
+   "dedokoro": "hino-ronten ref/lineage.tsv 1c34ba0(hino-ronten の依頼者が確定した表)",
+   "mae_han": []
+  }
+ ],
+ "betsumei": [
+  {
+   "go": "町営住宅長寿命化計画",
+   "kind": "正式名",
+   "series": "jyutaku-choju",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "日野町町営住宅長寿命化計画",
+   "kind": "略称",
+   "series": "jyutaku-choju",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  }
+ ],
  "konkyo": [],
  "hotei": [],
  "jiko": [],
@@ -70,7 +95,10 @@
    "aite": {
     "yobikata": "第 6 次日野町総合計画",
     "id": "sogo6",
-    "hakko": "町"
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
    },
    "shurui": "motozuku",
    "kihyo": "ai2"
@@ -85,7 +113,10 @@
    "aite": {
     "yobikata": "日野町住生活基本計画",
     "id": "jyuseikatsu",
-    "hakko": "町"
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
    },
    "shurui": "motozuku",
    "kihyo": "ai2"

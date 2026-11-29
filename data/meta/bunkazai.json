@@ -53,7 +53,56 @@
    "riyu": "報道発表資料"
   }
  ],
- "zu_yomenai": 0,
+ "zu_yomenai": 2,
+ "keifu": [
+  {
+   "series": "bunkazai",
+   "edition": "",
+   "name": "日野町文化財保存活用地域計画",
+   "start_fy": 2025,
+   "end_fy": 2034,
+   "dedokoro": "hino-ronten ref/lineage.tsv 1c34ba0(hino-ronten の依頼者が確定した表)",
+   "mae_han": []
+  }
+ ],
+ "betsumei": [
+  {
+   "go": "日野町文化財保存活用地域計画",
+   "kind": "正式名",
+   "series": "bunkazai",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "文化財保存活用地域計画",
+   "kind": "略称",
+   "series": "bunkazai",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "保存活用地域計画",
+   "kind": "略称",
+   "series": "bunkazai",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "文化財保護活用地域計画",
+   "kind": "略称",
+   "series": "bunkazai",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "文化財地域計画",
+   "kind": "略称",
+   "series": "bunkazai",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "文化財保存活動地域計画",
+   "kind": "略称",
+   "series": "bunkazai",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  }
+ ],
  "konkyo": [
   {
    "shutten": {
@@ -92,7 +141,10 @@
    "aite": {
     "yobikata": "第６次日野町総合計画",
     "id": "sogo6",
-    "hakko": "町"
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
    },
    "shurui": "saijoui",
    "kihyo": "ai2"
@@ -107,7 +159,10 @@
    "aite": {
     "yobikata": "第６次日野町総合計画",
     "id": "sogo6",
-    "hakko": "町"
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
    },
    "shurui": "seigo",
    "kihyo": "ai2"
@@ -151,7 +206,10 @@
    "aite": {
     "yobikata": "第６次日野町総合計画",
     "id": "sogo6",
-    "hakko": "町"
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
    },
    "midashi": {
     "page": 6,
@@ -171,7 +229,10 @@
    "aite": {
     "yobikata": "第３期 日野町教育振興基本計画",
     "id": "kyoiku3",
-    "hakko": "町"
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
    },
    "midashi": {
     "page": 6,
@@ -190,7 +251,10 @@
    "aite": {
     "yobikata": "日野町くらし安心ひとづくり総合戦略（第２期）",
     "id": "senryaku2",
-    "hakko": "町"
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
    },
    "midashi": {
     "page": 7,
@@ -209,7 +273,10 @@
    "aite": {
     "yobikata": "日野町都市計画マスタープラン",
     "id": "toshimaster",
-    "hakko": "町"
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
    },
    "midashi": {
     "page": 7,
@@ -246,7 +313,10 @@
    "aite": {
     "yobikata": "第６次日野町総合計画",
     "id": "sogo6",
-    "hakko": "町"
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
    },
    "shurui": "saijoui",
    "kihyo": "ai2"

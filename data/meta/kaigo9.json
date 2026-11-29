@@ -13,7 +13,66 @@
    "riyu": "概要版"
   }
  ],
- "zu_yomenai": 0,
+ "zu_yomenai": 5,
+ "keifu": [
+  {
+   "series": "kaigo",
+   "edition": "9",
+   "name": "第9期 高齢者福祉計画・介護保険事業計画",
+   "start_fy": 2024,
+   "end_fy": 2026,
+   "dedokoro": "hino-ronten ref/lineage.tsv 1c34ba0(hino-ronten の依頼者が確定した表)",
+   "mae_han": [
+    {
+     "edition": "6",
+     "name": "第6期",
+     "start_fy": 2015,
+     "end_fy": 2017,
+     "source": "kaigo9/honpen.pdf p.17"
+    },
+    {
+     "edition": "7",
+     "name": "第7期",
+     "start_fy": 2018,
+     "end_fy": 2020,
+     "source": "kaigo9/honpen.pdf p.17"
+    },
+    {
+     "edition": "8",
+     "name": "日野町高齢者福祉計画・介護保険事業計画(第8期)",
+     "start_fy": 2021,
+     "end_fy": 2023,
+     "source": "kaigo9/honpen.pdf p.7"
+    }
+   ]
+  }
+ ],
+ "betsumei": [
+  {
+   "go": "日野町高齢者福祉計画・介護保険事業計画",
+   "kind": "正式名",
+   "series": "kaigo",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "高齢者福祉計画・介護保険事業計画",
+   "kind": "正式名",
+   "series": "kaigo",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "介護保険事業計画",
+   "kind": "略称",
+   "series": "kaigo",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "高齢者福祉計画",
+   "kind": "略称",
+   "series": "kaigo",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  }
+ ],
  "konkyo": [
   {
    "shutten": {
@@ -63,7 +122,10 @@
    "aite": {
     "yobikata": "第６次日野町総合計画",
     "id": "sogo6",
-    "hakko": "町"
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
    },
    "shurui": "saijoui",
    "kihyo": "ai2"
@@ -77,7 +139,15 @@
    "go": "関連",
    "aite": {
     "yobikata": "日野町地域福祉計画",
-    "hakko": "町"
+    "hakko": "町",
+    "id": "chiiki-fukushi4",
+    "ate": {
+     "dan": "ki",
+     "series": "chiiki-fukushi",
+     "kijun": "2024-03",
+     "aite_kikan": "2021-2026",
+     "riyu": "策定の年月の時点で計画期間の中にある版"
+    }
    },
    "shurui": "kanren",
    "kihyo": "ai2"
@@ -91,7 +161,15 @@
    "go": "整合",
    "aite": {
     "yobikata": "日野町地域福祉計画",
-    "hakko": "町"
+    "hakko": "町",
+    "id": "chiiki-fukushi4",
+    "ate": {
+     "dan": "ki",
+     "series": "chiiki-fukushi",
+     "kijun": "2024-03",
+     "aite_kikan": "2021-2026",
+     "riyu": "策定の年月の時点で計画期間の中にある版"
+    }
    },
    "shurui": "seigo",
    "kihyo": "ai2"
@@ -105,7 +183,15 @@
    "go": "関連",
    "aite": {
     "yobikata": "日野町健康づくり・食育計画",
-    "hakko": "町"
+    "hakko": "町",
+    "id": "kenko-shokuiku4",
+    "ate": {
+     "dan": "ki",
+     "series": "kenko-shokuiku",
+     "kijun": "2024-03",
+     "aite_kikan": "2021-2026",
+     "riyu": "策定の年月の時点で計画期間の中にある版"
+    }
    },
    "shurui": "kanren",
    "kihyo": "ai2"
@@ -119,7 +205,15 @@
    "go": "整合",
    "aite": {
     "yobikata": "日野町健康づくり・食育計画",
-    "hakko": "町"
+    "hakko": "町",
+    "id": "kenko-shokuiku4",
+    "ate": {
+     "dan": "ki",
+     "series": "kenko-shokuiku",
+     "kijun": "2024-03",
+     "aite_kikan": "2021-2026",
+     "riyu": "策定の年月の時点で計画期間の中にある版"
+    }
    },
    "shurui": "seigo",
    "kihyo": "ai2"
@@ -190,7 +284,12 @@
    "mae_tsugi": "mae",
    "aite": {
     "yobikata": "第８期日野町高齢者福祉計画・介護保険事業計画",
-    "hakko": "町"
+    "hakko": "町",
+    "ate": {
+     "dan": "betsumei",
+     "series": "kaigo",
+     "lin": "kaigo/8"
+    }
    },
    "kihyo": "ai2"
   },
@@ -216,7 +315,12 @@
    "mae_tsugi": "mae",
    "aite": {
     "yobikata": "日野町高齢者福祉計画・介護保険事業計画（第８期）",
-    "hakko": "町"
+    "hakko": "町",
+    "ate": {
+     "dan": "betsumei",
+     "series": "kaigo",
+     "lin": "kaigo/8"
+    }
    },
    "kihyo": "ai2"
   }

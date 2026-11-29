@@ -24,6 +24,57 @@
   }
  ],
  "zu_yomenai": 1,
+ "keifu": [
+  {
+   "series": "senryaku",
+   "edition": "2",
+   "name": "第2期 くらし安心ひとづくり総合戦略",
+   "start_fy": 2021,
+   "end_fy": 2026,
+   "dedokoro": "hino-ronten ref/lineage.tsv 1c34ba0(hino-ronten の依頼者が確定した表)",
+   "mae_han": [
+    {
+     "edition": "1",
+     "name": "第1期「日野町くらし安心ひとづくり総合戦略」",
+     "start_fy": 2015,
+     "end_fy": 2020,
+     "source": "senryaku2/honpen.pdf p.3"
+    }
+   ]
+  }
+ ],
+ "betsumei": [
+  {
+   "go": "くらし安心ひとづくり総合戦略",
+   "kind": "正式名",
+   "series": "senryaku",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "日野町くらし安心ひとづくり総合戦略",
+   "kind": "正式名",
+   "series": "senryaku",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "くらし安心人づくり総合戦略",
+   "kind": "略称",
+   "series": "senryaku",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "日野町くらし安心人づくり総合戦略",
+   "kind": "略称",
+   "series": "senryaku",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "総合戦略",
+   "kind": "略称",
+   "series": "senryaku",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  }
+ ],
  "konkyo": [
   {
    "shutten": {
@@ -63,7 +114,10 @@
    "aite": {
     "yobikata": "第６次日野町総合計画",
     "id": "sogo6",
-    "hakko": "町"
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
    },
    "shurui": "kanren",
    "kihyo": "ai2"
@@ -117,7 +171,15 @@
    "mae_tsugi": "mae",
    "aite": {
     "yobikata": "日野町くらし安心ひとづくり総合戦略",
-    "hakko": "町"
+    "hakko": "町",
+    "ate": {
+     "dan": "ki",
+     "series": "senryaku",
+     "kijun": "2024-03",
+     "aite_kikan": "2015-2020",
+     "riyu": "自分の計画期間より前に始まる版のうち、いちばん新しい版",
+     "lin": "senryaku/1"
+    }
    },
    "kihyo": "ai2"
   }

@@ -14,6 +14,31 @@
   }
  ],
  "zu_yomenai": 15,
+ "keifu": [
+  {
+   "series": "kankyo",
+   "edition": "",
+   "name": "日野町環境基本計画",
+   "start_fy": 2025,
+   "end_fy": 2030,
+   "dedokoro": "hino-ronten ref/lineage.tsv 1c34ba0(hino-ronten の依頼者が確定した表)",
+   "mae_han": []
+  }
+ ],
+ "betsumei": [
+  {
+   "go": "日野町環境基本計画",
+   "kind": "正式名",
+   "series": "kankyo",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "環境基本計画",
+   "kind": "略称",
+   "series": "kankyo",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  }
+ ],
  "konkyo": [],
  "hotei": [],
  "jiko": [
@@ -36,7 +61,10 @@
    "aite": {
     "yobikata": "第６次日野町総合計画",
     "id": "sogo6",
-    "hakko": "町"
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
    },
    "inyo": "本計画は「第６次日野町総合計画」を上位計画とし、国の「第六次環境基本計画」や滋賀県の「第五次滋賀県環境総合計画」等、関連する国・滋賀県の計画・法令および本町の各種計画との十分な整合性を図るものとします。",
    "shutten": {
@@ -79,7 +107,10 @@
    "aite": {
     "yobikata": "第６次日野町総合計画",
     "id": "sogo6",
-    "hakko": "町"
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
    },
    "inyo": "本町における最上位計画である第６次日野町総合計画をはじめとした関連計画との整合性を図った計画とします。",
    "shutten": {
@@ -94,7 +125,10 @@
    "aite": {
     "yobikata": "第６次日野町総合計画",
     "id": "sogo6",
-    "hakko": "町"
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
    },
    "inyo": "本町における最上位計画である第６次日野町総合計画をはじめとした関連計画との整合性を図った計画とします。",
    "shutten": {

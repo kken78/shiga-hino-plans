@@ -14,6 +14,31 @@
   }
  ],
  "zu_yomenai": 0,
+ "keifu": [
+  {
+   "series": "koutsu",
+   "edition": "",
+   "name": "日野町地域公共交通計画",
+   "start_fy": 2024,
+   "end_fy": 2028,
+   "dedokoro": "hino-ronten ref/lineage.tsv 1c34ba0(hino-ronten の依頼者が確定した表)",
+   "mae_han": []
+  }
+ ],
+ "betsumei": [
+  {
+   "go": "日野町地域公共交通計画",
+   "kind": "正式名",
+   "series": "koutsu",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "地域公共交通計画",
+   "kind": "略称",
+   "series": "koutsu",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  }
+ ],
  "konkyo": [
   {
    "horei": "地域公共交通の活性化及び再生に関する法律",
@@ -68,7 +93,10 @@
    "aite": {
     "yobikata": "第６次日野町総合計画",
     "hakko": "町",
-    "id": "sogo6"
+    "id": "sogo6",
+    "ate": {
+     "dan": "yomite"
+    }
    },
    "shutten": {
     "file": "honpen.pdf",
@@ -84,7 +112,10 @@
    "aite": {
     "yobikata": "第６次日野町総合計画",
     "hakko": "町",
-    "id": "sogo6"
+    "id": "sogo6",
+    "ate": {
+     "dan": "yomite"
+    }
    },
    "shutten": {
     "file": "honpen.pdf",
@@ -99,7 +130,10 @@
    "aite": {
     "yobikata": "第６次日野町総合計画",
     "hakko": "町",
-    "id": "sogo6"
+    "id": "sogo6",
+    "ate": {
+     "dan": "yomite"
+    }
    },
    "shutten": {
     "file": "honpen.pdf",
@@ -114,7 +148,10 @@
    "aite": {
     "yobikata": "日野町都市計画マスタープラン",
     "hakko": "町",
-    "id": "toshimaster"
+    "id": "toshimaster",
+    "ate": {
+     "dan": "yomite"
+    }
    },
    "shutten": {
     "file": "honpen.pdf",
@@ -130,7 +167,10 @@
    "aite": {
     "yobikata": "日野町都市計画マスタープラン",
     "hakko": "町",
-    "id": "toshimaster"
+    "id": "toshimaster",
+    "ate": {
+     "dan": "yomite"
+    }
    },
    "shutten": {
     "file": "honpen.pdf",
@@ -145,7 +185,10 @@
    "aite": {
     "yobikata": "日野町都市計画マスタープラン",
     "hakko": "町",
-    "id": "toshimaster"
+    "id": "toshimaster",
+    "ate": {
+     "dan": "yomite"
+    }
    },
    "shutten": {
     "file": "honpen.pdf",
@@ -159,7 +202,15 @@
    "go": "上位",
    "aite": {
     "yobikata": "日野町くらし安心ひとづくり総合戦略",
-    "hakko": "町"
+    "hakko": "町",
+    "id": "senryaku2",
+    "ate": {
+     "dan": "ki",
+     "series": "senryaku",
+     "kijun": "2026-03",
+     "aite_kikan": "2021-2026",
+     "riyu": "策定の年月の時点で計画期間の中にある版"
+    }
    },
    "shutten": {
     "file": "honpen.pdf",
@@ -174,7 +225,15 @@
    "go": "連携",
    "aite": {
     "yobikata": "日野町くらし安心ひとづくり総合戦略",
-    "hakko": "町"
+    "hakko": "町",
+    "id": "senryaku2",
+    "ate": {
+     "dan": "ki",
+     "series": "senryaku",
+     "kijun": "2026-03",
+     "aite_kikan": "2021-2026",
+     "riyu": "策定の年月の時点で計画期間の中にある版"
+    }
    },
    "shutten": {
     "file": "honpen.pdf",
@@ -188,7 +247,15 @@
    "go": "整合",
    "aite": {
     "yobikata": "日野町くらし安心ひとづくり総合戦略",
-    "hakko": "町"
+    "hakko": "町",
+    "id": "senryaku2",
+    "ate": {
+     "dan": "ki",
+     "series": "senryaku",
+     "kijun": "2026-03",
+     "aite_kikan": "2021-2026",
+     "riyu": "策定の年月の時点で計画期間の中にある版"
+    }
    },
    "shutten": {
     "file": "honpen.pdf",

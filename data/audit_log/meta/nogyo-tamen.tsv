@@ -1,0 +1,2 @@
+key	tab	block_no	btype	block_label	label	value	unit	source	checked	reviewer	date	note
+# 計画のメタデータの台帳(PLAN_SCHEMA §13.9)。auto:ai は「読み手2人の読みが同じで、引用が原典の文字にある」の意。原典の画像とは照らしていない。人の確認は未了(reviewer が人の名前の行だけが人の確認)。

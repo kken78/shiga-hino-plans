@@ -66,6 +66,31 @@
   }
  ],
  "zu_yomenai": 0,
+ "keifu": [
+  {
+   "series": "toshimaster",
+   "edition": "",
+   "name": "日野町都市計画マスタープラン",
+   "start_fy": 2022,
+   "end_fy": 2031,
+   "dedokoro": "hino-ronten ref/lineage.tsv 1c34ba0(hino-ronten の依頼者が確定した表)",
+   "mae_han": []
+  }
+ ],
+ "betsumei": [
+  {
+   "go": "日野町都市計画マスタープラン",
+   "kind": "正式名",
+   "series": "toshimaster",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "都市計画マスタープラン",
+   "kind": "略称",
+   "series": "toshimaster",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  }
+ ],
  "konkyo": [],
  "hotei": [],
  "jiko": [],

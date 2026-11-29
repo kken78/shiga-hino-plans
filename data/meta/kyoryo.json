@@ -18,7 +18,38 @@
    "riyu": "橋梁点検結果"
   }
  ],
- "zu_yomenai": 0,
+ "zu_yomenai": 5,
+ "keifu": [
+  {
+   "series": "kyoryo",
+   "edition": "",
+   "name": "橋梁長寿命化修繕計画",
+   "start_fy": null,
+   "end_fy": null,
+   "dedokoro": "hino-ronten ref/lineage.tsv 1c34ba0(hino-ronten の依頼者が確定した表)",
+   "mae_han": []
+  }
+ ],
+ "betsumei": [
+  {
+   "go": "橋梁長寿命化修繕計画",
+   "kind": "正式名",
+   "series": "kyoryo",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "日野町橋梁長寿命化修繕計画",
+   "kind": "略称",
+   "series": "kyoryo",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "橋梁長寿命化計画",
+   "kind": "略称",
+   "series": "kyoryo",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  }
+ ],
  "konkyo": [],
  "hotei": [],
  "jiko": [
@@ -40,7 +71,10 @@
    "aite": {
     "yobikata": "日野町公共施設等総合管理計画",
     "id": "kokyo-kanri",
-    "hakko": "町"
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
    },
    "shutten": {
     "file": "keikaku.pdf",
@@ -56,7 +90,10 @@
    "aite": {
     "yobikata": "日野町公共施設等総合管理計画",
     "id": "kokyo-kanri",
-    "hakko": "町"
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
    },
    "shutten": {
     "file": "keikaku.pdf",
@@ -71,7 +108,10 @@
    "aite": {
     "yobikata": "日野町公共施設等総合管理計画",
     "id": "kokyo-kanri",
-    "hakko": "町"
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
    },
    "shutten": {
     "file": "keikaku.pdf",
@@ -114,7 +154,10 @@
    "aite": {
     "yobikata": "第 6 次日野町総合計画",
     "id": "sogo6",
-    "hakko": "町"
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
    },
    "midashi": {
     "page": 37,
@@ -134,7 +177,10 @@
    "aite": {
     "yobikata": "第 6 次日野町総合計画",
     "id": "sogo6",
-    "hakko": "町"
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
    },
    "midashi": {
     "page": 37,
@@ -153,7 +199,10 @@
    "aite": {
     "yobikata": "日野町公共施設等総合管理計画",
     "id": "kokyo-kanri",
-    "hakko": "町"
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
    },
    "midashi": {
     "page": 37,
@@ -173,7 +222,10 @@
    "aite": {
     "yobikata": "日野町公共施設等総合管理計画",
     "id": "kokyo-kanri",
-    "hakko": "町"
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
    },
    "midashi": {
     "page": 37,
@@ -193,7 +245,10 @@
    "aite": {
     "yobikata": "第 6 次日野町総合計画",
     "id": "sogo6",
-    "hakko": "町"
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
    },
    "shutten": {
     "file": "keikaku.pdf",

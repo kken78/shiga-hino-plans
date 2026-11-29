@@ -8,7 +8,32 @@
    "yomu": true
   }
  ],
- "zu_yomenai": 0,
+ "zu_yomenai": 9,
+ "keifu": [
+  {
+   "series": "jyuseikatsu",
+   "edition": "",
+   "name": "日野町住生活基本計画",
+   "start_fy": 2023,
+   "end_fy": 2032,
+   "dedokoro": "hino-ronten ref/lineage.tsv 1c34ba0(hino-ronten の依頼者が確定した表)",
+   "mae_han": []
+  }
+ ],
+ "betsumei": [
+  {
+   "go": "日野町住生活基本計画",
+   "kind": "正式名",
+   "series": "jyuseikatsu",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "住生活基本計画",
+   "kind": "略称",
+   "series": "jyuseikatsu",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  }
+ ],
  "konkyo": [],
  "hotei": [],
  "jiko": [

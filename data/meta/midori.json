@@ -14,6 +14,31 @@
   }
  ],
  "zu_yomenai": 3,
+ "keifu": [
+  {
+   "series": "midori",
+   "edition": "",
+   "name": "日野町緑の基本計画",
+   "start_fy": null,
+   "end_fy": null,
+   "dedokoro": "hino-ronten ref/lineage.tsv 1c34ba0(hino-ronten の依頼者が確定した表)",
+   "mae_han": []
+  }
+ ],
+ "betsumei": [
+  {
+   "go": "日野町緑の基本計画",
+   "kind": "正式名",
+   "series": "midori",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  },
+  {
+   "go": "緑の基本計画",
+   "kind": "略称",
+   "series": "midori",
+   "dedokoro": "hino-ronten ref/aliases.tsv 1c34ba0(hino-ronten の依頼者が確定した表)"
+  }
+ ],
  "konkyo": [
   {
    "horei": "都市緑地法",
@@ -48,7 +73,10 @@
    "aite": {
     "yobikata": "第 6 次⽇野町総合計画",
     "id": "sogo6",
-    "hakko": "町"
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
    },
    "inyo": "また、「第 6 次⽇野町総合計画」、「⽇野町国⼟利⽤計画（第６次）」を上位計画とし、「⽇野町都市計画マスタープラン」と適合し、「近江⼋幡⼋⽇市都市計画都市計画区域の整備、開発及び保全の⽅針」に即するとともに、他の関連計画とも整合を図ったものとなっています。",
    "shutten": {
@@ -64,7 +92,10 @@
    "aite": {
     "yobikata": "⽇野町国⼟利⽤計画（第６次）",
     "id": "kokudoriyou",
-    "hakko": "町"
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
    },
    "inyo": "また、「第 6 次⽇野町総合計画」、「⽇野町国⼟利⽤計画（第６次）」を上位計画とし、「⽇野町都市計画マスタープラン」と適合し、「近江⼋幡⼋⽇市都市計画都市計画区域の整備、開発及び保全の⽅針」に即するとともに、他の関連計画とも整合を図ったものとなっています。",
    "shutten": {
@@ -79,7 +110,10 @@
    "aite": {
     "yobikata": "⽇野町都市計画マスタープラン",
     "id": "toshimaster",
-    "hakko": "町"
+    "hakko": "町",
+    "ate": {
+     "dan": "yomite"
+    }
    },
    "inyo": "また、「第 6 次⽇野町総合計画」、「⽇野町国⼟利⽤計画（第６次）」を上位計画とし、「⽇野町都市計画マスタープラン」と適合し、「近江⼋幡⼋⽇市都市計画都市計画区域の整備、開発及び保全の⽅針」に即するとともに、他の関連計画とも整合を図ったものとなっています。",
    "shutten": {

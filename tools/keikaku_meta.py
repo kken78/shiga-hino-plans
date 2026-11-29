@@ -16,6 +16,9 @@
   python3 tools/keikaku_meta.py --torikomi <束> <a.json> <b.json> [--yomi DIR] [--date YYYY-MM-DD]
                                                        # 2人の読みを照合し、同じ項目だけを data/meta/<id>.json と台帳に書く。
                                                        #   違う項目は DIR/chigai-<束>.tsv に出す
+  python3 tools/keikaku_meta.py --sogo [<id>] [--date YYYY-MM-DD]
+                                                       # 総合計画の関連する個別計画(sogo)を、検収の完了した data/plans/<id>.json の
+                                                       #   intro から写し、メタデータと台帳を書く(§13.8。既定 sogo6。検収が未完了なら止まる)
   python3 tools/keikaku_meta.py --selftest             # 道具の検査(見本 data/meta/_metatest.json と、作った字で。原典は使わない)
   検証は python3 tools/validate_schema.py data/meta/<id>.json(validate_schema.py はここの validate を呼ぶ)。
 """
@@ -40,7 +43,7 @@ YOMI_DEFAULT = Path("/home/claude/yomi/meta")
 
 SCHEMA = 1
 GENTEN = ("あり", "文字なし", "文書なし")
-KIHYO = ("ai2", "hito", "mihon")
+KIHYO = ("ai2", "hito", "dash", "mihon")   # dash は sogo だけ(§13.8)
 HAKKO = ("町", "県", "国", "その他")
 INYO_MAX = 200   # 引用の長さの上限(正規化した字の数)
 
@@ -465,7 +468,7 @@ def validate(d, path, pages=None, manifest=None, index=None, ctx=None):
         if not isinstance(items, list):
             e(f"$.{lst}", "配列")
             continue
-        if items and g != "あり":
+        if items and g != "あり" and lst != "sogo":   # sogo は原典の文字でなくダッシュボードのデータから写す(§13.8)
             e(f"$.{lst}", f"genten が {g!r} の計画には項目を書かない")
         keys = set()
         for i, it in enumerate(items):
@@ -481,6 +484,10 @@ def validate(d, path, pages=None, manifest=None, index=None, ctx=None):
         metas = load_all_meta()
         metas[pid] = d
         ctx = AteCtx(manifest, metas)
+    # 総合計画の関連する個別計画(§13.8): 検収の完了と、ダッシュボードのデータの intro と1対1で同じか
+    if d.get("sogo") and isinstance(d["sogo"], list):
+        for w, m in check_sogo(d, ctx):
+            e(w, m)
     import copy
     d2 = ate_all(copy.deepcopy(d), ctx)
     for lst in ("kankei", "zengo", "sogo"):
@@ -525,7 +532,7 @@ def _in_inyo(it, k, val, errs, midashi=False):
         errs.append(f"{k} の字 {val!r} が引用{'と見出し' if midashi else ''}に無い")
 
 
-def check_aite(it, manifest, errs, mihon):
+def check_aite(it, manifest, errs, mihon, inyo=True):
     a = it.get("aite")
     if not isinstance(a, dict):
         errs.append("aite(相手)は {yobikata, id?, hakko?}")
@@ -533,7 +540,7 @@ def check_aite(it, manifest, errs, mihon):
     for k in a:
         if k not in ("yobikata", "id", "hakko", "ate"):
             errs.append(f"aite の知らない項目: {k}")
-    if _need_str(a, "yobikata", errs):
+    if _need_str(a, "yobikata", errs) and inyo:
         _in_inyo(it, "aite.yobikata", a["yobikata"], errs)
     if "id" in a and (not _s(a["id"]) or a["id"] not in manifest):
         errs.append(f"aite.id が manifest に無い: {a['id']!r}")
@@ -563,7 +570,10 @@ def check_item(lst, it, pid, yomu, pages, manifest, mihon):
             else:
                 page_txt = pages.joined(pid, s["file"], a, b)
     inyo = it.get("inyo")
-    if _need_str(it, "inyo", errs):
+    if lst == "sogo":   # 引用を持たない(原典の文字と照らせない。§13.8)。ページが原典の文字の中にあることだけ確かめた
+        if "inyo" in it:
+            errs.append("sogo の項目は引用(inyo)を持たない(§13.8)")
+    elif _need_str(it, "inyo", errs):
         q = norm(inyo)
         if len(q) > INYO_MAX:
             errs.append(f"引用が長い(正規化して {len(q)} 字。上限 {INYO_MAX})")
@@ -571,7 +581,9 @@ def check_item(lst, it, pid, yomu, pages, manifest, mihon):
             errs.append(f"引用が出典のページの原典の文字(data/text・data/text_raw)に無い: {inyo[:40]!r}")
     if it.get("kihyo") not in KIHYO:
         errs.append(f"kihyo は {KIHYO} のどれか: {it.get('kihyo')!r}")
-    elif (it["kihyo"] == "mihon") != mihon:
+    elif (it["kihyo"] == "dash") != (lst == "sogo"):
+        errs.append("kihyo の dash は sogo だけに使い、sogo はすべて dash(§13.8)")
+    elif lst != "sogo" and (it["kihyo"] == "mihon") != mihon:
         errs.append("kihyo の mihon は見本(id が _ で始まる)だけに使い、見本はすべて mihon")
     # 見出しの引用(§13.4): 一覧の見出し(「３）関連計画」など)の下に並ぶ項目は、関係の言葉が見出しにある。見出しの字を別に持つ
     mid = it.get("midashi")
@@ -675,18 +687,21 @@ def check_item(lst, it, pid, yomu, pages, manifest, mihon):
             for k, v in (("jiki_ji", ji), ("jiki", jk), ("nen_hikitsugi", nen), ("dogu_yomi", notes or None)):
                 if it.get(k) != v:
                     errs.append(f"{k} は {v!r}(道具が原文の字から読む。§13.7): {it.get(k)!r}")
-    elif lst == "sogo":
+    elif lst == "sogo":   # 値の字はダッシュボードのデータの intro と照らす(check_sogo。§13.8)
         for k in ("bunya_no", "bunya"):
-            if _need_str(it, k, errs):
-                _in_inyo(it, k, it[k], errs)
-        check_aite(it, manifest, errs, mihon)
+            _need_str(it, k, errs)
+        check_aite(it, manifest, errs, mihon, inyo=False)
+        ks = it.get("kenshu")
+        if not isinstance(ks, dict) or set(ks) != {"intro", "jigyosu"} or not _s(ks.get("intro")) \
+                or not (ks["jigyosu"] is None or isinstance(ks["jigyosu"], dict)):
+            errs.append(f"kenshu は {{intro, jigyosu}}(道具が写す。§13.8): {ks!r}")
     return errs
 
 
 FIELDS = {"konkyo": ["horei", "jo", "hojo_na"], "hotei": ["go"], "jiko": ["go"],
           "kankei": ["go", "muki", "shurui", "aite"], "sakutei": ["shu", "ji", "ym"],
           "kikan": ["ji", "start", "end", "tani", "go", "dogu_yomi"], "zengo": ["mae_tsugi", "aite", "ji", "ym"],
-          "keika": ["na", "jiki_ji", "jiki", "shurui", "nen_hikitsugi", "dogu_yomi"], "sogo": ["bunya_no", "bunya", "aite"]}
+          "keika": ["na", "jiki_ji", "jiki", "shurui", "nen_hikitsugi", "dogu_yomi"], "sogo": ["bunya_no", "bunya", "aite", "kenshu"]}
 # 道具が原文の字から付ける欄(読み手の値は上書きする。2人の読みの照合にも使わない。§13.1)
 DERIVED = {"kankei": ["shurui"], "keika": ["shurui", "jiki", "nen_hikitsugi", "dogu_yomi"], "sakutei": ["ym"], "zengo": ["ym"],
            "kikan": ["start", "end", "tani", "go", "dogu_yomi"]}
@@ -833,7 +848,13 @@ def ate_aite(a, pid, d, ctx, lst=None, mae=False):
 def ate_all(d, ctx):
     """メタデータの相手すべてに id を当て直す(読み手が書いた id はそのまま)。"""
     pid = d.get("id")
-    for lst in ("kankei", "zengo", "sogo"):
+    for it in d.get("sogo", []):   # 総合計画の関連する個別計画は、版を決めず系列で持つ当て方(§13.8・§13.13 の最後の項)
+        a = it.get("aite") if isinstance(it, dict) else None
+        if isinstance(a, dict) and _s(a.get("yobikata")):
+            a2 = ate_sogo(a["yobikata"], pid, ctx)
+            a.clear()
+            a.update(a2)
+    for lst in ("kankei", "zengo"):
         for it in d.get(lst, []):
             a = it.get("aite")
             if not isinstance(a, dict):
@@ -898,6 +919,7 @@ def ledger_rows(d):
                  "label": label, "value": value, "unit": "", "source": src}
             raw = "\x1f".join(r[c] for c in ("tab", "btype", "block_label", "label", "value", "unit", "source"))
             r["key"] = hashlib.sha256(raw.encode("utf-8")).hexdigest()[:16]
+            r["_item"] = it
             rows.append(r)
     return rows
 
@@ -927,7 +949,10 @@ def item_label(lst, it):
     else:
         raise ValueError(lst)
     m = it.get("midashi")
-    value = (f"{m['inyo']}｜" if isinstance(m, dict) else "") + it["inyo"]
+    if lst == "sogo":   # 引用を持たない。写した名前の字(intro の字)を照らすものにする(§13.9)
+        value = it["aite"]["yobikata"]
+    else:
+        value = (f"{m['inyo']}｜" if isinstance(m, dict) else "") + it["inyo"]
     return label, value.replace("\t", " ").replace("\n", " ")
 
 
@@ -941,8 +966,12 @@ def write_ledger(pid, d, date):
     out = ["\t".join(LEDGER_HEAD), LEDGER_COMMENT]
     for r in ledger_rows(d):
         o = old.get(r["key"])
+        it = r.pop("_item")
         if o and o["reviewer"] and not o["reviewer"].startswith("auto:"):
             r.update(checked=o["checked"], reviewer=o["reviewer"], date=o["date"], note=o["note"])
+        elif it.get("kihyo") == "dash":   # 原典との照合は未了。checked と reviewer は空(§13.9)
+            same = o and o["note"] == dash_note(pid, it)
+            r.update(checked="", reviewer="", date=o["date"] if same else date, note=dash_note(pid, it))
         elif o:
             r.update(checked=o["checked"], reviewer=o["reviewer"], date=o["date"], note=o["note"])
         else:
@@ -1065,53 +1094,194 @@ def name_key(s):
     return n.replace("「", "").replace("」", "")
 
 
-def sogo6_kobetsu(manifest, metas):
-    """第６次日野町総合計画の分野ごとの「関連する個別計画」(sogo6.json の programs の intro)に、計画の id を当てた表(§13.8)。
-    原典の文字が無いので、メタデータには入れない。当て方は §13.13 の段1・段2 と同じ。期の無い呼び方で、版が2つ以上ある系列を指すものは、
-    版を決めず系列(dan keiretsu)として持ち、いまの版の id を候補(kouho)に添える。"""
-    d = json.loads((ROOT / "data" / "plans" / "sogo6.json").read_text(encoding="utf-8"))
-    ctx = AteCtx(manifest, metas)
-    led = {}
-    lp = ROOT / "data" / "audit_log" / "sogo6.tsv"
+# ---------------------------------------------------------------- 総合計画の関連する個別計画(§13.8)
+
+SOGO_H = "関連する個別計画"     # programs の intro の見出し
+SOGO_PLANS = ("sogo6",)          # 写す決まりがある計画(§13.8)。ほかの計画では止まる
+SOGO_INTRO_NASHI = "照合表に行なし"
+FOCUS = "要人確認:"              # audit_autocheck.py と同じ
+
+
+def kenshu_jotai(pid):
+    """計画の検収が完了しているか(§13.8)。audit_autocheck.py <id> --status と同じ判定を、照合表 build/audit/<id>.tsv・
+    台帳 data/audit_log/<id>.tsv・段3の記録 data/source_issues/<id>.tsv から行う。(完了か, 状態の文)。"""
+    sys.path.insert(0, str(ROOT / "tools"))
+    import audit_worksheet as aw  # noqa: E402
+    try:
+        rows = aw.read_audit(pid)
+        led = {r["key"]: r for r in aw.read_ledger(pid)}
+    except Exception as ex:   # 照合表か台帳が無い
+        return False, f"{pid}: {ex}"
+    un = [r for r in rows if r["key"] not in led or led[r["key"]]["checked"] != "✓"]
+    focus = [led[r["key"]] for r in rows if r["key"] in led and led[r["key"]]["note"].startswith(FOCUS)]
+    pending = [L for L in focus if L["checked"] != "✓" or L["reviewer"].startswith("auto:")]
+    issues = ROOT / "data" / "source_issues" / f"{pid}.tsv"
+    undecided = None
+    if issues.exists():
+        undecided = sum(1 for ln in issues.read_text(encoding="utf-8").splitlines()[1:] if ln.split("\t")[7] == "未判断")
+    done = not un and not pending and undecided == 0
+    msg = (f"{pid}: 照合表 {len(rows)} 行 / 未検収 {len(un)} / 要人確認 {len(focus)}(うち未了 {len(pending)}) / 段3の未判断 "
+           + (f"{undecided} 件" if undecided is not None else "(記録なし)") + (" / 完了" if done else " / 未完了"))
+    return done, msg
+
+
+def ate_sogo(name, pid, ctx):
+    """関連する個別計画の名前の相手(§13.8): 段1(seiki)・段2(betsumei)で当て、期の無い呼び方で版が2つ以上ある系列は、
+    版を決めず系列(dan keiretsu)とし、いまの版の id を候補(kouho)に添える。当たらなければ呼び方だけ。"""
+    a = {"yobikata": name}
+    y = seiki(name)
+    if y in ctx.names and ctx.names[y] != pid:
+        a.update(id=ctx.names[y], ate={"dan": "seiki"})
+        return a
+    m = ED_RE.search(y)
+    base = ED_RE.sub("", y)
+    ser = ctx.alias.get(base) or ctx.alias.get(base.replace("日野町", "", 1))
+    if not ser:
+        return a
+    eds = ctx.eds.get(ser, [])
+    if m:
+        hit = [e for e in eds if e["edition"] == m.group(1)]
+        if not hit:
+            a["ate"] = {"dan": "betsumei", "series": ser, "kekka": f"第{m.group(1)}の版が版のつながりに無い"}
+            return a
+        e = hit[0]
+    elif len(eds) == 1 and not eds[0]["edition"]:
+        e = eds[0]
+    else:
+        cur = [e for e in eds if e["id"]]
+        a["ate"] = {"dan": "keiretsu", "series": ser}
+        if cur:
+            a["ate"]["kouho"] = max(cur, key=lambda e: int(e["edition"] or 0))["id"]
+        return a
+    if e["id"] and e["id"] != pid:
+        a["id"] = e["id"]
+    a["ate"] = {"dan": "betsumei", "series": ser, **({"lin": e["lin"]} if e["lin"] else {})}
+    return a
+
+
+def sogo_items(pid, ctx):
+    """ダッシュボードのデータ data/plans/<id>.json の programs の intro「関連する個別計画」から、sogo の項目を写す(§13.8)。
+    [(項目, 分野の中の順, ブロックの source)]。intro の並びのまま。"""
+    sys.path.insert(0, str(ROOT / "tools"))
+    import pdf_pages  # noqa: E402
+    plan = json.loads((ROOT / "data" / "plans" / f"{pid}.json").read_text(encoding="utf-8"))
+    srcs = {x["id"]: x for x in plan.get("sources", [])}
+    led = []
+    lp = ROOT / "data" / "audit_log" / f"{pid}.tsv"
     for line in lp.read_text(encoding="utf-8").splitlines()[2:]:
         c = line.split("\t")
-        if len(c) > 10 and c[3] == "programs" and c[5] == "事業数":
-            led[c[8]] = c[10]
-    rows = [["bunya_no", "bunya", "jun", "yobikata", "id", "dan", "series", "kouho", "shutten", "kenshu"]]
-    for t in d["tabs"]:
-        for b in t["blocks"]:
+        if len(c) == len(LEDGER_HEAD):
+            led.append(dict(zip(LEDGER_HEAD, c)))
+    out = []
+    for t in plan["tabs"]:
+        for bno, b in enumerate(t["blocks"]):
             if b.get("type") != "programs":
                 continue
+            same = [r for r in led if r["tab"] == t["id"] and r["block_no"] == str(bno) and r["source"] == b["source"]]
+            jig = [r for r in same if r["btype"] == "programs" and r["label"] == "事業数"]
             for g in b["groups"]:
                 for x in [g] + g.get("subgroups", []):
                     for e in x.get("intro", []) or []:
-                        if e.get("h") != "関連する個別計画":
+                        if e.get("h") != SOGO_H:
                             continue
+                        sid = b["source"].split(" ")[0]
+                        src = srcs.get(sid)
+                        pl = pdf_pages.page_list(b["source"])
+                        if not src or not pl:
+                            raise ValueError(f"{pid} {t['id']} ブロック {bno}: 出典 {b['source']!r} が sources に無いかページが無い")
+                        pp = [pdf_pages.pdf_page(n, src.get("pdf_page_offset", 0), src.get("pdf_page_offsets")) for n in pl]
+                        if None in pp or len(pp) > 2 or pp != list(range(pp[0], pp[0] + len(pp))):
+                            raise ValueError(f"{pid} {t['id']} ブロック {bno}: 出典 {b['source']!r} を PDF の1〜2ページに換えられない")
+                        shutten = {"file": Path(src["pdf"]).name if src.get("pdf") else f"{sid}.pdf", "page": pp[0]}
+                        if len(pp) == 2:
+                            shutten["page_end"] = pp[1]
                         for j, name in enumerate(e["b"].split("／"), 1):
-                            i, dan, series, kouho = "", "", "", ""
-                            y = seiki(name)
-                            m = ED_RE.search(y)
-                            base = ED_RE.sub("", y)
-                            ser = ctx.alias.get(base) or ctx.alias.get(base.replace("日野町", "", 1))
-                            if y in ctx.names:
-                                i, dan = ctx.names[y], "seiki"
-                            elif ser:
-                                eds = ctx.eds.get(ser, [])
-                                series = ser
-                                if m:
-                                    hit = [e2 for e2 in eds if e2["edition"] == m.group(1)]
-                                    i, dan = (hit[0]["id"] if hit else ""), "betsumei"
-                                elif len(eds) == 1 and not eds[0]["edition"]:
-                                    i, dan = eds[0]["id"], "betsumei"
-                                else:
-                                    cur = [e2 for e2 in eds if e2["id"]]
-                                    dan = "keiretsu"
-                                    kouho = max(cur, key=lambda e2: int(e2["edition"] or 0))["id"] if cur else ""
-                            rv = led.get(b["source"], "")
-                            ken = ("照合表に行なし(同じブロックの事業数の行は"
-                                   + ("人の確認 " + rv if rv and not rv.startswith("auto:") else (rv or "台帳に行なし")) + ")")
-                            rows.append([g["no"], g["name"], j, name, i, dan, series, kouho, f"sogo6.json {b['source']}", ken])
+                            ari = [r for r in same if SOGO_H in r["label"] or e["b"] in (r["value"], r["label"])]
+                            intro = SOGO_INTRO_NASHI if not ari else \
+                                "照合表に行あり(" + ",".join(f"{r['checked'] or '未'}{r['reviewer']}" for r in ari) + ")"
+                            ken = {"intro": intro,
+                                   "jigyosu": {"checked": jig[0]["checked"], "reviewer": jig[0]["reviewer"], "date": jig[0]["date"]}
+                                   if jig else None}
+                            it = {"bunya_no": g["no"], "bunya": g["name"], "aite": ate_sogo(name, pid, ctx),
+                                  "shutten": shutten, "kihyo": "dash", "kenshu": ken}
+                            out.append((it, j, b["source"]))
+    return out
+
+
+def kenshu_ji(ken):
+    """kenshu を一覧と台帳の note の字にする。"""
+    j = ken.get("jigyosu")
+    rv = (j or {}).get("reviewer", "")
+    jj = ("人の確認 " + rv + (f" {j['date']}" if j.get("date") else "")) if rv and not rv.startswith("auto:") \
+        else ((f"{j.get('checked') or '未検収'} {rv}".strip()) if j else "台帳に行なし")
+    return ken["intro"], jj
+
+
+def dash_note(pid, it):
+    intro, jj = kenshu_ji(it["kenshu"])
+    k = "に行が無く" if intro == SOGO_INTRO_NASHI else f"では {intro}"
+    return (f"{pid}.json の intro の字を写した(kihyo dash)。intro の字は計画の照合表{k}、原典の字との照合は未了。"
+            f"同じブロックの事業数の行は{jj}")
+
+
+def check_sogo(d, ctx):
+    """sogo の項目の検証(§13.8・§13.4 の4): 写すもとの計画の検収が完了していること、項目が intro から写したものと1対1で同じこと。"""
+    pid = d.get("id")
+    if pid not in SOGO_PLANS:
+        return [("$.sogo", f"sogo を写す決まりがあるのは {SOGO_PLANS} だけ(§13.8): {pid}")]
+    done, msg = kenshu_jotai(pid)
+    if not done:
+        return [("$.sogo", f"検収が完了していない計画からは sogo を写さない(§13.8): {msg}")]
+    want = [it for it, _, _ in sogo_items(pid, ctx)]
+    have = d["sogo"]
+    errs = []
+    if len(have) != len(want):
+        errs.append(("$.sogo", f"項目の数 {len(have)} が、{pid}.json の intro から写したもの {len(want)} と違う(--sogo で写し直す)"))
+    for i, (h, w) in enumerate(zip(have, want)):
+        if h != w:
+            diff = sorted(k for k in set(h) | set(w) if h.get(k) != w.get(k)) if isinstance(h, dict) else ["項目"]
+            errs.append((f"$.sogo[{i}]", f"{pid}.json の intro から写したものと違う({','.join(diff)}。--sogo で写し直す)"))
+    return errs
+
+
+def sogo6_kobetsu(manifest, metas):
+    """第６次日野町総合計画の分野ごとの「関連する個別計画」の表(§13.8)。メタデータの sogo と同じ決まりで、sogo6.json の intro から作る。"""
+    rows = [["bunya_no", "bunya", "jun", "yobikata", "id", "dan", "series", "kouho", "shutten", "kenshu"]]
+    for it, j, src in sogo_items("sogo6", AteCtx(manifest, metas)):
+        a = it["aite"]
+        at = a.get("ate") or {}
+        intro, jj = kenshu_ji(it["kenshu"])
+        rows.append([it["bunya_no"], it["bunya"], j, a["yobikata"], a.get("id", ""), at.get("dan", ""), at.get("series", ""),
+                     at.get("kouho", ""), f"sogo6.json {src}", f"{intro}(同じブロックの事業数の行は{jj})"])
     return rows
+
+
+def cmd_sogo(pid, date):
+    """§13.8: 検収の完了した計画のダッシュボードのデータから sogo を写し、メタデータと台帳を書く。"""
+    done, msg = kenshu_jotai(pid)
+    print(msg)
+    if not done:
+        print(f"止める: {pid} の検収が完了していないので、ダッシュボードのデータから写さない(§13.8)")
+        return 1
+    if pid not in SOGO_PLANS:
+        print(f"止める: {pid} には写す決まりが無い(いまの決まりは {SOGO_PLANS} の intro「{SOGO_H}」だけ。§13.8)")
+        return 1
+    manifest, metas = load_manifest(), load_all_meta()
+    d = metas[pid]
+    d["sogo"] = [it for it, _, _ in sogo_items(pid, AteCtx(manifest, metas))]
+    errs = validate(d, META_DIR / f"{pid}.json", None, manifest, None, AteCtx(manifest, metas))
+    if errs:
+        for w, m in errs:
+            print(f"NG {pid} {w}: {m}")
+        return 1
+    (META_DIR / f"{pid}.json").write_text(dump(order(d)), encoding="utf-8")
+    write_ledger(pid, d, date)
+    its = d["sogo"]
+    c = Counter("id" if it["aite"].get("id") else ("keiretsu" if (it["aite"].get("ate") or {}).get("dan") == "keiretsu"
+                else ("lin" if (it["aite"].get("ate") or {}).get("lin") else "nashi")) for it in its)
+    print(f"{pid}: sogo {len(its)} 項目を写した(分野 {len({it['bunya_no'] for it in its})}。id が当たった {c['id']}、"
+          f"系列だけ {c['keiretsu']}、前の版 {c['lin']}、当たらない {c['nashi']})")
+    return 0
 
 
 def machi_nashi(metas, sogo_rows):
@@ -1566,6 +1736,9 @@ def to_meta(base, k, kihyo, pages=None):
     d = {kk: v for kk, v in base.items()}
     d["zu_yomenai"] = k.get("zu_yomenai", 0)
     for lst in LISTS:
+        if lst == "sogo":   # 読み手は sogo を書かない。道具が写したもの(§13.8)を残す
+            d[lst] = base.get(lst, [])
+            continue
         items = []
         for it in k.get(lst, []) or []:
             it = dict(it) if isinstance(it, dict) else it
@@ -1939,6 +2112,59 @@ def selftest():
     else:
         n_ng += 1
         print("NG 台帳の行の数かキーの重なり")
+    # 総合計画の関連する個別計画(§13.8): 期の無い呼び方は系列と候補、期のある呼び方は版
+    for y, want in (("日野町総合計画", (None, "keiretsu", "sogo6")), ("第３期教育振興基本計画", ("kyoiku3", "betsumei", None)),
+                    ("見本町の別の計画", (None, None, None))):
+        a = ate_sogo(y, "x", cx)
+        at = a.get("ate") or {}
+        if (a.get("id"), at.get("dan"), at.get("kouho")) == want:
+            n_ok += 1
+        else:
+            n_ng += 1
+            print(f"NG sogo の相手 {y}: {a}(期待 {want})")
+    # sogo の項目の検証(§13.8): リポジトリの sogo6.json と台帳から写したもので試す(原典の PDF は使わない)
+    real = json.loads((META_DIR / "sogo6.json").read_text(encoding="utf-8"))
+    rman = load_manifest()
+    rctx = AteCtx(rman, load_all_meta())
+    real["sogo"] = [it for it, _, _ in sogo_items("sogo6", rctx)]
+    if real["sogo"] and all(it["kihyo"] == "dash" and "inyo" not in it for it in real["sogo"]):
+        n_ok += 1
+    else:
+        n_ng += 1
+        print("NG sogo6.json の intro から写せない")
+    rpath = META_DIR / "sogo6.json"
+
+    def expect_real(d, want, what):
+        nonlocal n_ok, n_ng
+        errs = validate(d, rpath, None, rman, None, rctx)
+        ok = (not errs) if want is None else any(want in m for _, m in errs)
+        if ok:
+            n_ok += 1
+        else:
+            n_ng += 1
+            print(f"NG 検査「{what}」: 期待 {want!r}、結果 {errs[:3]}")
+    expect_real(real, None, "intro から写した sogo が通る")
+    d = copy.deepcopy(real)
+    d["sogo"][0]["aite"]["yobikata"] += "（改）"
+    expect_real(d, "intro から写したものと違う", "sogo の名前が intro と違う")
+    d = copy.deepcopy(real)
+    d["sogo"].pop()
+    expect_real(d, "項目の数", "sogo の項目が足りない")
+    d = copy.deepcopy(real)
+    d["sogo"][0]["inyo"] = "x"
+    expect_real(d, "引用(inyo)を持たない", "sogo に引用がある")
+    d = copy.deepcopy(real)
+    d["sogo"][0]["kihyo"] = "ai2"
+    expect_real(d, "dash は sogo だけ", "sogo の kihyo が dash でない")
+    global kenshu_jotai
+    keep = kenshu_jotai
+    kenshu_jotai = lambda pid: (False, f"{pid}: 未完了(検査)")
+    try:
+        expect_real(copy.deepcopy(real), "検収が完了していない", "検収が未完了の計画から写した")
+    finally:
+        kenshu_jotai = keep
+    expect(mut(lambda d: d["kankei"][0].__setitem__("kihyo", "dash")), "dash は sogo だけ", "sogo でない項目の dash")
+    expect(mut(lambda d: d.__setitem__("sogo", copy.deepcopy(real["sogo"][:1]))), "sogo を写す決まりがある", "sogo6 でない計画の sogo")
     print(f"検査 {n_ok + n_ng} 件のうち NG {n_ng}")
     return 1 if n_ng else 0
 
@@ -1969,6 +2195,11 @@ def main(argv):
         return cmd_ate(date)
     if len(argv) >= 2 and argv[1] == "--ichiran":
         return cmd_ichiran()
+    if 2 <= len(argv) <= 3 and argv[1] == "--sogo":
+        if not date:
+            import datetime
+            date = datetime.date.today().isoformat()
+        return cmd_sogo(argv[2] if len(argv) == 3 else "sogo6", date)
     if len(argv) >= 2 and argv[1] == "--zairyo":
         return cmd_zairyo(yomi)
     if len(argv) == 3 and argv[1] == "--check-out":

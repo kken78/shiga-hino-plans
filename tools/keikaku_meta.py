@@ -247,6 +247,12 @@ def read_ym(ji):
 
 
 HEAD_NOTE = "時期の字を引用の頭から取った"
+NA_NOTE = "名前を見出しの会議の名前と引用の回の字から作った"
+# 開催の表の見出しから会議の名前を取る(§13.7): 頭の番号と、終わりの「開催概要」などを除き、会議の語で終わるときだけ
+MIDASHI_HEAD = re.compile(r"^\s*(?:[\(（]\s*[0-9０-９]+\s*[\)）]|[0-9０-９]+\s*[\.．、]?)\s*")
+MIDASHI_TAIL = re.compile(r"\s*の?\s*(?:開催概要|開催経過|開催状況|経緯|経過)\s*$")
+KAIGI_END = re.compile(r"(?:会議|協議会|委員会|審議会|懇話会|部会|検討会)$")
+KAI_RE = re.compile(r"第\s*[0-9０-９]+\s*回")
 NEN_RE = re.compile(r"(?:令和|平成|昭和)(?:元|\d{1,2})年|(?<!\d)(?:19|20)\d\d(?:年|\.)")
 
 
@@ -285,6 +291,18 @@ def read_keika_jiki(it, pid, pages):
     if not toks:
         return ji, "", None, notes
     return ji, "/".join(_fmt(t) for t in toks[:2]), nen, notes
+
+
+def keika_na(it):
+    """見出しに会議の名前がある開催の表の行の名前(§13.7)。作れなければ None。"""
+    m = it.get("midashi")
+    if not isinstance(m, dict) or not _s(m.get("inyo")):
+        return None
+    na = MIDASHI_TAIL.sub("", MIDASHI_HEAD.sub("", m["inyo"])).strip()
+    if not na or not KAIGI_END.search(norm(na)):
+        return None
+    k = KAI_RE.search(it.get("inyo", "") or "")
+    return f"{na} {k.group(0)}" if k else na
 
 
 def kankei_shurui(go, muki):
@@ -637,14 +655,20 @@ def check_item(lst, it, pid, yomu, pages, manifest, mihon):
             errs.append("ym は ji があるときだけ")
         check_aite(it, manifest, errs, mihon)
     elif lst == "keika":
+        na_dogu = keika_na(it)
         if _need_str(it, "na", errs):
-            _in_inyo(it, "na", it["na"], errs, midashi=True)
+            if na_dogu:
+                if it["na"] != na_dogu:
+                    errs.append(f"na は {na_dogu!r}(見出しの会議の名前と引用の回の字から道具が作る。§13.7): {it['na']!r}")
+            else:
+                _in_inyo(it, "na", it["na"], errs, midashi=True)
             want = keika_shurui(it["na"])
             if it.get("shurui") != want:
                 errs.append(f"shurui は {want!r}(na から道具が付ける。§13.7): {it.get('shurui')!r}")
         if _need_str(it, "jiki_ji", errs, allow_empty=True):
             _in_inyo(it, "jiki_ji", it["jiki_ji"], errs)
             ji, jk, nen, notes = read_keika_jiki(it, pid, pages)
+            notes = ([NA_NOTE] if na_dogu else []) + notes
             if it["jiki_ji"] and not jk:
                 errs.append(f"jiki_ji {it['jiki_ji']!r} から時期が読めない")
             for k, v in (("jiki_ji", ji), ("jiki", jk), ("nen_hikitsugi", nen), ("dogu_yomi", notes or None)):
@@ -830,6 +854,9 @@ def fill_derived(lst, it, pid=None, pages=None):
         return it
     if lst == "kankei" and _s(it.get("go")):
         it["shurui"] = kankei_shurui(it["go"], it.get("muki"))
+    na_dogu = keika_na(it) if lst == "keika" else None
+    if na_dogu:
+        it["na"] = na_dogu
     if lst == "keika" and _s(it.get("na")):
         it["shurui"] = keika_shurui(it["na"])
     if lst == "konkyo" and it.get("hojo_na") == "":
@@ -851,6 +878,7 @@ def fill_derived(lst, it, pid=None, pages=None):
         it.pop("dogu_yomi", None)
         if nen:
             it["nen_hikitsugi"] = nen
+        notes = ([NA_NOTE] if na_dogu else []) + notes
         if notes:
             it["dogu_yomi"] = notes
     return it
@@ -1396,7 +1424,8 @@ SHIJI = """# 計画のメタデータの読み取り(束 {taba}・読み手 {yom
    - na は、会議・組織・調査・意見募集の名前の字。前の記号(◆★●など)と、後に付く「の実施」「実施」「を設置」などの字は入れない。
      名前の前の年度の字(「令和５年度 日野町文化財保護審議会」の「令和５年度」)は入れない。回の字は入れる(「第１回 日野町子ども・子育て会議」)。
    - 表の行に会議の名前が無く(「第１回」だけ)、表の見出し(「〇〇策定委員会の経緯」「〇〇策定委員会開催概要」)にあるときは、
-     `"midashi": {{"page": <見出しのページ>, "inyo": "見出しの字"}}` を足し、na を「〇〇策定委員会 第１回」のように、見出しの名前と回の字にする。
+     `"midashi": {{"page": <見出しのページ>, "inyo": "見出しの字"}}` を足す。この行の na は、道具が見出しの会議の名前と引用の回の字から作ります
+     (「〇〇策定委員会 第１回」)。na には、回の字か会議の名前を書けばよい。
    - 体制として名前が出る組織は、時期なしで1項目。経過の表の行は、行ごとに1項目(同じ行に2つの出来事があれば2項目)。
    - 行に年が無く月日だけのとき(「10月23日」)は、jiki_ji を空にしてよい(道具が引用の頭の月日と上の行の年を読みます)。inyo は、その行の頭から写す。
    - inyo は、表の行なら時期の字から名前の字まで(材料の並びのまま)。
@@ -1684,7 +1713,7 @@ def mihon_context():
           "２ 計画の期間\n本計画の期間は、令和７年度から令和 11 年度までの５年間とします。\n"
           "前の計画である「第２期見本計画」を継承します。\n"
           "３ 策定の経過\n2024.5.24\n～6.14\n見本計画\nパブリックコメント\n令和６年 10 月２日 ★第１回 見本会議\n"
-          "11 月５日 ★第２回\n")
+          "11 月５日 ★第２回\n４ 見本策定委員会開催概要\n11 月 20 日 ＜第３回＞\n")
     fake = {("_metatest", "honpen.pdf", "text_raw"): [p1, p2], ("_metatest", "honpen.pdf", "text"): [p1, p2],
             ("_metatest", "gaiyo.pdf", "text_raw"): [""], ("_metatest", "gaiyo.pdf", "text"): [""]}
     manifest = {"sogo6": {"name": "第6次日野町総合計画"}, "chiiki-fukushi4": {"name": "日野町地域福祉計画（第4期）"}}
@@ -1774,6 +1803,35 @@ def selftest():
     d = copy.deepcopy(mihon)
     d["keika"].append(row | {"kihyo": "mihon", "midashi": {"page": 2, "inyo": "３ 策定の経過"}})
     expect(d, None, "年を引き継いだ経過の行が通る")
+    # 見出しに会議の名前がある開催の表の行の名前(§13.7)
+    for mi, q, want in (("４ 見本策定委員会開催概要", "11 月 20 日 ＜第３回＞", "見本策定委員会 第３回"),
+                        ("１．日野町障害者計画・障害福祉計画策定委員会の経緯", "第１回令和５年３月 23 日", "日野町障害者計画・障害福祉計画策定委員会 第１回"),
+                        ("３ 日野町介護保険運営協議会開催概要", "令和４年11月24日", "日野町介護保険運営協議会"),
+                        ("(3)地域ワークショップの実施", "西大路地区 令和５（2023）年１月 14 日", None),
+                        ("３ 策定の経過", "11 月５日 ★第２回", None)):
+        got = keika_na({"midashi": {"page": 1, "inyo": mi}, "inyo": q})
+        if got == want:
+            n_ok += 1
+        else:
+            n_ng += 1
+            print(f"NG 見出しからの名前 {mi} / {q}: {got!r}(期待 {want!r})")
+    rows = []
+    for na in ("第３回", "見本策定委員会"):
+        r = {"na": na, "jiki_ji": "", "shutten": {"file": "honpen.pdf", "page": 2}, "inyo": "11 月 20 日 ＜第３回＞",
+             "midashi": {"page": 2, "inyo": "４ 見本策定委員会開催概要"}}
+        fill_derived("keika", r, "_metatest", pages)
+        rows.append(r)
+    if rows[0]["na"] == "見本策定委員会 第３回" and rows[0]["shurui"] == "kaigi" and item_key("keika", rows[0]) == item_key("keika", rows[1]) \
+            and rows[0].get("dogu_yomi") == [NA_NOTE, HEAD_NOTE, "年の字が行に無く、上の行の年を引き継いだ"]:
+        n_ok += 1
+    else:
+        n_ng += 1
+        print(f"NG 見出しから名前を作った行: {rows[0]}")
+    d = copy.deepcopy(mihon)
+    d["keika"].append(rows[0] | {"kihyo": "mihon"})
+    expect(d, None, "見出しから名前を作った経過の行が通る")
+    d["keika"][-1]["na"] = "第３回"
+    expect(d, "na は '見本策定委員会 第３回'", "見出しから作る名前と違う na")
     k = {"horei": "見本法", "jo": "", "hojo_na": ""}
     fill_derived("konkyo", k)
     if "hojo_na" not in k:

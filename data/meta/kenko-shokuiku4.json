@@ -84,12 +84,18 @@
     "yobikata": "日野町総合計画",
     "hakko": "町",
     "ate": {
-     "dan": "ki",
+     "dan": "keiretsu",
      "series": "sogo",
      "kijun": "2021-03",
-     "aite_kikan": "2011-2020",
-     "riyu": "策定の年月の時点で計画期間の中にある版",
-     "lin": "sogo/5"
+     "kouho": [
+      "sogo/5",
+      "sogo6"
+     ],
+     "kouho_kikan": [
+      "2011-2020",
+      "2021-2030"
+     ],
+     "riyu": "策定の年月の年度が、相手の系列の版の切り替わり(前の版の終わりの年度か、次の版の初めの年度の前の年度)と重なり、版を決めない"
     }
    },
    "shutten": {
@@ -106,9 +112,16 @@
     "yobikata": "日野町地域福祉計画",
     "hakko": "町",
     "ate": {
-     "dan": "ki",
+     "dan": "keiretsu",
      "series": "chiiki-fukushi",
-     "kekka": "当たる版が無い"
+     "kijun": "2021-03",
+     "kouho": [
+      "chiiki-fukushi4"
+     ],
+     "kouho_kikan": [
+      "2021-2026"
+     ],
+     "riyu": "策定の年月の年度が、相手の系列の版の切り替わり(前の版の終わりの年度か、次の版の初めの年度の前の年度)と重なり、版を決めない。前の版は版のつながりに無い"
     }
    },
    "shutten": {

@@ -209,12 +209,18 @@
    "aite": {
     "yobikata": "日野町障がい者計画",
     "ate": {
-     "dan": "ki",
+     "dan": "keiretsu",
      "series": "shogai-keikaku",
      "kijun": "2024-03",
-     "aite_kikan": "2018-2023",
-     "riyu": "策定の年月の時点で計画期間の中にある版",
-     "lin": "shogai-keikaku/2"
+     "kouho": [
+      "shogai-keikaku/2",
+      "shogai-keikaku"
+     ],
+     "kouho_kikan": [
+      "2018-2023",
+      "2024-2029"
+     ],
+     "riyu": "策定の年月の年度が、相手の系列の版の切り替わり(前の版の終わりの年度か、次の版の初めの年度の前の年度)と重なり、版を決めない"
     }
    },
    "shutten": {
@@ -230,12 +236,18 @@
    "aite": {
     "yobikata": "日野町障がい者計画",
     "ate": {
-     "dan": "ki",
+     "dan": "keiretsu",
      "series": "shogai-keikaku",
      "kijun": "2024-03",
-     "aite_kikan": "2018-2023",
-     "riyu": "策定の年月の時点で計画期間の中にある版",
-     "lin": "shogai-keikaku/2"
+     "kouho": [
+      "shogai-keikaku/2",
+      "shogai-keikaku"
+     ],
+     "kouho_kikan": [
+      "2018-2023",
+      "2024-2029"
+     ],
+     "riyu": "策定の年月の年度が、相手の系列の版の切り替わり(前の版の終わりの年度か、次の版の初めの年度の前の年度)と重なり、版を決めない"
     }
    },
    "shutten": {

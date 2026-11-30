@@ -794,6 +794,24 @@ def kijun_fy(d):
     return ym, fy
 
 
+KIRI_RIYU = "策定の年月の年度が、相手の系列の版の切り替わり(前の版の終わりの年度か、次の版の初めの年度の前の年度)と重なり、版を決めない"
+
+
+def kirikawari(eds, fy, pid):
+    """版の切り替わり(§13.13): 策定の年月の年度 fy が、隣り合う2つの版の、前の版の終わりの年度か、次の版の初めの年度の前の年度に
+    当たれば (前の版, 次の版)。系列のいちばん古い版の初めの年度の前の年度なら (None, その版)。述べている計画がどちらかの版なら None。"""
+    han = sorted([e for e in eds if isinstance(e["start"], int)], key=lambda e: e["start"])
+    if not han:
+        return None
+    pairs = [(None, han[0])] + list(zip(han, han[1:]))
+    for v, n in pairs:
+        if (v is not None and fy == v["end"]) or fy == n["start"] - 1:
+            if pid in ((v or {}).get("id"), n["id"]):
+                return None
+            return v, n
+    return None
+
+
 def ate_aite(a, pid, d, ctx, lst=None, mae=False):
     """相手に id を当てる。(id か None, ate)。読み手が id を書いていれば、それを使う(dan yomite)。"""
     if a.get("id"):
@@ -831,6 +849,15 @@ def ate_aite(a, pid, d, ctx, lst=None, mae=False):
     else:
         if fy is None:
             return None, {"dan": "ki", "series": series, "kekka": "述べている側の策定の年月が無い"}
+        kiri = kirikawari(eds, fy, pid)
+        if kiri:
+            mae_e, tsugi_e = kiri
+            han = [e for e in (mae_e, tsugi_e) if e]
+            riyu = KIRI_RIYU + ("。前の版は版のつながりに無い" if mae_e is None else "")
+            return None, {"dan": "keiretsu", "series": series, "kijun": ym or "",
+                          "kouho": [e["id"] or e["lin"] for e in han],
+                          "kouho_kikan": [f"{e['start']}-{e['end'] if e['end'] is not None else ''}" for e in han],
+                          "riyu": riyu}
         inn = [e for e in cand if e["start"] <= fy and (e["end"] is None or fy <= e["end"])]
         if inn:
             pick, why = max(inn, key=lambda e: e["start"]), "策定の年月の時点で計画期間の中にある版"
@@ -1286,7 +1313,7 @@ def cmd_sogo(pid, date):
 
 def machi_nashi(metas, sogo_rows):
     """id も版(lin)も当たらない、町の計画の呼び方の一覧(§13.13 の段4)。計画の台帳に足す候補として人が見る。
-    発行者が県・国・その他のもの、名前に「県」「国」「滋賀県」「東近江」を含むもの、条例は除く。"""
+    発行者が県・国・その他のもの、名前に「県」「国」「滋賀県」「東近江」を含むもの、条例、系列まで当てたもの(dan keiretsu)は除く。"""
     by = defaultdict(lambda: {"kara": set(), "shutten": []})
     skip = re.compile(r"県|国の|全国|国土交通|厚生労働|総務省|東近江|条例|大綱|憲章|区域の整備|法$")
     ctx = AteCtx(load_manifest(), metas)
@@ -1295,7 +1322,8 @@ def machi_nashi(metas, sogo_rows):
         for lst in ("kankei", "zengo"):
             for it in d.get(lst, []):
                 a = it["aite"]
-                if a.get("id") or (a.get("ate") or {}).get("lin") or a.get("hakko") in ("国", "県", "その他"):
+                at = a.get("ate") or {}
+                if a.get("id") or at.get("lin") or at.get("dan") == "keiretsu" or a.get("hakko") in ("国", "県", "その他"):
                     continue
                 if skip.search(a["yobikata"]):
                     continue
@@ -2043,6 +2071,31 @@ def selftest():
         else:
             n_ng += 1
             print(f"NG 相手の当て方 {y} {ym}: {i} {at}(期待 {want})")
+    # 版の切り替わり(§13.13): 前の版の終わりの年度か、次の版の初めの年度の前の年度なら、系列までにして候補の版を持つ
+    for y, ym, pid0, want in (
+            ("日野町総合計画", "2021-03", "x", ["sogo/5", "sogo6"]),          # 第５次の終わりの年度 2020
+            ("日野町総合計画", "2020-03", "x", None),                         # 2019 年度は第５次の期間の途中
+            ("日野町総合計画", "2021-04", "x", None),                         # 2021 年度は第６次
+            ("日野町総合計画", "2010-12", "x", ["sogo/5"]),                   # 系列のいちばん古い版の初めの年度の前の年度
+            ("日野町教育振興基本計画", "2025-03", "x", ["kyoiku3", "kyoiku4"]),  # 第３期の終わりの年度 2024
+            ("日野町教育振興基本計画", "2025-03", "kyoiku4", None)):           # 述べている計画が次の版なら使わない
+        dd = {"id": pid0, "sakutei": [{"ym": ym}]}
+        i, at = ate_aite({"yobikata": y, "hakko": "町"}, pid0, dd, cx)
+        at = at or {}
+        ok = (i is None and at.get("dan") == "keiretsu" and at.get("kouho") == want and len(at.get("kouho_kikan", [])) == len(want)
+              and "lin" not in at and "aite_kikan" not in at) if want else at.get("dan") != "keiretsu"
+        if ok:
+            n_ok += 1
+        else:
+            n_ng += 1
+            print(f"NG 版の切り替わり {y} {ym} {pid0}: {i} {at}(期待 {want})")
+    # 前の計画(zengo の mae)には版の切り替わりを使わない
+    i, at = ate_aite({"yobikata": "日野町総合計画", "hakko": "町"}, "x", {"id": "x", "sakutei": [{"ym": "2021-03"}]}, cx, "zengo", mae=True)
+    if (at or {}).get("dan") == "ki":
+        n_ok += 1
+    else:
+        n_ng += 1
+        print(f"NG 前の計画に版の切り替わりを使った: {i} {at}")
     # 引用の範囲だけが違う項目は同じ(短いほう)
     a1 = {"kikan": [{"ji": "令和７年度から令和 11 年度までの５年間", "shutten": {"file": "honpen.pdf", "page": 2},
                      "inyo": "本計画の期間は、令和７年度から令和 11 年度までの５年間とします。"}]}

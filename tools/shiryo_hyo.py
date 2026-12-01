@@ -561,7 +561,7 @@ def ledger_rows(pid, pages):
                   "block_label": (h["dai"] or h["ue_no_midashi"]).replace("\t", " ").replace("\n", " "),
                   "label": f"{r}行×{c}列" if h["masu"] else "欄なし", "value": masu_hash(h["masu"]),
                   "unit": h["tani"].replace("\t", " ").replace("\n", " "), "source": f"{file} p.{page}"}
-            raw = "\x1f".join(r_[k] for k in ("tab", "btype", "block_label", "label", "value", "unit", "source"))
+            raw = "\x1f".join(r_[k] for k in ("tab", "block_no", "btype", "block_label", "label", "value", "unit", "source"))
             r_["key"] = hashlib.sha256(raw.encode("utf-8")).hexdigest()[:16]
             r_["_h"], r_["_file"] = h, file
             rows.append(r_)

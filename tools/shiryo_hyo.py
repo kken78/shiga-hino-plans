@@ -277,6 +277,8 @@ def pick(a, b, pt):
             return a if a == b else "", False, False
         v = a if (pt.has_literal(a) or not pt.has_literal(b)) else b
         return (v, False, False) if pt.has(v) else ("", False, True)
+    if not norm(a) or not norm(b):
+        return "", True, False   # 一方だけが空: 欄の位置が分かれたとみなし、どちらも採らない(§14.3 の3)
     ina, inb = pt.has(a), pt.has(b)
     if ina and not inb:
         return a, True, False
@@ -1065,6 +1067,10 @@ def selftest():
     a = cp(); a["masu"][1][1] = "119"
     h = compare_table(a, cp(), pt)
     ok(h["masu"][1][1] == "" and h["note"][0]["saiyo"] == "", "3 両方あれば空")
+    # 3b 一方だけが空(結合した欄の字を置いた位置が分かれた) → 両方とも空
+    a, b = cp(), cp(); a["masu"][1][1] = ""; b["masu"][1][2] = ""
+    h = compare_table(a, b, pt)
+    ok(h["masu"][1][1] == "" and h["masu"][1][2] == "" and len(h["note"]) == 2, "3b 一方だけが空")
     # 4 行と列の数が違う → 採らない
     a = cp(); a["masu"] = a["masu"][:2]
     h = compare_table(a, cp(), pt)
@@ -1119,7 +1125,7 @@ def selftest():
     if ng:
         print("selftest: 合わない " + "、".join(ng))
         return 1
-    print("selftest: 15 項目すべて合う")
+    print("selftest: 16 項目すべて合う")
     return 0
 
 

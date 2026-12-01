@@ -1,0 +1,24 @@
+key	tab	block_no	btype	block_label	label	value	unit	source	checked	reviewer	date	note
+# 資料の表の台帳(PLAN_SCHEMA §14.7)。1表1行。auto:ai は「読み手2人がページの画像と文字を読み、読みが同じで、字が原典の文字にある」の意。人の確認は reviewer が人の名前の行だけ。
+50ea9ff961bd8fa4	hyo	honpen-p13#1	hyo.graph	■建築年度別整備状況(延床面積)■	欄なし		（㎡）	honpen.pdf p.13	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+415d476ed55ca648	hyo	honpen-p13#2	hyo.graph	■公共建築物の耐震化状況■	2行×2列	7bf0e30d29bf70fc		honpen.pdf p.13	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+5350ec27b81799e2	hyo	honpen-p14#1	hyo.hyo	■道路実延長・面積■	3行×4列	7be51d7c09212703		honpen.pdf p.14	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+5a125189a14c0ef9	hyo	honpen-p14#2	hyo.hyo	■橋りょう数■	1行×4列	1c569ee6cfc3e699		honpen.pdf p.14	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+0bf4597ebf300abc	hyo	honpen-p14#3	hyo.graph	■建設年度別橋りょう整備状況(面積)■	欄なし		(㎡)	honpen.pdf p.14	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+e3138e8291c5abb4	hyo	honpen-p15#1	hyo.graph	■敷設年度別上水道管路整備状況■	欄なし		(m)	honpen.pdf p.15	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+1bb982904feaff6a	hyo	honpen-p16#1	hyo.graph	■敷設年度別下水道管路整備状況■	欄なし		(m)	honpen.pdf p.16	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+aadea2d50c2f5b76	hyo	honpen-p17#1	hyo.graph	■住民 1 人当たり公共施設延床面積(滋賀県自治体)■	2行×20列	3f3c489a3975ea8a	（㎡/人）	honpen.pdf p.17	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+d683ff44d92ab905	hyo	honpen-p18#1	hyo.graph	■住民 1 人当たり公共施設延床面積(全国類似団体)■	2行×41列	a3b4405abe63ddfc	（㎡/人）	honpen.pdf p.18	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+21299a4a4d50fa59	hyo	honpen-p23#1	hyo.graph	■公共建築物の将来更新費用試算結果（従来型）■	欄なし		（億円）	honpen.pdf p.23	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+86d1e64b2bb779e4	hyo	honpen-p23#2	hyo.graph	■公共建築物の将来更新費用試算結果（長寿命化型）■	欄なし		（億円）	honpen.pdf p.23	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+0fd22dcc2c95de28	hyo	honpen-p24#1	hyo.graph	■インフラ資産の将来更新費用試算結果■	欄なし		（億円）	honpen.pdf p.24	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+5590207f4b79a7b4	hyo	honpen-p33#1	hyo.hyo	■施設概要■	4行×8列	56f390c3f140780a		honpen.pdf p.33	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+0ab98d11d2e4464f	hyo	honpen-p33#2	hyo.hyo		2行×2列	1c1364a2fea5073d		honpen.pdf p.33	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+71371057f953a779	hyo	honpen-p35#1	hyo.hyo	■施設概要■	6行×8列	127c3ec09c5569fb		honpen.pdf p.35	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+da9c22100b3276cf	hyo	honpen-p35#2	hyo.hyo		3行×2列	c05e454dbaf26224		honpen.pdf p.35	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+c04fe5eb1517a1fd	hyo	honpen-p49#1	hyo.hyo	■橋りょう数■	1行×4列	1c569ee6cfc3e699		honpen.pdf p.49			2026-12-01	要人確認:H2 自信 a=takai b=chu
+980588932a78756d	hyo	honpen-p49#2	hyo.graph		欄なし		(㎡)	honpen.pdf p.49	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+00fd68c674340b1d	hyo	honpen-p50#1	hyo.graph	■敷設年度別上水道管路整備状況■	欄なし		(m)	honpen.pdf p.50	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+10d3e78a637003bd	hyo	honpen-p50#2	hyo.hyo	■施設概要■	26行×7列	bbe1b26d1ca999a8		honpen.pdf p.50	✓	auto:ai	2026-12-01	要人確認:H4 欄 182
+8028d20bc8493ed4	hyo	honpen-p52#1	hyo.graph	■敷設年度別下水道管路整備状況■	欄なし		(m)	honpen.pdf p.52	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+64065dd17c1f2d21	hyo	honpen-p52#2	hyo.hyo	■施設概要■	10行×7列	29fa0c4034620d19		honpen.pdf p.52	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了

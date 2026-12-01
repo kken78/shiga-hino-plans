@@ -1,0 +1,6 @@
+key	tab	block_no	btype	block_label	label	value	unit	source	checked	reviewer	date	note
+# 資料の表の台帳(PLAN_SCHEMA §14.7)。1表1行。auto:ai は「読み手2人がページの画像と文字を読み、読みが同じで、字が原典の文字にある」の意。人の確認は reviewer が人の名前の行だけ。
+efae38d67fa11b85	hyo	honpen-01-p30#1	hyo.hyo	[日野町の地震被害想定結果]	35行×18列	89ce611e7fa2c740		honpen-01.pdf p.30			2026-12-01	要人確認:H2 自信 a=chu b=chu
+84b0fd47cde37e45	hyo	honpen-01-p34#1	hyo.hyo	[滋賀県に災害をもたらした顕著な台風（昭和元年以降）]	17行×9列	5a6edcc8c54dd5b7		honpen-01.pdf p.34	✓	auto:ai	2026-12-01	要人確認:H4 欄 153
+eecd9b484a16c905	hyo	honpen-01-p157#1	hyo.hyo	１ 水防警報を行う河川	4行×8列	fb9824e478e4f2eb		honpen-01.pdf p.157	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+a6318b347dd75c03	hyo	honpen-01-p157#2	hyo.hyo	[町内雨量観測所]	7行×4列	765c77a7c9e40ab9		honpen-01.pdf p.157	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了

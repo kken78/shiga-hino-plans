@@ -1,0 +1,55 @@
+key	tab	block_no	btype	block_label	label	value	unit	source	checked	reviewer	date	note
+# 資料の表の台帳(PLAN_SCHEMA §14.7)。1表1行。auto:ai は「読み手2人がページの画像と文字を読み、読みが同じで、字が原典の文字にある」の意。人の確認は reviewer が人の名前の行だけ。
+34a6a4009bf9563c	hyo	honpen-p7#1	hyo.hyo	■日野町の障害者手帳所持者数	18行×6列	0fcef8721346bf2c	（単位：人）	honpen.pdf p.7	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+3f0108be64fa5adb	hyo	honpen-p8#1	hyo.hyo	（１）施設入所者の地域生活への移行	5行×4列	74a6fdb19e6a2197		honpen.pdf p.8	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+fe5677a72b055c6b	hyo	honpen-p8#2	hyo.hyo	（２）発達障がいのある人に対する支援	6行×4列	ebe9b3374d4fae7a		honpen.pdf p.8	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+2ec8cc465be78a2b	hyo	honpen-p8#3	hyo.hyo	（３）精神障がいのある人にも対応した地域包括ケアシステムの構築	6行×4列	d1370982990ec3c6		honpen.pdf p.8	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+39c6263f25a4b6e5	hyo	honpen-p11#1	hyo.hyo	（１）自立支援給付	14行×8列	3ffa7980ced777a4		honpen.pdf p.11	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+fb14543ff10aa058	hyo	honpen-p11#2	hyo.hyo	（１）自立支援給付	16行×8列	3bcd1c4a511e9b91		honpen.pdf p.11	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+ed8f998afb39c161	hyo	honpen-p12#1	hyo.hyo		6行×8列	649710bfc5539847		honpen.pdf p.12	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+da12d7205e5b16f8	hyo	honpen-p12#2	hyo.hyo		6行×8列	fd791c213fe84b7c		honpen.pdf p.12			2026-12-01	要人確認:H2 自信 a=chu b=takai
+5b070c6286392e5d	hyo	honpen-p12#3	hyo.hyo		6行×8列	ae779eed7add4c09		honpen.pdf p.12	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+4d458de6009b9f68	hyo	honpen-p13#1	hyo.hyo	（２）障がい児支援	12行×8列	590f80a03f556d08		honpen.pdf p.13	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+965ea3f02373783e	hyo	honpen-p13#2	hyo.hyo	（２）障がい児支援	5行×8列	4b08710f21836512		honpen.pdf p.13	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+ca1ed8e51d2b6536	hyo	honpen-p13#3	hyo.hyo	（３）地域生活支援事業	欄なし			honpen.pdf p.13			2026-12-01	要人確認:H1 採っていない
+934ff4c95074a16b	hyo	honpen-p14#1	hyo.hyo		欄なし			honpen.pdf p.14			2026-12-01	要人確認:H1 採っていない
+f04e53a4db51e7c4	hyo	honpen-p19#1	hyo.hyo	（３）精神障がいのある人にも対応した地域包括ケアシステムの構築	欄なし			honpen.pdf p.19			2026-12-01	要人確認:H1 採っていない
+a2edf783f853ef46	hyo	honpen-p19#2	hyo.hyo	（３）精神障がいのある人にも対応した地域包括ケアシステムの構築	3行×3列	b9100081f3b178f9		honpen.pdf p.19	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+a5583b05d0958987	hyo	honpen-p19#3	hyo.hyo	（３）精神障がいのある人にも対応した地域包括ケアシステムの構築	4行×2列	52897f3c7c9c622b		honpen.pdf p.19	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+17f399c6041d0c6f	hyo	honpen-p19#4	hyo.hyo	（３）精神障がいのある人にも対応した地域包括ケアシステムの構築	6行×4列	1caef5c903c9bc86		honpen.pdf p.19	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+8bb3eeedd097fb96	hyo	honpen-p20#1	hyo.hyo	（４）地域生活支援の充実	欄なし			honpen.pdf p.20			2026-12-01	要人確認:H1 採っていない
+e9faeef6aef3b5ad	hyo	honpen-p20#2	hyo.hyo	（４）地域生活支援の充実	4行×3列	3889ea6955b158af		honpen.pdf p.20	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+22af98f414ec9288	hyo	honpen-p20#3	hyo.hyo	（４）地域生活支援の充実	3行×4列	c19bb04085c18861		honpen.pdf p.20	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+e869fbdcb62db359	hyo	honpen-p24#1	hyo.hyo	（７）相談支援体制の充実・強化等	欄なし			honpen.pdf p.24			2026-12-01	要人確認:H1 採っていない
+e45bc82a1aedadd2	hyo	honpen-p24#2	hyo.hyo	（７）相談支援体制の充実・強化等	3行×3列	7a8f381cb31c1d25		honpen.pdf p.24	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+1d72561ea61d2903	hyo	honpen-p24#3	hyo.hyo	（７）相談支援体制の充実・強化等	12行×4列	9044d3c92267ebf3		honpen.pdf p.24	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+b3b819b39c30540c	hyo	honpen-p25#1	hyo.hyo	（８）障害福祉サービス等の質を向上させるための取組に係る体制の構築	欄なし			honpen.pdf p.25			2026-12-01	要人確認:H1 採っていない
+5284557874d13d59	hyo	honpen-p25#2	hyo.hyo	（８）障害福祉サービス等の質を向上させるための取組に係る体制の構築	5行×4列	614bba0ddb9506c0		honpen.pdf p.25	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+6119faaa6e783b7a	hyo	honpen-p26#1	hyo.hyo	①訪問系サービス	14行×5列	28b657f3be487acb		honpen.pdf p.26	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+4cdd318de010b1e6	hyo	honpen-p28#1	hyo.hyo	②日中活動系サービス	27行×5列	ca9448d1c4fbae75		honpen.pdf p.28	✓	auto:ai	2026-12-01	要人確認:H4 欄 135
+206af1116a3d74c7	hyo	honpen-p31#1	hyo.hyo	③居住系サービス	9行×5列	b1a955dea58686da		honpen.pdf p.31			2026-12-01	要人確認:H2 自信 a=chu b=chu
+12c96b269ad5a939	hyo	honpen-p32#1	hyo.hyo	④相談支援	6行×5列	2f427d097ad7c5c5		honpen.pdf p.32	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+2fc4d3cb25607424	hyo	honpen-p33#1	hyo.hyo	①障がい児通所支援	12行×5列	fa331fbde9348592		honpen.pdf p.33	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+85ea8cbc0af7c80d	hyo	honpen-p34#1	hyo.hyo	②障がい児相談支援	5行×5列	af3e7d565c7256c3		honpen.pdf p.34	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+88cbeab9b4a1e306	hyo	honpen-p36#1	hyo.hyo	①理解促進・啓発事業	2行×2列	5e4354e2b1b55ecc		honpen.pdf p.36	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+43175dad95f52f62	hyo	honpen-p36#2	hyo.hyo	①理解促進・啓発事業	3行×5列	0b18652ecd454bf5		honpen.pdf p.36	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+3fbda71ebba5211d	hyo	honpen-p36#3	hyo.hyo	②自発的活動支援事業	2行×2列	ef377b093e3dd400		honpen.pdf p.36	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+73e3ca42c356f1da	hyo	honpen-p36#4	hyo.hyo	②自発的活動支援事業	3行×5列	a1d88191d3f3ca30		honpen.pdf p.36	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+6a78f7d4d7438bc5	hyo	honpen-p37#1	hyo.hyo	③相談支援事業	2行×2列	3e115a3fed716f0b		honpen.pdf p.37	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+d60a1ae3b04500bf	hyo	honpen-p37#2	hyo.hyo	③相談支援事業	6行×5列	b2e9ff3300fd0da5		honpen.pdf p.37	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+da0f119643ded0c5	hyo	honpen-p37#3	hyo.hyo	④成年後見制度	3行×2列	56ea7738f63d7414		honpen.pdf p.37	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+8ff87237d51b2bcc	hyo	honpen-p37#4	hyo.hyo	④成年後見制度	4行×5列	860624a4e733a95b		honpen.pdf p.37	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+a8a53514b4336390	hyo	honpen-p38#1	hyo.hyo	⑤意思疎通支援事業	2行×2列	fd3eb231dc27a353		honpen.pdf p.38	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+48e55d41e8c6662f	hyo	honpen-p38#2	hyo.hyo	⑤意思疎通支援事業	4行×5列	06970811020599eb		honpen.pdf p.38	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+6e1fd9dbd21211f9	hyo	honpen-p38#3	hyo.hyo	⑥日常生活用具給付等事業	2行×2列	8738ce7a6629bca1		honpen.pdf p.38	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+2765ac4ae5035d1d	hyo	honpen-p38#4	hyo.hyo	⑥日常生活用具給付等事業	8行×5列	56ad76a6419a4a57		honpen.pdf p.38	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+9a44f12db36dbb75	hyo	honpen-p39#1	hyo.hyo	⑦手話奉仕員養成研修事業	2行×2列	7ee1054b1ded65b9		honpen.pdf p.39	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+0dd55a03a8eb9cf5	hyo	honpen-p39#2	hyo.hyo	⑦手話奉仕員養成研修事業	3行×5列	1fdf32f79b123e8f		honpen.pdf p.39	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+d8b0f708299df916	hyo	honpen-p39#3	hyo.hyo	⑧移動支援事業	2行×2列	3d0222df22d7abff		honpen.pdf p.39	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+173b254840d66206	hyo	honpen-p39#4	hyo.hyo	⑧移動支援事業	4行×5列	e1feb803e092e5d2		honpen.pdf p.39	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+bec57e9b7b116424	hyo	honpen-p40#1	hyo.hyo	⑨地域活動支援センター	2行×2列	a1eea3912adb9397		honpen.pdf p.40	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+434afae32e280763	hyo	honpen-p40#2	hyo.hyo	⑨地域活動支援センター	3行×5列	72f9a542d931a57f		honpen.pdf p.40	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+74d006ea9f863be5	hyo	honpen-p40#3	hyo.hyo	①日常生活支援	4行×2列	7b9b0aa6505e811a		honpen.pdf p.40	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+d782b314092da5f3	hyo	honpen-p40#4	hyo.hyo	①日常生活支援	5行×5列	9778688a4b23ca53		honpen.pdf p.40	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+bb73f0b90bc1cf4e	hyo	honpen-p41#1	hyo.hyo	②社会参加支援	3行×2列	7f9be0ab5ff509dc		honpen.pdf p.41	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+f41b3b8cf4b4aef3	hyo	honpen-p41#2	hyo.hyo	②社会参加支援	6行×6列	7aa39caf9738e430		honpen.pdf p.41	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了

@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "id": "suido2",
+ "file": "honpen.pdf",
+ "page": 27,
+ "hyo": [
+  {
+   "n": 1,
+   "shurui": "graph",
+   "kihyo": "yojin",
+   "dai": "布設管種別延長（㎞）",
+   "ue_no_midashi": "",
+   "tani": "（㎞）",
+   "midashi_gyo": null,
+   "midashi_retsu": 1,
+   "masu": [],
+   "ketsugo": [],
+   "chu": [],
+   "ichi": [
+    0.14,
+    0.52,
+    0.8,
+    0.69
+   ],
+   "tsuzuku": false,
+   "tsuzuki": false,
+   "yomenai": [
+    "棒は1本の積み上げで、行の見出しの字は無い",
+    "題の「♦ 布設管種別延長（km）」は画像では見出しの形。取り出した文字の字（㎞）で書いた",
+    "横の積み上げの棒が1本だけで、項目の名前が無いため、項目の見出しの行を置かず、列を1つにした",
+    "題は画像の上の見出し（◆ 布設管種別延長（km））"
+   ],
+   "kakushin": [
+    "takai",
+    "takai"
+   ],
+   "note": [
+    {
+     "shu": "katachi",
+     "a": "graph・2行×5列・見出し1行1列",
+     "b": "graph・4行×2列・見出し0行1列"
+    }
+   ]
+  }
+ ],
+ "sonota": []
+}

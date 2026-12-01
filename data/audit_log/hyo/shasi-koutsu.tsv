@@ -1,0 +1,8 @@
+key	tab	block_no	btype	block_label	label	value	unit	source	checked	reviewer	date	note
+# 資料の表の台帳(PLAN_SCHEMA §14.7)。1表1行。auto:ai は「読み手2人がページの画像と文字を読み、読みが同じで、字が原典の文字にある」の意。人の確認は reviewer が人の名前の行だけ。
+b05b997a95e61bc3	hyo	honpen-p2#1	hyo.hyo	A 基幹事業	19行×20列	c826b3aa61d46d28		honpen.pdf p.2			2026-12-01	要人確認:H1 moji_nashi 10
+1976f13fe05b0c4f	hyo	honpen-p3#1	hyo.hyo	A 基幹事業	19行×20列	c943bc35294c844d		honpen.pdf p.3			2026-12-01	要人確認:H1 moji_nashi 10
+4a59c17ab05c8231	hyo	honpen-p4#1	hyo.hyo	A 基幹事業	28行×20列	e550f3605ad6c603		honpen.pdf p.4			2026-12-01	要人確認:H1 moji_nashi 10
+baf73d1f1ef52a1d	hyo	honpen-p5#1	hyo.hyo	C 効果促進事業	19行×20列	c0dfd66d2d97fa2f		honpen.pdf p.5			2026-12-01	要人確認:H1 moji_nashi 10
+d377d468a088d347	hyo	honpen-p6#1	hyo.hyo	C 効果促進事業	19行×20列	af4317307b11492b		honpen.pdf p.6			2026-12-01	要人確認:H1 moji_nashi 10
+39809a35f8f6a49b	hyo	honpen-p7#1	hyo.hyo	C 効果促進事業	25行×20列	51b33ae48076dc97		honpen.pdf p.7			2026-12-01	要人確認:H1 moji_nashi 10

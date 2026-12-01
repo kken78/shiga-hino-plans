@@ -1,0 +1,25 @@
+key	tab	block_no	btype	block_label	label	value	unit	source	checked	reviewer	date	note
+# 資料の表の台帳(PLAN_SCHEMA §14.7)。1表1行。auto:ai は「読み手2人がページの画像と文字を読み、読みが同じで、字が原典の文字にある」の意。人の確認は reviewer が人の名前の行だけ。
+5901685ac652de65	hyo	honpen-p2#1	hyo.hyo	３．前計画における数値目標の達成状況等	8行×6列	3896a31017c1d962		honpen.pdf p.2	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+8a5e515183aa65ca	hyo	honpen-p4#1	hyo.hyo	●女性職員の採用割合（令和６年度）	5行×5列	0d0ecce7522650e3		honpen.pdf p.4	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+f3f847b3f485301a	hyo	honpen-p4#2	hyo.hyo	●平均継続勤務年数（令和６年度末退職者）	4行×5列	397fd529f5d790d5		honpen.pdf p.4	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+42d735cc9775544b	hyo	honpen-p4#3	hyo.hyo	離職率（令和６年度）	4行×4列	25743ccf644c1604		honpen.pdf p.4	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+3a7b649f2fb42726	hyo	honpen-p4#4	hyo.hyo	離職者の年代別割合（令和６年度）	8行×7列	7257e380e9725613		honpen.pdf p.4	✓	auto:ai	2026-12-01	要人確認:H4 欄 56
+6dd7fdcbab3dfbbe	hyo	honpen-p5#1	hyo.hyo		4行×7列	17ff395cf929f205		honpen.pdf p.5	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+c9085d8711e49575	hyo	honpen-p5#2	hyo.hyo		4行×2列	b4a30e7423f08c53		honpen.pdf p.5	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+b5394e1a187e19bf	hyo	honpen-p5#3	hyo.hyo		9行×6列	f2e11cb7a279967c		honpen.pdf p.5	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+1f1fb3a30940859d	hyo	honpen-p6#1	hyo.hyo		3行×13列	61ee0defec03417d	（単位：時間）	honpen.pdf p.6	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+d0f0ef11713439e5	hyo	honpen-p6#2	hyo.hyo		4行×13列	990a07faf5542be9	（単位：％）	honpen.pdf p.6			2026-12-01	要人確認:H2 自信 a=takai b=chu
+7577c28dbf5494c3	hyo	honpen-p6#3	hyo.hyo		3行×13列	4bb3ed2aa71d823a	（単位：人）	honpen.pdf p.6	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+0033e63641cf4e3a	hyo	honpen-p6#4	hyo.hyo		3行×13列	5b07af1e4816f30e	（単位：時間）	honpen.pdf p.6	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+18faa5e22ff32129	hyo	honpen-p7#1	hyo.hyo		3行×13列	f79ba46cb260222c	（単位：％）	honpen.pdf p.7	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+1291ec6a94a7e2fc	hyo	honpen-p7#2	hyo.hyo		3行×4列	a8986682e48f4f12		honpen.pdf p.7	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+9655320c29933e2e	hyo	honpen-p7#3	hyo.hyo		2行×3列	dbbf80139b295bf5		honpen.pdf p.7	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+795f7858b5b2ebc7	hyo	honpen-p7#4	hyo.hyo		2行×3列	e8b40eea6b389b69		honpen.pdf p.7	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+96692a30bff85247	hyo	honpen-p10#1	hyo.hyo		4行×2列	e1017ad4d92d7cb5		honpen.pdf p.10	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+9a83b290c0ea61e6	hyo	honpen-p10#2	hyo.hyo		8行×6列	52955a20b916100d		honpen.pdf p.10	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+47750545d7866a1b	hyo	honpen-p10#3	hyo.hyo		2行×12列	fb07710080ea8db3	（単位：時間）	honpen.pdf p.10	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+f9ceb4ec46e71537	hyo	honpen-p10#4	hyo.hyo		3行×3列	147fc3eed7aeaa2e		honpen.pdf p.10	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+49d363a122d7760c	hyo	honpen-p10#5	hyo.hyo		2行×2列	3d5377f216c6ea6b		honpen.pdf p.10	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+28a3bccea54a36f9	hyo	sincyokur6-p1#1	hyo.hyo	町長部局等	8行×6列	51190fb520de1a18		sincyokur6.pdf p.1	✓	auto:ai	2026-12-01	要人確認:H4 欄 48
+36d126bf969b19f1	hyo	sincyokur6-p1#2	hyo.hyo	中部清掃組合	3行×6列	f2cc8458df4bd0ed		sincyokur6.pdf p.1	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了

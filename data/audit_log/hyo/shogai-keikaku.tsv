@@ -1,0 +1,8 @@
+key	tab	block_no	btype	block_label	label	value	unit	source	checked	reviewer	date	note
+# 資料の表の台帳(PLAN_SCHEMA §14.7)。1表1行。auto:ai は「読み手2人がページの画像と文字を読み、読みが同じで、字が原典の文字にある」の意。人の確認は reviewer が人の名前の行だけ。
+3b596c30d5ad4685	hyo	honpen-p10#1	hyo.zu	（２）関連計画における位置づけ	欄なし			honpen.pdf p.10	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+c5e3fd58ff6f159f	hyo	honpen-p10#2	hyo.hyo	３．計画期間	欄なし			honpen.pdf p.10			2026-12-01	要人確認:H1 採っていない
+835b82fb46ca7fee	hyo	honpen-p15#1	hyo.graph	■障害者手帳所持者数の推移	5行×7列	ba38933da09596db	（人）	honpen.pdf p.15	✓	auto:ai	2026-12-01	要人確認:H4 欄 35
+01d9959146af2232	hyo	honpen-p15#2	hyo.graph	■総人口に占める障害者手帳所持者数の推移	4行×7列	bb4a6081336a0f90	（％）	honpen.pdf p.15	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+a4b616586977eeeb	hyo	honpen-p26#1	hyo.hyo	【成年後見制度を知っているか（単数回答）】	4行×4列	71f54d8c7ae73973		honpen.pdf p.26	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+efa5d5fee9cf411b	hyo	honpen-p26#2	hyo.graph	【住民理解についてどのように感じているか（単数回答）】	4行×7列	b2631664ca9fff98		honpen.pdf p.26	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了

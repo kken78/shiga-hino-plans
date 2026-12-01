@@ -1,0 +1,57 @@
+key	tab	block_no	btype	block_label	label	value	unit	source	checked	reviewer	date	note
+# 資料の表の台帳(PLAN_SCHEMA §14.7)。1表1行。auto:ai は「読み手2人がページの画像と文字を読み、読みが同じで、字が原典の文字にある」の意。人の確認は reviewer が人の名前の行だけ。
+362eda3d59331434	hyo	honpen-p9#1	hyo.hyo	３ 計画の期間	3行×11列	18e3dc34bb2dbbe8		honpen.pdf p.9			2026-12-01	要人確認:H2 自信 a=chu b=chu
+c75996e066d2f629	hyo	honpen-p9#2	hyo.zu	【計画策定体制】	欄なし			honpen.pdf p.9	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+ab97b8ccfc773ea2	hyo	honpen-p10#1	hyo.graph	日野町の人口の推移	5行×6列	777e8eda06958035		honpen.pdf p.10			2026-12-01	要人確認:H1 wakare 24
+2ed8f2c39bd92922	hyo	honpen-p10#2	hyo.hyo	（１）総人口の推移	9行×6列	01b2e367e6b597a4		honpen.pdf p.10	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+a0401f92eb4e1825	hyo	honpen-p11#1	hyo.graph	日野町の 18 歳未満人口の推移	6行×6列	acac56d14cf582cc		honpen.pdf p.11			2026-12-01	要人確認:H1 wakare 30
+53e2c2c4b87acd9d	hyo	honpen-p11#2	hyo.hyo	（２）18 歳未満人口の推移	11行×6列	c3f374ac5dabc33c		honpen.pdf p.11	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+636f0e77af3aaecc	hyo	honpen-p14#1	hyo.hyo		8行×6列	c24ff022b8d5ef29	（単位：人）	honpen.pdf p.14	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+fe7f76971f674a88	hyo	honpen-p14#2	hyo.hyo		4行×6列	2821a7f560b83e3b	（単位：人）	honpen.pdf p.14	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+b41019e6e9fbef7b	hyo	honpen-p14#3	hyo.hyo	（６）児童虐待相談件数	8行×7列	9bb4b5bc149a950e		honpen.pdf p.14			2026-12-01	要人確認:H1 wakare 1
+d1cd483d558af0ab	hyo	honpen-p16#1	hyo.hyo	①自主サークル（子育てサークル）の状況	8行×7列	93a64ad98ce16ce9		honpen.pdf p.16	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+7f5669b6b0b6fc3c	hyo	honpen-p16#2	hyo.hyo	②その他地域組織活動（子ども会等）の状況	4行×6列	f693cb4f5f625e05		honpen.pdf p.16	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+4ccb488d7037089d	hyo	honpen-p16#3	hyo.hyo	③公園やその他児童関連施設の状況	3行×6列	8cdab4839e310cde		honpen.pdf p.16	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+d97d12cea8fe6926	hyo	honpen-p17#1	hyo.hyo	各保育所・幼稚園・認定こども園の概要	13行×6列	a36d72fd2f894327		honpen.pdf p.17	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+740f5c9dd39aadac	hyo	honpen-p17#2	hyo.hyo	保育所の状況（全体）	10行×7列	bab77683f7e7b54a		honpen.pdf p.17	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+d1a13ad7adc7eecf	hyo	honpen-p20#1	hyo.hyo	保育所の状況（全体）	10行×6列	e4fb863c08e91483		honpen.pdf p.20	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+c3985bbb17b6a5b9	hyo	honpen-p20#2	hyo.hyo	保育所の状況（公立）	10行×6列	e8b494f9f9b7a430		honpen.pdf p.20	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+d464b9ba3131ce07	hyo	honpen-p20#3	hyo.hyo	保育所の状況（私立）	10行×6列	ec546b03f6f7919f		honpen.pdf p.20	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+9b714f918536e95f	hyo	honpen-p21#1	hyo.hyo	認定こども園の状況（公立）	10行×6列	6c064e58611519b7		honpen.pdf p.21	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+b50334f543cddb96	hyo	honpen-p21#2	hyo.hyo	待機児童数	8行×6列	e9716bdc4386fc1f		honpen.pdf p.21	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+ab8f97dc88aea27f	hyo	honpen-p22#1	hyo.hyo	【参考】教育・保育の認定とは	4行×4列	54cf7e25ee8c62c0		honpen.pdf p.22	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+3ccb4893808d0fdc	hyo	honpen-p22#2	hyo.hyo	①１号認定（３～５歳児で教育を希望）	4行×6列	b8c17d3c2a05374d		honpen.pdf p.22	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+1a011eec27c4c5f5	hyo	honpen-p22#3	hyo.hyo	②２号認定（３歳児から５歳児で保育を必要とする）	4行×6列	07f2d4e86b54c82d		honpen.pdf p.22	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+4858e2ddf948d57e	hyo	honpen-p22#4	hyo.hyo	③３号認定（０歳児から２歳児で保育を必要とする）	4行×6列	83581a63d98d569c		honpen.pdf p.22	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+39bcc12633e18353	hyo	honpen-p24#1	hyo.hyo	①利用者支援事業	7行×7列	211f38223f83804f		honpen.pdf p.24	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+af97055a88a6db0a	hyo	honpen-p24#2	hyo.hyo	②時間外保育事業	4行×7列	7affa7ae2fa3fe1e		honpen.pdf p.24	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+ba7676eb8c4d3490	hyo	honpen-p24#3	hyo.hyo	③放課後児童健全育成事業（放課後児童クラブ）	16行×7列	907eab3b5f67a67f		honpen.pdf p.24	✓	auto:ai	2026-12-01	要人確認:H4 欄 112
+b45ae9a0efd233b9	hyo	honpen-p25#1	hyo.hyo		4行×7列	745035497f63face		honpen.pdf p.25	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+e6f844e9e4c046d2	hyo	honpen-p25#2	hyo.hyo		4行×7列	d2ac0a786b80bbc0		honpen.pdf p.25	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+c4c8c21ea543026a	hyo	honpen-p25#3	hyo.hyo		8行×7列	01411d895c5492b9		honpen.pdf p.25	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+aa69fd15ed44fd26	hyo	honpen-p25#4	hyo.hyo		4行×7列	d71c5f20b03dbc69		honpen.pdf p.25	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+66921bfff8b5a513	hyo	honpen-p25#5	hyo.hyo		4行×7列	3a3df7dcde3b8906		honpen.pdf p.25	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+e54991b373605229	hyo	honpen-p70#1	hyo.graph	日野町の 18 歳未満人口の将来人口	7行×8列	7b8c4c98c2d89912		honpen.pdf p.70			2026-12-01	要人確認:H2 自信 a=chu b=chu
+f0f7e1db8485c1a8	hyo	honpen-p70#2	hyo.hyo	３ 将来の子ども人口推計	12行×8列	ee251f33b71ef6e0		honpen.pdf p.70	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+ffcbd7fed1d1207a	hyo	honpen-p72#1	hyo.hyo	①１号認定〔３歳児から５歳児で教育を希望する〕（※２号認定の教育希望を含む）	9行×7列	44db94a55db258e7		honpen.pdf p.72	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+a8ae8e9220656aee	hyo	honpen-p72#2	hyo.hyo	②２号認定〔３歳児から５歳児で保育を必要とする〕	4行×6列	8e8f1d6d4f213953		honpen.pdf p.72	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+ffabc9b01aec73e8	hyo	honpen-p72#3	hyo.hyo	③３号認定〔０歳児で保育を必要とする〕	6行×7列	ac5abc929a63d2f9		honpen.pdf p.72	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+e2463310e93619d6	hyo	honpen-p73#1	hyo.hyo		7行×7列	aa089816f4ea5072		honpen.pdf p.73	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+7464d56770209a0f	hyo	honpen-p73#2	hyo.hyo		7行×7列	3f9ce00bdcdeb753		honpen.pdf p.73	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+6c90ea10b974a17e	hyo	honpen-p74#1	hyo.hyo		7行×8列	274d4671da860546		honpen.pdf p.74	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+1d6a73704ba5f60f	hyo	honpen-p74#2	hyo.hyo		5行×8列	473ad810cce9cd1e		honpen.pdf p.74	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+f039522f41fe1c62	hyo	honpen-p75#1	hyo.hyo		11行×8列	b5fb3868d7be7058		honpen.pdf p.75	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+126adaa7da0b0cd2	hyo	honpen-p76#1	hyo.hyo		4行×4列	331d6ba5193b5dbf		honpen.pdf p.76	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+270d6fb7fcf32695	hyo	honpen-p76#2	hyo.hyo		4行×8列	1279186a1452d3f6		honpen.pdf p.76	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+6870b6312c17b0b2	hyo	honpen-p76#3	hyo.hyo		3行×8列	d9e9e6ad95773e2c		honpen.pdf p.76	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+8f1cf0d5c2a9dc30	hyo	honpen-p77#1	hyo.hyo		7行×8列	9c7c4b686bc6d9b6		honpen.pdf p.77	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+03a46f2fffb07327	hyo	honpen-p77#2	hyo.hyo		5行×8列	fbdc94b142b0accf		honpen.pdf p.77	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+a672a368b9282933	hyo	honpen-p78#1	hyo.hyo		5行×8列	a140cc7de3270e2f		honpen.pdf p.78	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+472d447cd9c28b34	hyo	honpen-p78#2	hyo.hyo		8行×8列	8a4ec229d39bf58d		honpen.pdf p.78	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+25de32c2115452aa	hyo	honpen-p79#1	hyo.hyo		5行×8列	b7f4358a9e8f0199		honpen.pdf p.79	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+c57c2961a9c0ea1d	hyo	honpen-p79#2	hyo.hyo		5行×8列	ae9f4fe1df72be23		honpen.pdf p.79	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+db19599568ca36ce	hyo	honpen-p80#1	hyo.hyo		4行×8列	07c212c7963edf86		honpen.pdf p.80	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+25e2ea5a7f9bec2f	hyo	honpen-p80#2	hyo.hyo		4行×8列	c3eb9407eacf5cd8		honpen.pdf p.80	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+34ad87d051898086	hyo	honpen-p81#1	hyo.hyo		8行×8列	0f2487c1795456f1		honpen.pdf p.81	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+0b9bb3b460ac1b75	hyo	honpen-p81#2	hyo.hyo		10行×8列	db2c840e89bc71e2		honpen.pdf p.81	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+15e4b8c0ec411780	hyo	honpen-p82#1	hyo.hyo		8行×9列	9812d7c7e0c50a50		honpen.pdf p.82	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了

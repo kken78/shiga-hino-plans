@@ -1,0 +1,205 @@
+{
+ "schema": 1,
+ "id": "shogai-fukushi7",
+ "file": "honpen.pdf",
+ "page": 36,
+ "hyo": [
+  {
+   "n": 1,
+   "shurui": "hyo",
+   "kihyo": "ai2",
+   "dai": "",
+   "ue_no_midashi": "①理解促進・啓発事業",
+   "tani": "",
+   "midashi_gyo": 1,
+   "midashi_retsu": 1,
+   "masu": [
+    [
+     "",
+     "事業概要"
+    ],
+    [
+     "理解促進・啓発事業",
+     "障がいのある人等が日常生活や社会生活を営む上で生じる「社会的障壁」を除去するため、研修・啓発を通じて地域住民への働きかけを強化することにより、障がいや障がいのある人等への理解を深め、共生社会の実現を図る事業です。"
+    ]
+   ],
+   "ketsugo": [],
+   "chu": [],
+   "ichi": [
+    0.09,
+    0.14,
+    0.91,
+    0.25
+   ],
+   "tsuzuku": false,
+   "tsuzuki": false,
+   "yomenai": [],
+   "kakushin": [
+    "takai",
+    "takai"
+   ],
+   "note": []
+  },
+  {
+   "n": 2,
+   "shurui": "hyo",
+   "kihyo": "ai2",
+   "dai": "",
+   "ue_no_midashi": "①理解促進・啓発事業",
+   "tani": "",
+   "midashi_gyo": 2,
+   "midashi_retsu": 2,
+   "masu": [
+    [
+     "",
+     "",
+     "見込み値",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "令和６年度",
+     "令和７年度",
+     "令和８年度"
+    ],
+    [
+     "理解促進・啓発事業",
+     "有無",
+     "有",
+     "有",
+     "有"
+    ]
+   ],
+   "ketsugo": [
+    [
+     0,
+     0,
+     2,
+     2
+    ],
+    [
+     0,
+     2,
+     1,
+     3
+    ]
+   ],
+   "chu": [],
+   "ichi": [
+    0.09,
+    0.27,
+    0.91,
+    0.34
+   ],
+   "tsuzuku": false,
+   "tsuzuki": false,
+   "yomenai": [],
+   "kakushin": [
+    "takai",
+    "takai"
+   ],
+   "note": []
+  },
+  {
+   "n": 3,
+   "shurui": "hyo",
+   "kihyo": "ai2",
+   "dai": "",
+   "ue_no_midashi": "②自発的活動支援事業",
+   "tani": "",
+   "midashi_gyo": 1,
+   "midashi_retsu": 1,
+   "masu": [
+    [
+     "",
+     "事業概要"
+    ],
+    [
+     "自発的活動支援事業",
+     "障がいのある人等が自立した日常生活・社会生活を営むことができるよう、障がいのある人、その家族、地域住民等における自発的な取り組みを支援することにより、共生社会の実現を図る事業です。"
+    ]
+   ],
+   "ketsugo": [],
+   "chu": [],
+   "ichi": [
+    0.09,
+    0.4,
+    0.91,
+    0.52
+   ],
+   "tsuzuku": false,
+   "tsuzuki": false,
+   "yomenai": [],
+   "kakushin": [
+    "takai",
+    "takai"
+   ],
+   "note": []
+  },
+  {
+   "n": 4,
+   "shurui": "hyo",
+   "kihyo": "ai2",
+   "dai": "",
+   "ue_no_midashi": "②自発的活動支援事業",
+   "tani": "",
+   "midashi_gyo": 2,
+   "midashi_retsu": 2,
+   "masu": [
+    [
+     "",
+     "",
+     "見込み値",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "令和６年度",
+     "令和７年度",
+     "令和８年度"
+    ],
+    [
+     "自発的活動支援事業",
+     "有無",
+     "無",
+     "無",
+     "無"
+    ]
+   ],
+   "ketsugo": [
+    [
+     0,
+     0,
+     2,
+     2
+    ],
+    [
+     0,
+     2,
+     1,
+     3
+    ]
+   ],
+   "chu": [],
+   "ichi": [
+    0.09,
+    0.53,
+    0.91,
+    0.6
+   ],
+   "tsuzuku": false,
+   "tsuzuki": false,
+   "yomenai": [],
+   "kakushin": [
+    "takai",
+    "takai"
+   ],
+   "note": []
+  }
+ ],
+ "sonota": []
+}

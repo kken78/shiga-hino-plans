@@ -1,0 +1,11 @@
+key	tab	block_no	btype	block_label	label	value	unit	source	checked	reviewer	date	note
+# 資料の表の台帳(PLAN_SCHEMA §14.7)。1表1行。auto:ai は「読み手2人がページの画像と文字を読み、読みが同じで、字が原典の文字にある」の意。人の確認は reviewer が人の名前の行だけ。
+67fbad5dadfa4262	hyo	honpen-p23#1	hyo.hyo	水質管理についての PI	10行×7列	cb54e87bf6e49572		honpen.pdf p.23	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+95ec602731237b6a	hyo	honpen-p23#2	hyo.hyo	施設管理についての PI	12行×7列	f0d686005a1d8627		honpen.pdf p.23	✓	auto:ai	2026-12-01	要人確認:H4 欄 84
+4a615931f7a00225	hyo	honpen-p24#1	hyo.hyo	運営管理での事故災害対策についての PI	10行×7列	bdc87df29bc7c9bd		honpen.pdf p.24	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+a7d23f51d8ae8730	hyo	honpen-p24#2	hyo.hyo	施設整備での事故災害対策についての PI	11行×7列	d3f5e74636ad96d8		honpen.pdf p.24	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+594cc696da2f94c9	hyo	honpen-p24#3	hyo.hyo	平子・熊野地区簡易水道事業についての PI（平成 28 年度）	10行×3列	320f63cbe3441424		honpen.pdf p.24	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+d679f9ea721462a7	hyo	honpen-p27#1	hyo.graph	布設管種別延長（㎞）	欄なし		（㎞）	honpen.pdf p.27			2026-12-01	要人確認:H1 採っていない
+3262c857c343677f	hyo	honpen-p34#1	hyo.hyo	① 上水道事業の経営比較分析	10行×6列	d4d9b6a94794163b		honpen.pdf p.34	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+cdf4c5b87a753e04	hyo	honpen-p35#1	hyo.hyo	② 平子・熊野地区簡易水道事業の経営比較分析	8行×6列	919eebdb63c0a0fd		honpen.pdf p.35	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+2c6fbd7a538a601d	hyo	honpen-p54#1	hyo.hyo		11行×4列	2f66cb69fd039b96		honpen.pdf p.54			2026-12-01	要人確認:H1 moji_nashi 3

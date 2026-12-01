@@ -1,0 +1,8 @@
+key	tab	block_no	btype	block_label	label	value	unit	source	checked	reviewer	date	note
+# 資料の表の台帳(PLAN_SCHEMA §14.7)。1表1行。auto:ai は「読み手2人がページの画像と文字を読み、読みが同じで、字が原典の文字にある」の意。人の確認は reviewer が人の名前の行だけ。
+2b68b0ac841e41df	hyo	x0000598658-p3#1	hyo.hyo	A 基幹事業	16行×20列	cd7a727694e3110e		x0000598658.pdf p.3			2026-12-01	要人確認:H1 moji_nashi 10
+0eaf1d08685ac511	hyo	x0000598658-p15#1	hyo.hyo	C 効果促進事業	19行×20列	802a509b1109daa1		x0000598658.pdf p.15			2026-12-01	要人確認:H1 moji_nashi 10
+53d634cd1bd1e5d5	hyo	zigo723-p2#1	hyo.hyo	Ｃ 効果促進事業	7行×18列	44d76cfc0f5c7f72		zigo723.pdf p.2			2026-12-01	要人確認:H1 moji_nashi 1
+0b57769030204eef	hyo	zigo723-p2#2	hyo.hyo	Ｃ 効果促進事業	5行×3列	92094dd046daa57a		zigo723.pdf p.2	✓	auto:ai	2026-12-01	要人確認:H4 欄 15
+72f76cdd24301938	hyo	zigo723-p2#3	hyo.hyo	その他関連する事業	4行×18列	5e1976e2c8bbd46c		zigo723.pdf p.2			2026-12-01	要人確認:H1 moji_nashi 1
+199a830bf74ab129	hyo	zigo723-p2#4	hyo.hyo	２．事業効果の発現状況、目標値の達成状況	4行×6列	976f69641125a1cf		zigo723.pdf p.2			2026-12-01	要人確認:H1 wakare 4

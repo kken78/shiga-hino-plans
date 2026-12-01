@@ -1,0 +1,8 @@
+key	tab	block_no	btype	block_label	label	value	unit	source	checked	reviewer	date	note
+# 資料の表の台帳(PLAN_SCHEMA §14.7)。1表1行。auto:ai は「読み手2人がページの画像と文字を読み、読みが同じで、字が原典の文字にある」の意。人の確認は reviewer が人の名前の行だけ。
+a25bc74b7847f705	hyo	honpen-p12#1	hyo.hyo	間伐を実施すべき標準的な林齢及び間伐の標準的な方法	4行×11列	518f2a2e8bc6767f		honpen.pdf p.12	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+8f320260531e5ba8	hyo	honpen-p13#1	hyo.hyo	保育の作業別の標準的な方法	12行×20列	13b59ebd1487f017		honpen.pdf p.13	✓	auto:ai	2026-12-01	要人確認:H4 欄 240
+a4794a6884a8a89e	hyo	honpen-p13#2	hyo.hyo	保育の作業別の標準的な方法	12行×10列	17d154314b6fbeae		honpen.pdf p.13			2026-12-01	要人確認:H2 自信 a=chu b=chu
+b19cdd4665a56452	hyo	honpen-p20#1	hyo.hyo	１ 保健機能森林の区域	3行×9列	023baf45560fa095		honpen.pdf p.20			2026-12-01	要人確認:H2 自信 a=chu b=takai
+b72f122f82f2875e	hyo	honpen-p20#2	hyo.hyo	２ 保健機能森林の区域内の森林における造林、保育、伐採その他の施業の方法	5行×2列	f6a6e6252f33a7ff		honpen.pdf p.20			2026-12-01	要人確認:H2 自信 a=chu b=takai
+1829b2791b5813ef	hyo	honpen-p20#3	hyo.hyo		2行×4列	614e73e043966bf0		honpen.pdf p.20	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了

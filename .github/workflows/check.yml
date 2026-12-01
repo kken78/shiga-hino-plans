@@ -37,6 +37,9 @@ jobs:
           # 計画のメタデータ(PLAN_SCHEMA §13)と、その道具の検査
           for f in data/meta/*.json; do [ -e "$f" ] || continue; python3 tools/validate_schema.py "$f" || exit 1; done
           python3 tools/keikaku_meta.py --selftest
+          # 資料の表(PLAN_SCHEMA §14。原典の PDF は使わない)
+          python3 tools/shiryo_hyo.py --selftest
+          python3 tools/shiryo_hyo.py --kensa
 
       - name: 全計画とハブを再生成(render_plan.py・build.py・fuhyo.py・shisetsu.py・keikaku_meta.py)
         run: |
@@ -48,6 +51,7 @@ jobs:
           for f in data/shisetsu/*.json; do [ -e "$f" ] || continue; python3 tools/shisetsu.py "$(basename "$f" .json)" || exit 1; done
           # 計画のメタデータの照合の一覧(PLAN_SCHEMA §13.11)
           python3 tools/keikaku_meta.py --ichiran
+          python3 tools/shiryo_hyo.py --ichiran
 
       - name: 生成物がコミットされたものと一致するか
         run: |

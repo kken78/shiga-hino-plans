@@ -1,0 +1,7 @@
+key	tab	block_no	btype	block_label	label	value	unit	source	checked	reviewer	date	note
+# 資料の表の台帳(PLAN_SCHEMA §14.7)。1表1行。auto:ai は「読み手2人がページの画像と文字を読み、読みが同じで、字が原典の文字にある」の意。人の確認は reviewer が人の名前の行だけ。
+1648f517c2c7a307	hyo	honpen-p58#1	hyo.hyo	問７ 居住年数はどれくらいですか。（１つ選択）	11行×3列	f3bcb81b78e9f81e		honpen.pdf p.58	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+3a100296b7447f7b	hyo	honpen-p58#2	hyo.graph	問７ 居住年数はどれくらいですか。（１つ選択）	欄なし			honpen.pdf p.58			2026-12-01	要人確認:H1 採っていない
+56d7a579c670138f	hyo	honpen-p58#3	hyo.hyo	問８ 現在お住まいの周辺環境についてお答えください。（各問１つ選択）	11行×8列	ba36b9e84866be87	（回答数）	honpen.pdf p.58	✓	auto:ai	2026-12-01	要人確認:H4 欄 88
+93d7f93a2c861b06	hyo	honpen-p59#1	hyo.hyo		11行×8列	fd4ac6ccc473e3e6	（割合）	honpen.pdf p.59	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+7afb24077040a89a	hyo	honpen-p59#2	hyo.graph		欄なし			honpen.pdf p.59	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了

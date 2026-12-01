@@ -1,0 +1,7 @@
+key	tab	block_no	btype	block_label	label	value	unit	source	checked	reviewer	date	note
+# 資料の表の台帳(PLAN_SCHEMA §14.7)。1表1行。auto:ai は「読み手2人がページの画像と文字を読み、読みが同じで、字が原典の文字にある」の意。人の確認は reviewer が人の名前の行だけ。
+3bb486247191f767	hyo	r3syakaishihonseibikeikaku-p1#1	hyo.hyo		5行×14列	cf5b958c20a3e452		r3syakaishihonseibikeikaku.pdf p.1			2026-12-01	要人確認:H1 wakare 2
+9f4f24ee4842db64	hyo	r3syakaishihonseibikeikaku-p1#2	hyo.hyo	計画の成果目標（定量的指標）	欄なし			r3syakaishihonseibikeikaku.pdf p.1			2026-12-01	要人確認:H1 採っていない
+b9d8769696d92132	hyo	r3syakaishihonseibikeikaku-p1#3	hyo.hyo		2行×13列	b1956693cd9cc079		r3syakaishihonseibikeikaku.pdf p.1			2026-12-01	要人確認:H2 自信 a=chu b=takai
+8baf36f34839b225	hyo	r3syakaishihonseibikeikaku-p2#1	hyo.hyo	A 基幹事業	28行×20列	60b380687b33b7ce		r3syakaishihonseibikeikaku.pdf p.2			2026-12-01	要人確認:H1 moji_nashi 10
+ad1cb48749799371	hyo	r3syakaishihonseibikeikaku-p3#1	hyo.hyo	交付金の執行状況	11行×7列	21223ccf5dbcc3ac	（単位：百万円）	r3syakaishihonseibikeikaku.pdf p.3	✓	auto:ai	2026-12-01	要人確認:H4 欄 77

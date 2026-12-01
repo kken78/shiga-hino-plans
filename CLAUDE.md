@@ -104,6 +104,27 @@ node tools/validate.mjs docs/index.html   # ハブにもゲートAを適用(ADR-
 
 3〜5 はどれか一つでも失敗したら先に進まない。修正して再実行する。
 
+## 資料の表を作る定型の手順(PLAN_SCHEMA §14・DESIGN.md ADR-20)
+
+計画の資料の中の表とグラフを、ページごとに構造にして `data/hyo/<計画id>/<ファイル名>-p<ページ>.json` に持つ。作るのは `data/hyo/pages.tsv` に
+あるページ(外部の利用者 hino-context が要るページ)だけ。
+```bash
+# 1) 材料: 頼まれたページを data/hyo/pages.tsv に足し、材料・束・指示の文・画像を作る命令をリポジトリの外に作る
+python3 tools/shiryo_hyo.py --zairyo data/hyo/pages.tsv [--yomi /home/claude/an/hyo-yomi]
+#    → <場所>/taba-TT.txt・moji/<キー>.text.txt・.text_raw.txt・shiji-yomite.md・render.sh
+#    ページの画像は、原典の PDF のある PC で render.sh を動かして作る(pdftoppm -r 130。sha256 を先に確かめる)
+# 2) 読み: 束ごとに、生成AIの読み手2人(a・b。別の文脈)が shiji-yomite.md のとおりに <場所>/out/<a|b>/<束>/<キー>.json を書く
+# 3) 取り込みと照合: 2人の読みを照らし、採る条件(§14.3)で data/hyo/ と台帳 data/audit_log/hyo/<計画id>.tsv を書く
+python3 tools/shiryo_hyo.py --torikomi <場所>/out/a <場所>/out/b [--date YYYY-MM-DD]
+#    分かれた所の一覧 → <場所>/wakare.tsv。両方の読みがそろったページだけを取り込む
+python3 tools/shiryo_hyo.py --kensa      # 形・原典の文字との照合・台帳(CI でも行う)
+python3 tools/shiryo_hyo.py --ichiran    # build/hyo/ichiran.tsv(資料ごとの数。コミットする)
+# 4) 人の確認: 台帳の note が「要人確認:H1/H2/H4」の表を、依頼者が原典のページで確かめる(§14.7)。確かめた表は kihyo を hito に
+# 5) 画像: 原典の PDF のある PC で、ページの画像から表とグラフの部分を切り出す(Pillow が要る。zu は切り出さない。§14.8)
+python3 tools/shiryo_hyo.py --gazo <ページの画像のフォルダ>
+```
+文書(PLAN_SCHEMA §14)・道具・データは別のコミットにする。読み手の出力は直さない(分かれた所は人が決める)。
+
 ## セッション運用
 
 - **前のセッションの文脈に依存しない**。必要な前提はすべて本書・PLAN_SCHEMA.md・DESIGN.md にあるべきで、
@@ -235,7 +256,7 @@ hino-context(論点ノートの作り直し。2026-11)も、このリポジト�
 原典の文字 `data/text/`・`data/text_raw/`(PLAN_SCHEMA §10・DESIGN.md ADR-10。2026-10-26 に依頼者が決めた。2026-10-26 に入れた。PR #78)を作ったあとは、
 hino-ronten は計画の文の引用をそれで照らす(計画の JSON の文は平易に書き直したものがあり、引用の照らし先にしない)。
 
-**事前に知らせる変更**(9種類。2026-10-11、依頼者の指定。6 は 2026-10-19、7 は 2026-10-26、8 は 2026-11-09、9 は 2026-11-30 に追加):
+**事前に知らせる変更**(10種類。2026-10-11、依頼者の指定。6 は 2026-10-19、7 は 2026-10-26、8 は 2026-11-09、9 は 2026-11-30、10 は 2026-12-01 に追加):
 1. manifest の name(hino-ronten は照合に使う)
 2. 計画の id(変更・追加・削除)
 3. manifest の start・end(periodNote を含む)
@@ -249,8 +270,10 @@ hino-ronten は計画の文の引用をそれで照らす(計画の JSON の文�
    (`data/shisetsu/<id>.json`)
 9. 計画のメタデータ(PLAN_SCHEMA §13)の置き場所(`data/meta/<id>.json`)、欄の名前、関係の種類と策定の経過の種類の語彙(§13.5・§13.7)、
    台帳の置き場所(`data/audit_log/meta/<id>.tsv`)、照合の一覧(`build/meta/`)の列(2026-11-30 に追加)
+10. 資料の表(PLAN_SCHEMA §14)の置き場所(`data/hyo/<計画id>/<ファイル名>-p<ページ>.json`・`data/hyo/pages.tsv`・`data/hyo_gazo/`)、欄の名前、
+   起票の種類(`kihyo`)の値、台帳の置き場所(`data/audit_log/hyo/<計画id>.tsv`)、一覧(`build/hyo/ichiran.tsv`)の列(2026-12-01 に追加)
 
-これらを含むプルリクエストは、本文に「hino-ronten に影響」(9 は「hino-context・hino-ronten に影響」)と書いて変更点を挙げ、マージの前に依頼者に知らせる。
+これらを含むプルリクエストは、本文に「hino-ronten に影響」(9・10 は「hino-context・hino-ronten に影響」)と書いて変更点を挙げ、マージの前に依頼者に知らせる。
 
 **済んだら知らせる作業**(hino-ronten の後の工程の材料になる):
 - [x] jisshi(第6次総合計画 実施計画)の主要事業を、事業の単位(programs ブロック。概算事業費を含む)で構造化すること。
@@ -409,6 +432,13 @@ text_method(原典の文字を作った道具。空欄は作っていない行)/
   - OCR の下書き(`data/ocr/`。PLAN_SCHEMA §10.4): いまは作らない。hino-ronten で sogo6 などを引く必要が出たときに依頼者が決める
 
 **作業として残っているもの**
+- [ ] 資料の表(PLAN_SCHEMA §14・DESIGN.md ADR-20。2026-12-01 に文書と道具を入れた)。`data/hyo/pages.tsv` の198ページのうち、
+  読みが済んだページを取り込んだ。残っていること:
+  - 残りの束の読みの取り込み(`--torikomi`)と、`--kensa`・`--ichiran`。
+  - 人の確認(H1・H2 と、H4 の数を取りまとめ役が決めてから H4)。分かれた所の一覧は `<場所>/wakare.tsv`。
+  - 画像の切り出し(`--gazo`。原典の PDF のある PC で)と、`zu` のうち切り出してよいものの判断(人)。
+  - 計画の JSON の table ブロックと、採った表の値が合わないもの(作業の報告の一覧)を人が見る。
+  - hino-context・hino-ronten への連絡(事前に知らせる変更の10)。
 - [ ] 計画のメタデータ(PLAN_SCHEMA §13・DESIGN.md ADR-19。2026-11-30 に文書と道具を入れた)。材料・束・指示の文は
   `python3 tools/keikaku_meta.py --zairyo`(リポジトリの外の /home/claude/yomi/meta に作る)、取り込みは `--torikomi <束> <a> <b>`、
   読み直しの束は `--naoshi`、hino-ronten の別名と版のつながりを入れ直すときは `--hino-ronten /home/kken78/GitHub/hino-ronten`、

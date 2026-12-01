@@ -1,0 +1,74 @@
+{
+ "schema": 1,
+ "id": "shogai-keikaku",
+ "file": "honpen.pdf",
+ "page": 10,
+ "hyo": [
+  {
+   "n": 1,
+   "shurui": "zu",
+   "kihyo": "ai2",
+   "dai": "",
+   "ue_no_midashi": "（２）関連計画における位置づけ",
+   "tani": "",
+   "midashi_gyo": 0,
+   "midashi_retsu": 0,
+   "masu": [],
+   "ketsugo": [],
+   "chu": [],
+   "ichi": [
+    0.1,
+    0.2,
+    0.91,
+    0.62
+   ],
+   "tsuzuku": false,
+   "tsuzuki": false,
+   "yomenai": [],
+   "kakushin": [
+    "takai",
+    "takai"
+   ],
+   "note": []
+  },
+  {
+   "n": 2,
+   "shurui": "hyo",
+   "kihyo": "yojin",
+   "dai": "",
+   "ue_no_midashi": "３．計画期間",
+   "tani": "",
+   "midashi_gyo": 1,
+   "midashi_retsu": 0,
+   "masu": [],
+   "ketsugo": [],
+   "chu": [],
+   "ichi": [
+    0.1,
+    0.745,
+    0.91,
+    0.89
+   ],
+   "tsuzuku": false,
+   "tsuzuki": false,
+   "yomenai": [
+    "年度の行と計画の行の間に空白の行（枠の切れ目）があるが、起こしていない",
+    "障がい福祉計画と障がい児福祉計画は、画像では同じ枠の中の2段の字に見える（間に横の罫線が見えない）。別の行として起こした",
+    "年度の行と計画の行は、別々の枠に分かれている（間に空き）。1つの表として起こした",
+    "計画の行の各欄は、障がい福祉計画と障がい児福祉計画の2行の字が1つの欄にあり、空白を1つ入れてつないだ"
+   ],
+   "kakushin": [
+    "chu",
+    "chu"
+   ],
+   "note": [
+    {
+     "shu": "katachi",
+     "a": "hyo・4行×12列・見出し1行0列",
+     "b": "hyo・3行×12列・見出し1行0列"
+    }
+   ]
+  }
+ ],
+ "sonota": []
+}

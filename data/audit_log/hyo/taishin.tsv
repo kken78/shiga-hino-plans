@@ -1,0 +1,5 @@
+key	tab	block_no	btype	block_label	label	value	unit	source	checked	reviewer	date	note
+# 資料の表の台帳(PLAN_SCHEMA §14.7)。1表1行。auto:ai は「読み手2人がページの画像と文字を読み、読みが同じで、字が原典の文字にある」の意。人の確認は reviewer が人の名前の行だけ。
+ddaeaa3153fd647d	hyo	honpen-p16#1	hyo.hyo	図表 2-13 世帯数および住宅戸数の将来推計	7行×5列	fb7dd69ababd61aa		honpen.pdf p.16	✓	auto:ai	2026-12-01	要人確認:H4 欄 35
+1433b25b33389115	hyo	honpen-p16#2	hyo.graph	図表 2-14 特定既存耐震不適格建築物の耐震化の現状と目標	欄なし			honpen.pdf p.16	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+726f300c33fbd049	hyo	honpen-p25#1	hyo.hyo	図表 3-10 木造住宅耐震診断員養成講習会の開催状況（平成 27 年 9 月現在）	4行×7列	859c4dd6bc555023		honpen.pdf p.25	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了

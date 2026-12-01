@@ -1,0 +1,7 @@
+key	tab	block_no	btype	block_label	label	value	unit	source	checked	reviewer	date	note
+# 資料の表の台帳(PLAN_SCHEMA §14.7)。1表1行。auto:ai は「読み手2人がページの画像と文字を読み、読みが同じで、字が原典の文字にある」の意。人の確認は reviewer が人の名前の行だけ。
+a0b0afb289ce2870	hyo	honpen-p12#1	hyo.graph	人口及び高齢化率の推移	6行×6列	e945135dc1706f83	（人）	honpen.pdf p.12			2026-12-01	要人確認:H2 自信 a=takai b=chu
+ab8a148d42262e8b	hyo	honpen-p12#2	hyo.hyo	高齢者人口の推移	4行×6列	d3209f99e8f6edaa	単位：人	honpen.pdf p.12	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+3271e8aca060aa70	hyo	honpen-p12#3	hyo.hyo	高齢者人口の構成比の推移	3行×6列	4565d975eb20d975	単位：％	honpen.pdf p.12	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+ca1d8d10452cecf7	hyo	honpen-p13#1	hyo.hyo	高齢者世帯数の推移（65 歳以上）	8行×7列	b73aa2d9a21ac157	単位：世帯、％	honpen.pdf p.13	✓	auto:ai	2026-12-01	要人確認:H4 欄 56
+920fc3087f2c02f5	hyo	honpen-p13#2	hyo.hyo	高齢者世帯の状況（65 歳以上）	3行×4列	77904e45c13ce161	単位：世帯、％	honpen.pdf p.13	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了

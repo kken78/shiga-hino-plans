@@ -1,0 +1,36 @@
+key	tab	block_no	btype	block_label	label	value	unit	source	checked	reviewer	date	note
+# 資料の表の台帳(PLAN_SCHEMA §14.7)。1表1行。auto:ai は「読み手2人がページの画像と文字を読み、読みが同じで、字が原典の文字にある」の意。人の確認は reviewer が人の名前の行だけ。
+534bba72e88ff146	hyo	keikaku-p10#1	hyo.hyo	表 1-1 第 2 期長寿命化修繕計画（橋長 15m 以上、H27 年度策定）に基づいた橋梁の措置に関する補修実施状況（1）	欄なし		数値単位は千円（税込）	keikaku.pdf p.10			2026-12-01	要人確認:H1 採っていない
+d06b758b071a7b63	hyo	keikaku-p11#1	hyo.hyo	表 1-2 第 2 期長寿命化修繕計画（橋長 15m 未満、H30 年度策定）に基づいた橋梁の措置に関する補修実施状況（2）	欄なし		数値単位は千円（税込）	keikaku.pdf p.11			2026-12-01	要人確認:H1 採っていない
+7005458136706952	hyo	keikaku-p12#1	hyo.hyo	表 1-3 第 2 期長寿命化修繕計画（橋長 15m 未満、H30 年度策定）に基づいた橋梁の措置に関する補修実施状況（3）	欄なし		数値単位は千円（税込）	keikaku.pdf p.12			2026-12-01	要人確認:H1 採っていない
+12db7839445f3319	hyo	keikaku-p13#1	hyo.hyo	表 1-4 補修対策を実施完了した 20 橋のコスト縮減算定	24行×7列	b1cd44f34b67cf8f		keikaku.pdf p.13	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+2a0fd676f394715e	hyo	keikaku-p13#2	hyo.graph	図 1-9 補修対策を実施完了した 20 橋のコスト縮減効果	欄なし		（百万円）	keikaku.pdf p.13	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+2f2e909620ce4833	hyo	keikaku-p23#1	hyo.hyo	表 2-2 管理橋梁の概要	5行×11列	961ad9563ee385c8		keikaku.pdf p.23	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+508a2841c42b590f	hyo	keikaku-p24#1	hyo.hyo	○橋長 15m 以上の道路橋 （44 橋：計画対象総数の 28.2％）	45行×15列	ce57d207467b4e6e		keikaku.pdf p.24	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+c47ef68c6699a1b1	hyo	keikaku-p25#1	hyo.hyo	○橋長 15m 未満の道路橋(1) （112 橋のうち 40 橋、112 橋：計画対象総数の 71.8％）	41行×15列	5669f119f4297bdd		keikaku.pdf p.25	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+75bee5d0994eaad4	hyo	keikaku-p26#1	hyo.hyo	○橋長 15m 未満の道路橋(2) （112 橋のうち 40 橋）	41行×15列	3ec1c3a48653bc8f		keikaku.pdf p.26	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+fa4fde0bbaf1eddb	hyo	keikaku-p27#1	hyo.hyo	○橋長 15m 未満の道路橋(3) （112 橋のうち 32 橋）	33行×15列	ed5bae0697feb60c		keikaku.pdf p.27	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+41d56bbe59f2427b	hyo	keikaku-p30#1	hyo.graph	図 2-5 高齢化橋梁（建設後 50 年を経過した橋梁）の割合（橋長 15m 以上）	3行×4列	9b7d788e4382f36d		keikaku.pdf p.30			2026-12-01	要人確認:H1 moji_nashi 6
+3954eb9abff9c9bd	hyo	keikaku-p30#2	hyo.graph		欄なし			keikaku.pdf p.30	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+9f8b0a8df9988a67	hyo	keikaku-p30#3	hyo.hyo	表 2-3 現時点(2024 年)での高齢化橋梁のリスト(橋長 15m 以上)（架設年が判明している橋梁）	23行×11列	7fc3d8df2b43bbb1		keikaku.pdf p.30	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+0228df5275d1f4d4	hyo	keikaku-p30#4	hyo.hyo	表 2-4 現時点(2024 年)での高齢化橋梁のリスト(橋長 15m 以上)（架設年を推定している橋梁）	2行×11列	19a371ce7c0be27d		keikaku.pdf p.30	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+0b4c4c5bd8861345	hyo	keikaku-p30#5	hyo.zu	図 2-7 日野町の高齢化橋梁（橋長 15m 以上）	欄なし			keikaku.pdf p.30	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+cf0fdeecdbf1ee73	hyo	keikaku-p31#1	hyo.graph	図 2-8 高齢化橋梁（建設後 50 年を経過した橋梁）の割合（橋長 15m 未満）	3行×4列	6274090327eefb8f		keikaku.pdf p.31			2026-12-01	要人確認:H1 moji_nashi 4
+ad5d3317de87c953	hyo	keikaku-p31#2	hyo.graph		欄なし			keikaku.pdf p.31	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+2930f98668727b2a	hyo	keikaku-p31#3	hyo.hyo	表 2-5 現時点(2024 年)での高齢化橋梁のリスト(橋長 15m 未満)（架設年が判明している橋梁）	16行×11列	0dd52455c21dcef2		keikaku.pdf p.31	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+2f22fd8983588400	hyo	keikaku-p31#4	hyo.zu	図 2-10 日野町の高齢化橋梁（橋長 15m 未満）	欄なし			keikaku.pdf p.31	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+6b2e631efe54ec20	hyo	keikaku-p32#1	hyo.hyo	表 2-6 現時点(2024 年)での高齢化橋梁のリスト(橋長 15m 未満)（架設年を推定している橋梁）	29行×11列	2909f5746677dc61		keikaku.pdf p.32	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+2b9366b82ac6c1ec	hyo	keikaku-p33#1	hyo.graph	図 2-11 橋長による橋梁数の分布	2行×12列	61f0d16498c02e6c	橋	keikaku.pdf p.33			2026-12-01	要人確認:H1 moji_nashi 8
+413c5c52eb97853c	hyo	keikaku-p33#2	hyo.graph	図 2-12 橋長による橋梁面積の分布	2行×12列	6d888d852f665930	㎡	keikaku.pdf p.33			2026-12-01	要人確認:H1 moji_nashi 8
+2f5b15f0d38e9705	hyo	keikaku-p40#1	hyo.hyo	表 2-8 損傷程度一覧(1)（令和元年度実施）	29行×31列	a21ba8c429121e8b		keikaku.pdf p.40	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+d837d58eca9e7b67	hyo	keikaku-p41#1	hyo.hyo	表 2-9 損傷程度一覧(2)（令和 2 年度実施）	22行×31列	61aeb34a24a849f6		keikaku.pdf p.41			2026-12-01	要人確認:H2 自信 a=chu b=takai
+87c9a9bd86ac0c20	hyo	keikaku-p42#1	hyo.hyo	表 2-10 損傷程度一覧(3)（令和 3 年度実施 1/2）	33行×31列	b90b0c7d4b3239d5		keikaku.pdf p.42	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+8cc62edab194558b	hyo	keikaku-p43#1	hyo.hyo	表 2-11 損傷程度一覧(4)（令和 3 年度実施 2/2）	16行×31列	66c54a1550061abe		keikaku.pdf p.43	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+4c20220c569631a5	hyo	keikaku-p44#1	hyo.hyo	表 2-12 損傷程度一覧(5)（令和 4 年度実施 1/2）	33行×31列	1f120c9fbdb29690		keikaku.pdf p.44	✓	auto:ai	2026-12-01	要人確認:H4 欄 1023
+5c417bbeece18f7a	hyo	keikaku-p45#1	hyo.hyo	表 2-13 損傷程度一覧(6)（令和 4 年度実施 2/2）	16行×31列	76c6ef59e81c4e22		keikaku.pdf p.45	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+04f09b3795dfc6d7	hyo	keikaku-p49#1	hyo.graph	図 2-16 健全性の診断結果（判定区分毎の橋梁数）	2行×5列	3393f99266ab5aac	橋	keikaku.pdf p.49			2026-12-01	要人確認:H1 moji_nashi 3
+cbf14da68c011b9b	hyo	keikaku-p49#2	hyo.hyo	表 2-16 判定区分：Ⅲと診断した橋梁一覧	6行×10列	6887a7309d6345df		keikaku.pdf p.49	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+84cc6be849b86bda	hyo	keikaku-p128#1	hyo.hyo	表 2-63 集約化・撤去 コスト縮減額の算定結果	7行×4列	e4065d51fbf68bb3		keikaku.pdf p.128	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+3b6dfb205fee3cbc	hyo	keikaku-p146#1	hyo.hyo	表 3-7 修繕対象橋梁の対策費用一覧（19 橋）	10行×8列	2f1efbaa36d6c09c		keikaku.pdf p.146	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+f1e738b5c47fc2b8	hyo	keikaku-p146#2	hyo.hyo	橋長15m未満（観察保全型）＿11橋	12行×8列	d699a179b8370bb8		keikaku.pdf p.146	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+21553991380b29a3	hyo	keikaku-p171#1	hyo.hyo	表 3-13 調査設計委託費	20行×14列	aefb081ecdc17615		keikaku.pdf p.171	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了

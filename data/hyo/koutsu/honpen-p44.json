@@ -1,0 +1,129 @@
+{
+ "schema": 1,
+ "id": "koutsu",
+ "file": "honpen.pdf",
+ "page": 44,
+ "hyo": [
+  {
+   "n": 1,
+   "shurui": "hyo",
+   "kihyo": "yojin",
+   "dai": "",
+   "ue_no_midashi": "Ⅲ.地域公共交通の利用促進・意識醸成の促進",
+   "tani": "",
+   "midashi_gyo": 0,
+   "midashi_retsu": 1,
+   "masu": [],
+   "ketsugo": [],
+   "chu": [],
+   "ichi": [
+    0.119,
+    0.1,
+    0.881,
+    0.442
+   ],
+   "tsuzuku": false,
+   "tsuzuki": false,
+   "yomenai": [
+    "スケジュールの年度の行の下は、矢印だけの欄（矢印の段の数だけ横の線が無いので1行にした）"
+   ],
+   "kakushin": [
+    "takai",
+    "takai"
+   ],
+   "note": [
+    {
+     "shu": "katachi",
+     "a": "hyo・8行×6列・見出し0行1列",
+     "b": "hyo・7行×6列・見出し0行1列"
+    },
+    {
+     "shu": "yajirushi",
+     "ji": "矢印の字：バス無料体験乗車、出前講座の実施（令和6年度から令和10年度のあたり）",
+     "yomite": "a"
+    },
+    {
+     "shu": "yajirushi",
+     "ji": "矢印の字：モビリティウィーク＆カーフリーデーの実施（令和6年度から令和10年度のあたり）",
+     "yomite": "a"
+    },
+    {
+     "shu": "yajirushi",
+     "ji": "矢印の字：バス無料体験乗車、出前講座の実施（令和６年度から令和 10 年度のあたり）",
+     "yomite": "b"
+    },
+    {
+     "shu": "yajirushi",
+     "ji": "矢印の字：モビリティウィーク＆カーフリーデーの実施（令和６年度から令和 10 年度のあたり）",
+     "yomite": "b"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "shurui": "hyo",
+   "kihyo": "yojin",
+   "dai": "",
+   "ue_no_midashi": "",
+   "tani": "",
+   "midashi_gyo": 0,
+   "midashi_retsu": 1,
+   "masu": [],
+   "ketsugo": [],
+   "chu": [],
+   "ichi": [
+    0.119,
+    0.459,
+    0.881,
+    0.78
+   ],
+   "tsuzuku": false,
+   "tsuzuki": false,
+   "yomenai": [
+    "スケジュールの年度の行の下は、矢印だけの欄（矢印の段の数だけ横の線が無いので1行にした）"
+   ],
+   "kakushin": [
+    "takai",
+    "takai"
+   ],
+   "note": [
+    {
+     "shu": "katachi",
+     "a": "hyo・9行×6列・見出し0行1列",
+     "b": "hyo・7行×6列・見出し0行1列"
+    },
+    {
+     "shu": "yajirushi",
+     "ji": "矢印の字：本町ホームページにおける情報発信（令和6年度から令和10年度のあたり）",
+     "yomite": "a"
+    },
+    {
+     "shu": "yajirushi",
+     "ji": "矢印の字：乗換情報の充実・バス停の案内表示の改善・総合時刻表の作成（令和6年度から令和10年度のあたり）",
+     "yomite": "a"
+    },
+    {
+     "shu": "yajirushi",
+     "ji": "矢印の字：ぐるりん日野ナビなど多様な手段の活用（令和6年度から令和10年度のあたり）",
+     "yomite": "a"
+    },
+    {
+     "shu": "yajirushi",
+     "ji": "矢印の字：本町ホームページにおける情報発信（令和６年度から令和 10 年度のあたり）",
+     "yomite": "b"
+    },
+    {
+     "shu": "yajirushi",
+     "ji": "矢印の字：乗換情報の充実・バス停の案内表示の改善・総合時刻表の作成（令和６年度から令和 10 年度のあたり）",
+     "yomite": "b"
+    },
+    {
+     "shu": "yajirushi",
+     "ji": "矢印の字：ぐるりん日野ナビなど多様な手段の活用（令和６年度から令和 10 年度のあたり）",
+     "yomite": "b"
+    }
+   ]
+  }
+ ],
+ "sonota": []
+}

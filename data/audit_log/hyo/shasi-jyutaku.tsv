@@ -1,0 +1,4 @@
+key	tab	block_no	btype	block_label	label	value	unit	source	checked	reviewer	date	note
+# 資料の表の台帳(PLAN_SCHEMA §14.7)。1表1行。auto:ai は「読み手2人がページの画像と文字を読み、読みが同じで、字が原典の文字にある」の意。人の確認は reviewer が人の名前の行だけ。
+91acc58cf9a991f4	hyo	keikaku-p3#1	hyo.hyo		6行×7列	ab9a49abf657fa35		keikaku.pdf p.3			2026-12-01	要人確認:H2 自信 a=chu b=chu
+6d91508821fc1b75	hyo	seibikeikaku-p2#1	hyo.hyo	A 基幹事業	28行×20列	9466508538fe6239		seibikeikaku.pdf p.2			2026-12-01	要人確認:H1 moji_nashi 10

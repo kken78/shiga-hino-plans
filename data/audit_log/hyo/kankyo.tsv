@@ -1,0 +1,25 @@
+key	tab	block_no	btype	block_label	label	value	unit	source	checked	reviewer	date	note
+# 資料の表の台帳(PLAN_SCHEMA §14.7)。1表1行。auto:ai は「読み手2人がページの画像と文字を読み、読みが同じで、字が原典の文字にある」の意。人の確認は reviewer が人の名前の行だけ。
+7239c787223db474	hyo	honpen-p28#1	hyo.graph	■部門・分野別構成比の比較（滋賀県平均および全国平均）（令和４（2022）年度）	6行×4列	a7d2f3853442fcf5		honpen.pdf p.28	✓	auto:ai	2026-12-01	要人確認:H4 欄 24
+2ce639ab8358c772	hyo	honpen-p28#2	hyo.graph	■本町の再生可能エネルギーの導入設備容量累積の経年変化および電気使用量	3行×10列	0be758fa812a36c6	(kW)	honpen.pdf p.28			2026-12-01	要人確認:H1 wakare 20
+32172dd83553a3b8	hyo	honpen-p28#3	hyo.zu	■活動紹介	欄なし			honpen.pdf p.28	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+e4346b069d3632ca	hyo	honpen-p36#1	hyo.graph	■生活系ごみの総排出量（資源ごみを除く）と町民１人１日当たりの生活系ごみ排出量（資源ごみを除く）	3行×7列	04901dd97e92fd44		honpen.pdf p.36	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+a7b91996bb633821	hyo	honpen-p36#2	hyo.zu	■活動紹介	欄なし			honpen.pdf p.36			2026-12-01	要人確認:H1 採っていない
+c2993bee22e98bb1	hyo	honpen-p36#3	hyo.zu	■活動紹介	欄なし			honpen.pdf p.36			2026-12-01	要人確認:H1 採っていない
+cecc824c1184c9b4	hyo	honpen-p36#4	hyo.zu	■活動紹介	欄なし			honpen.pdf p.36			2026-12-01	要人確認:H1 採っていない
+8bb25c6866c01f3d	hyo	honpen-p37#1	hyo.graph		9行×7列	cec3a3ce84b289cd	（件）	honpen.pdf p.37			2026-12-01	要人確認:H1 wakare 14
+db3d94013ba6390e	hyo	honpen-p41#1	hyo.hyo		3行×4列	2375cc350d3d48d8		honpen.pdf p.41	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+17a662a795f4279e	hyo	honpen-p41#2	hyo.graph	問 あなたは、環境問題に興味がありますか。	7行×2列	827fffd41befb709		honpen.pdf p.41			2026-12-01	要人確認:H2 自信 a=chu b=takai
+3d89ccf4c1b53b1d	hyo	honpen-p41#3	hyo.graph	問 あなたは、環境問題に関する取り組みをしていますか。	4行×2列	9cd45731e0b43a3c		honpen.pdf p.41	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+b7e511527708420f	hyo	honpen-p42#1	hyo.graph	問 どのような環境保全活動なら、参加や協力をしてみたいですか。	2行×12列	e04daa93c0a57667		honpen.pdf p.42	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+7c8622ae72dfc61c	hyo	honpen-p42#2	hyo.graph	問 日野町は、環境保全の中で何を優先して行うべきと考えますか。	2行×22列	bea647e8393cd75b		honpen.pdf p.42			2026-12-01	要人確認:H2 自信 a=takai b=chu
+baa95ad3ea4b114c	hyo	honpen-p43#1	hyo.graph	問 環境に関する取り組みをすることで、貴事業所にもたらされる良い効果には何があると思われますか。	2行×10列	7d64cbbf3e8c1d29		honpen.pdf p.43	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+af5f6e77699359ee	hyo	honpen-p43#2	hyo.graph	問 貴事業所が環境保全対策を進めていくためには、どのようなことが障害になると思われますか。	2行×9列	151cae6f8d420c02		honpen.pdf p.43	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+d5bb89dc86ed9534	hyo	honpen-p44#1	hyo.graph	問 貴事業所が環境保全対策を進めていくために、貴事業所が行政に期待している施策は何ですか。	2行×10列	39746d5c11b6aa10		honpen.pdf p.44	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+ef3579ffbe49947a	hyo	honpen-p44#2	hyo.graph	問 貴事業所として環境保全活動への参加・協力は可能ですか。	7行×2列	2fd802182be68240		honpen.pdf p.44			2026-12-01	要人確認:H2 自信 a=chu b=takai
+9e6ce7f0dfacbd37	hyo	honpen-p79#1	hyo.hyo	【スケジュール】	2行×6列	e6b9db209e10d50b		honpen.pdf p.79			2026-12-01	要人確認:H2 自信 a=chu b=takai
+cc26ad79f5b7021d	hyo	honpen-p79#2	hyo.hyo	【スケジュール】	2行×6列	e6b9db209e10d50b		honpen.pdf p.79			2026-12-01	要人確認:H2 自信 a=chu b=takai
+08e150f7d1f1bf32	hyo	honpen-p80#1	hyo.hyo	【スケジュール】	4行×6列	32c6c6760e81d09f		honpen.pdf p.80			2026-12-01	要人確認:H2 自信 a=chu b=takai
+34afd94e43d30dc9	hyo	honpen-p80#2	hyo.hyo	【スケジュール】	4行×6列	32c6c6760e81d09f		honpen.pdf p.80			2026-12-01	要人確認:H2 自信 a=chu b=takai
+2815fc8bfd4177b1	hyo	honpen-p81#1	hyo.hyo	【スケジュール】	3行×6列	d5c69cccdd4a80ef		honpen.pdf p.81			2026-12-01	要人確認:H2 自信 a=chu b=takai
+cbf7ed51c1acabed	hyo	honpen-p81#2	hyo.hyo	【スケジュール】	3行×6列	d5c69cccdd4a80ef		honpen.pdf p.81			2026-12-01	要人確認:H2 自信 a=chu b=takai

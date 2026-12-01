@@ -1,0 +1,26 @@
+key	tab	block_no	btype	block_label	label	value	unit	source	checked	reviewer	date	note
+# 資料の表の台帳(PLAN_SCHEMA §14.7)。1表1行。auto:ai は「読み手2人がページの画像と文字を読み、読みが同じで、字が原典の文字にある」の意。人の確認は reviewer が人の名前の行だけ。
+4974c8e3d1b5e081	hyo	honpen-p12#1	hyo.graph	平均寿命（平成27年）	3行×4列	80268c4a23a03cc9	（歳）	honpen.pdf p.12	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+5a620ea7c3824c3c	hyo	honpen-p12#2	hyo.graph	平均寿命と平均自立期間（平成27年）	4行×5列	3cc7c2ef810dcf9c	（年）	honpen.pdf p.12			2026-12-01	要人確認:H2 自信 a=chu b=takai
+9fab9c80ad241bb9	hyo	honpen-p24#1	hyo.graph	特定健診 受診率	3行×7列	28183871a539e576	（％）	honpen.pdf p.24			2026-12-01	要人確認:H2 自信 a=chu b=chu
+ee77c6e5f74678b6	hyo	honpen-p24#2	hyo.hyo	特定健診有所見の割合（令和元年度）	21行×5列	81bf8f0054a5aa0b		honpen.pdf p.24	✓	auto:ai	2026-12-01	要人確認:H4 欄 105
+ffbdb0ca63a7fca1	hyo	honpen-p25#1	hyo.graph	日野町における特定保健指導実施率の推移	3行×7列	3f52445e9bdcc5a4	（％）	honpen.pdf p.25	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+c6e98ee7b8305f6e	hyo	honpen-p25#2	hyo.graph	滋賀県における特定保健指導実施率の推移	3行×7列	c119146c75673281	（％）	honpen.pdf p.25	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+83ba2a895270ec17	hyo	honpen-p26#1	hyo.graph	がん検診受診率の推移	6行×8列	cbfbfcc4b5466945	（％）	honpen.pdf p.26			2026-12-01	要人確認:H1 wakare 2
+87d685b60637965c	hyo	honpen-p27#1	hyo.graph	がん検診受診者数の推移	6行×8列	900c0ffd557c39e3	（人）	honpen.pdf p.27	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+490ac8dbc1a17db3	hyo	honpen-p27#2	hyo.hyo	がん検診精検受診率（平成 30 年度）	6行×3列	666e0ab38be7138b		honpen.pdf p.27	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+045d270e2535e89c	hyo	honpen-p35#1	hyo.graph	① アンケート調査結果	4行×2列	01a5d9bf834f2cbd		honpen.pdf p.35	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+35c45e2142b03a13	hyo	honpen-p35#2	hyo.graph	① アンケート調査結果	2行×7列	14fd8c7c044858c7		honpen.pdf p.35	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+61ae8481caebb10b	hyo	honpen-p35#3	hyo.graph	① アンケート調査結果	4行×2列	4140ba145f82ce6f		honpen.pdf p.35	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+8810fa67e9684139	hyo	honpen-p36#1	hyo.graph		7行×16列	3bcbb20630d7770f		honpen.pdf p.36			2026-12-01	要人確認:H2 自信 a=chu b=chu
+f8df4f9a285c7e30	hyo	honpen-p36#2	hyo.hyo	② ライフステージ別にみた現状	4行×2列	0bf5ef8da8f17d68		honpen.pdf p.36			2026-12-01	要人確認:H2 自信 a=chu b=takai
+e0c581d90930ba02	hyo	honpen-p48#1	hyo.graph	【がん検診の受診状況】	6行×6列	873a96ef8d3f28d3		honpen.pdf p.48	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+c00f0a0231de8b89	hyo	honpen-p48#2	hyo.graph	【がん検診を受診しなかった理由】	6行×12列	86af302f64dcc54b		honpen.pdf p.48	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+603609e0edb2e0ac	hyo	honpen-p49#1	hyo.graph		6行×2列	3990f590b7d0c9b8		honpen.pdf p.49	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+8dec5189cdfa11d4	hyo	honpen-p49#2	hyo.hyo	② ライフステージ別にみた現状	2行×2列	3e71ffe2cf4ed9fa		honpen.pdf p.49			2026-12-01	要人確認:H2 自信 a=chu b=takai
+200bfab2ba9d289b	hyo	honpen-p50#1	hyo.hyo	２－３ 健康づくり・食育計画（第３期）の進捗状況	2行×6列	fcb50f563c59aff3		honpen.pdf p.50			2026-12-01	要人確認:H2 自信 a=chu b=chu
+c1e1133cdb870717	hyo	honpen-p50#2	hyo.hyo	４－１ 栄養・食生活（食育計画）	12行×6列	fc1d84cb4be2bc6b		honpen.pdf p.50	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+d802043d145fc58a	hyo	honpen-p51#1	hyo.hyo	４－２ 身体活動・運動	6行×6列	b4b8fc86ee648d2f		honpen.pdf p.51			2026-12-01	要人確認:H2 自信 a=chu b=takai
+7ee48d1e50ee8a39	hyo	honpen-p52#1	hyo.hyo	４－３ 休養・こころの健康	5行×6列	dcd703d22f86aa4e		honpen.pdf p.52	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+64445722bffa2a47	hyo	honpen-p55#1	hyo.hyo	４－６ 歯・口腔の健康	6行×6列	093f1cb83bba3b2b		honpen.pdf p.55	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+895f3db397d3c532	hyo	honpen-p56#1	hyo.hyo	４－７ 生活習慣病（循環器疾患・がん等）	11行×6列	bf31d8602370d158		honpen.pdf p.56			2026-12-01	要人確認:H2 自信 a=takai b=chu

@@ -1,0 +1,8 @@
+key	tab	block_no	btype	block_label	label	value	unit	source	checked	reviewer	date	note
+# 資料の表の台帳(PLAN_SCHEMA §14.7)。1表1行。auto:ai は「読み手2人がページの画像と文字を読み、読みが同じで、字が原典の文字にある」の意。人の確認は reviewer が人の名前の行だけ。
+dbeeabe773c281bb	hyo	honpen-p31#1	hyo.hyo	表 建築年度・構造・階数別管理戸数	18行×15列	9152932b02ddb6f0		honpen.pdf p.31	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+87776c0dc25443a6	hyo	honpen-p36#1	hyo.hyo	表 現況調査結果概要（1）	18行×13列	efb18255344732a5		honpen.pdf p.36	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+fa57e895e0be1346	hyo	honpen-p37#1	hyo.hyo	表 現況調査結果概要（2）	18行×19列	6494a4340f92f2de		honpen.pdf p.37	✓	auto:ai	2026-12-01	要人確認:H4 欄 342
+bacb27c73dd3ce24	hyo	honpen-p37#2	hyo.hyo	表 現況調査結果概要（3）	18行×18列	af12e76837f48b55		honpen.pdf p.37	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+2285e5bdf4babfe4	hyo	honpen-p38#1	hyo.hyo	表 現況調査結果概要	19行×10列	47a8f9621264bce3		honpen.pdf p.38	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+c03d68dea391c519	hyo	honpen-p53#1	hyo.hyo	表 著しい困窮年収未満の世帯への住宅需給バランス	8行×8列	0a49c368c2d825e3		honpen.pdf p.53	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了

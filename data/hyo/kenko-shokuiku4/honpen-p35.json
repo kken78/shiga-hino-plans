@@ -1,0 +1,146 @@
+{
+ "schema": 1,
+ "id": "kenko-shokuiku4",
+ "file": "honpen.pdf",
+ "page": 35,
+ "hyo": [
+  {
+   "n": 1,
+   "shurui": "graph",
+   "kihyo": "ai2",
+   "dai": "",
+   "ue_no_midashi": "① アンケート調査結果",
+   "tani": "",
+   "midashi_gyo": 1,
+   "midashi_retsu": 1,
+   "masu": [
+    [
+     "",
+     "N=1,277"
+    ],
+    [
+     "している",
+     "51.1"
+    ],
+    [
+     "していない",
+     "46.7"
+    ],
+    [
+     "不明・無回答",
+     "2.2"
+    ]
+   ],
+   "ketsugo": [],
+   "chu": [],
+   "ichi": [
+    0.21,
+    0.19,
+    0.8,
+    0.3
+   ],
+   "tsuzuku": false,
+   "tsuzuki": false,
+   "yomenai": [],
+   "kakushin": [
+    "takai",
+    "takai"
+   ],
+   "note": []
+  },
+  {
+   "n": 2,
+   "shurui": "graph",
+   "kihyo": "ai2",
+   "dai": "",
+   "ue_no_midashi": "① アンケート調査結果",
+   "tani": "",
+   "midashi_gyo": 1,
+   "midashi_retsu": 1,
+   "masu": [
+    [
+     "",
+     "ほとんど毎日",
+     "週３～４回",
+     "週１～２回",
+     "月１～２回",
+     "ほとんどしていない",
+     "不明・無回答"
+    ],
+    [
+     "（N=653）",
+     "23.9",
+     "27.6",
+     "33.2",
+     "13.3",
+     "1.4",
+     "0.6"
+    ]
+   ],
+   "ketsugo": [],
+   "chu": [],
+   "ichi": [
+    0.28,
+    0.44,
+    0.78,
+    0.645
+   ],
+   "tsuzuku": false,
+   "tsuzuki": false,
+   "yomenai": [
+    "括弧の字：週１回以上（84.7％）（ほとんど毎日、週３～４回、週１～２回の3つを括る）",
+    "グラフの右に、ほとんど毎日・週３～４回・週１～２回をくくった枠の字「週１回以上（84.7％）」がある（欄には書いていない）"
+   ],
+   "kakushin": [
+    "takai",
+    "takai"
+   ],
+   "note": []
+  },
+  {
+   "n": 3,
+   "shurui": "graph",
+   "kihyo": "ai2",
+   "dai": "",
+   "ue_no_midashi": "① アンケート調査結果",
+   "tani": "",
+   "midashi_gyo": 1,
+   "midashi_retsu": 1,
+   "masu": [
+    [
+     "",
+     "N=653"
+    ],
+    [
+     "30分以上",
+     "62.6"
+    ],
+    [
+     "30分未満",
+     "35.5"
+    ],
+    [
+     "不明・無回答",
+     "1.8"
+    ]
+   ],
+   "ketsugo": [],
+   "chu": [],
+   "ichi": [
+    0.22,
+    0.72,
+    0.8,
+    0.825
+   ],
+   "tsuzuku": false,
+   "tsuzuki": false,
+   "yomenai": [],
+   "kakushin": [
+    "takai",
+    "takai"
+   ],
+   "note": []
+  }
+ ],
+ "sonota": []
+}

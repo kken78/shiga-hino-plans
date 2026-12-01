@@ -1,0 +1,3 @@
+key	tab	block_no	btype	block_label	label	value	unit	source	checked	reviewer	date	note
+# 資料の表の台帳(PLAN_SCHEMA §14.7)。1表1行。auto:ai は「読み手2人がページの画像と文字を読み、読みが同じで、字が原典の文字にある」の意。人の確認は reviewer が人の名前の行だけ。
+8f80f9d3ad16cb3c	hyo	honpen-04-p3#1	hyo.hyo	□政策・方針決定や各種団体等における女性の参画状況について	8行×13列	065ec1c98cc2a95e		honpen-04.pdf p.3	✓	auto:ai	2026-12-01	要人確認:H4 欄 104

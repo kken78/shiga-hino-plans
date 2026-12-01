@@ -1,0 +1,181 @@
+{
+ "schema": 1,
+ "id": "kankyo",
+ "file": "honpen.pdf",
+ "page": 36,
+ "hyo": [
+  {
+   "n": 1,
+   "shurui": "graph",
+   "kihyo": "ai2",
+   "dai": "■生活系ごみの総排出量（資源ごみを除く）と町民１人１日当たりの生活系ごみ排出量（資源ごみを除く）",
+   "ue_no_midashi": "",
+   "tani": "",
+   "midashi_gyo": 1,
+   "midashi_retsu": 1,
+   "masu": [
+    [
+     "",
+     "平成29年度",
+     "平成30年度",
+     "令和元年度",
+     "令和２年度",
+     "令和３年度",
+     "令和４年度"
+    ],
+    [
+     "生活系ごみ総排出量（資源ごみを除く）",
+     "4,094",
+     "4,153",
+     "4,248",
+     "4,352",
+     "4,218",
+     "4,144"
+    ],
+    [
+     "1人１日当たり生活系ごみ排出量（資源ごみを除く）",
+     "516",
+     "529",
+     "541",
+     "559",
+     "547",
+     "540"
+    ]
+   ],
+   "ketsugo": [],
+   "chu": [
+    "出典：環境省（一般廃棄物処理実態調査）"
+   ],
+   "ichi": [
+    0.11,
+    0.14,
+    0.92,
+    0.42
+   ],
+   "tsuzuku": false,
+   "tsuzuki": false,
+   "yomenai": [
+    "単位は2つ：棒（総排出量）は左の目盛りの（t）、折れ線（1人１日当たり）は右の目盛りの（g/人日）",
+    "単位は2つ：左の目盛り（t）が棒（生活系ごみ総排出量）、右の目盛り（g/人日）が折れ線（1人１日当たり）"
+   ],
+   "kakushin": [
+    "takai",
+    "takai"
+   ],
+   "note": [
+    {
+     "shu": "ji",
+     "ran": "tani",
+     "a": "（t） （g/人日）",
+     "b": "（t） （g/人日）",
+     "saiyo": ""
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "shurui": "zu",
+   "kihyo": "yojin",
+   "dai": "",
+   "ue_no_midashi": "■活動紹介",
+   "tani": "",
+   "midashi_gyo": null,
+   "midashi_retsu": null,
+   "masu": [],
+   "ketsugo": [],
+   "chu": [],
+   "ichi": [
+    0.13,
+    0.65,
+    0.5,
+    0.83
+   ],
+   "tsuzuku": false,
+   "tsuzuki": false,
+   "yomenai": [],
+   "kakushin": [
+    "takai",
+    ""
+   ],
+   "note": [
+    {
+     "shu": "katachi",
+     "a": "zu・0行×0列・見出し0行0列",
+     "b": "(この読みに無い)"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "shurui": "zu",
+   "kihyo": "yojin",
+   "dai": "",
+   "ue_no_midashi": "■活動紹介",
+   "tani": "",
+   "midashi_gyo": null,
+   "midashi_retsu": null,
+   "masu": [],
+   "ketsugo": [],
+   "chu": [],
+   "ichi": [
+    0.51,
+    0.65,
+    0.88,
+    0.83
+   ],
+   "tsuzuku": false,
+   "tsuzuki": false,
+   "yomenai": [],
+   "kakushin": [
+    "takai",
+    ""
+   ],
+   "note": [
+    {
+     "shu": "katachi",
+     "a": "zu・0行×0列・見出し0行0列",
+     "b": "(この読みに無い)"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "shurui": "zu",
+   "kihyo": "yojin",
+   "dai": "",
+   "ue_no_midashi": "■活動紹介",
+   "tani": "",
+   "midashi_gyo": null,
+   "midashi_retsu": null,
+   "masu": [],
+   "ketsugo": [],
+   "chu": [],
+   "ichi": [
+    0.13,
+    0.65,
+    0.88,
+    0.83
+   ],
+   "tsuzuku": false,
+   "tsuzuki": false,
+   "yomenai": [
+    "写真2枚（題なし）"
+   ],
+   "kakushin": [
+    "",
+    "takai"
+   ],
+   "note": [
+    {
+     "shu": "katachi",
+     "a": "(この読みに無い)",
+     "b": "zu・0行×0列・見出し0行0列"
+    }
+   ]
+  }
+ ],
+ "sonota": [
+  "コラム「生ごみ堆肥化モデル事業」の枠（文と写真2枚）。文は表ではないので起こしていない",
+  "コラム「生ごみ堆肥化モデル事業」の枠（文と写真）。表ではない"
+ ]
+}

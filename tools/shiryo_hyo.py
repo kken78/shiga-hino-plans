@@ -1002,7 +1002,12 @@ def cmd_hikaku(yomi):
                     continue
                 pp = [pdf_pages.pdf_page(p, s.get("pdf_page_offset", 0), s.get("pdf_page_offsets")) for p in pdf_pages.page_list(b["source"])]
                 hs = [h for p in pp if p for h in pages.get((pid, f"{sid}.pdf", p), [])]
-                if not any((pid, f"{sid}.pdf", p) in {(k[0], k[1], k[2]) for k in load_all_keys()} for p in pp if p):
+                have = {(k[0], k[1], k[2]) for k in load_all_keys()}
+                inn = [p for p in pp if p and (pid, f"{sid}.pdf", p) in have]
+                if not inn:
+                    continue
+                if len(inn) != len(pp):
+                    stats["出典のページの一部だけが資料の表にある"] += 1
                     continue
                 rows = led.get((tab["id"], str(bi)), [])
                 if not rows or any(r[9] != "✓" for r in rows):
@@ -1019,12 +1024,16 @@ def cmd_hikaku(yomi):
                     stats["同じページに値を持つ資料の表が無い"] += 1
                     out.append([where, "資料の表なし", str(len(bn)), "", b.get("title", "")])
                 elif miss:
-                    stats["合わない"] += 1
-                    out.append([where, "合わない", str(len(bn)), " ".join(miss[:20]), b.get("title", "")])
+                    # 欄を空にした所(分かれた欄・原典の文字に無い欄)の2人の字に出る数か
+                    ns = Counter(x for h in hs for n in h["note"] if n["shu"] in ("wakare", "moji_nashi")
+                                 for f in ("a", "b", "ji") for x in nums(n.get(f, "")))
+                    kind = "合わない(空にした欄の字に出る数だけ)" if all(x in ns for x in miss) else "合わない"
+                    stats[kind] += 1
+                    out.append([where, kind, str(len(bn)), " ".join(miss[:20]), b.get("title", "")])
                 else:
                     stats["合う"] += 1
     yomi.mkdir(parents=True, exist_ok=True)
-    (yomi / "hikaku.tsv").write_text("\n".join("\t".join(r) for r in [["block", "kekka", "kazu", "nai_kazu", "title"]] + out) + "\n",
+    (yomi / "hikaku.tsv").write_text("\n".join("\t".join(r) for r in [["block", "kekka", "block_no_kazu", "shiryo_ni_nai_kazu", "title"]] + out) + "\n",
                                      encoding="utf-8")
     print("比べた table ブロック: " + "、".join(f"{k} {v}" for k, v in stats.items()) + f"。一覧 {yomi / 'hikaku.tsv'}")
     return 0

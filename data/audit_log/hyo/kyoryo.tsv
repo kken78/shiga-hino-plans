@@ -23,7 +23,7 @@ ad5d3317de87c953	hyo	keikaku-p31#2	hyo.graph		欄なし			keikaku.pdf p.31	✓	a
 2b9366b82ac6c1ec	hyo	keikaku-p33#1	hyo.graph	図 2-11 橋長による橋梁数の分布	2行×12列	61f0d16498c02e6c	橋	keikaku.pdf p.33			2026-12-01	要人確認:H1 moji_nashi 8
 413c5c52eb97853c	hyo	keikaku-p33#2	hyo.graph	図 2-12 橋長による橋梁面積の分布	2行×12列	6d888d852f665930	㎡	keikaku.pdf p.33			2026-12-01	要人確認:H1 moji_nashi 8
 2f5b15f0d38e9705	hyo	keikaku-p40#1	hyo.hyo	表 2-8 損傷程度一覧(1)（令和元年度実施）	29行×31列	a21ba8c429121e8b		keikaku.pdf p.40	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
-d837d58eca9e7b67	hyo	keikaku-p41#1	hyo.hyo	表 2-9 損傷程度一覧(2)（令和 2 年度実施）	22行×31列	61aeb34a24a849f6		keikaku.pdf p.41			2026-12-01	要人確認:H2 自信 a=chu b=takai
+d837d58eca9e7b67	hyo	keikaku-p41#1	hyo.hyo	表 2-9 損傷程度一覧(2)（令和 2 年度実施）	22行×31列	61aeb34a24a849f6		keikaku.pdf p.41	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
 87c9a9bd86ac0c20	hyo	keikaku-p42#1	hyo.hyo	表 2-10 損傷程度一覧(3)（令和 3 年度実施 1/2）	33行×31列	b90b0c7d4b3239d5		keikaku.pdf p.42	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
 8cc62edab194558b	hyo	keikaku-p43#1	hyo.hyo	表 2-11 損傷程度一覧(4)（令和 3 年度実施 2/2）	16行×31列	66c54a1550061abe		keikaku.pdf p.43	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
 4c20220c569631a5	hyo	keikaku-p44#1	hyo.hyo	表 2-12 損傷程度一覧(5)（令和 4 年度実施 1/2）	33行×31列	1f120c9fbdb29690		keikaku.pdf p.44	✓	auto:ai	2026-12-01	要人確認:H4 欄 1023

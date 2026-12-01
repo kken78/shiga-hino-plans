@@ -1,7 +1,7 @@
 key	tab	block_no	btype	block_label	label	value	unit	source	checked	reviewer	date	note
 # 資料の表の台帳(PLAN_SCHEMA §14.7)。1表1行。auto:ai は「読み手2人がページの画像と文字を読み、読みが同じで、字が原典の文字にある」の意。人の確認は reviewer が人の名前の行だけ。
 4974c8e3d1b5e081	hyo	honpen-p12#1	hyo.graph	平均寿命（平成27年）	3行×4列	80268c4a23a03cc9	（歳）	honpen.pdf p.12	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
-5a620ea7c3824c3c	hyo	honpen-p12#2	hyo.graph	平均寿命と平均自立期間（平成27年）	4行×5列	3cc7c2ef810dcf9c	（年）	honpen.pdf p.12			2026-12-01	要人確認:H2 自信 a=chu b=takai
+1394ef9458159404	hyo	honpen-p12#2	hyo.graph	平均寿命と平均自立期間（平成27年）	5行×5列	4e48309b8ca9b865	（年）	honpen.pdf p.12			2026-12-01	要人確認:H2 自信 a=chu b=chu
 9fab9c80ad241bb9	hyo	honpen-p24#1	hyo.graph	特定健診 受診率	3行×7列	28183871a539e576	（％）	honpen.pdf p.24			2026-12-01	要人確認:H2 自信 a=chu b=chu
 ee77c6e5f74678b6	hyo	honpen-p24#2	hyo.hyo	特定健診有所見の割合（令和元年度）	21行×5列	81bf8f0054a5aa0b		honpen.pdf p.24	✓	auto:ai	2026-12-01	要人確認:H4 欄 105
 ffbdb0ca63a7fca1	hyo	honpen-p25#1	hyo.graph	日野町における特定保健指導実施率の推移	3行×7列	3f52445e9bdcc5a4	（％）	honpen.pdf p.25	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了

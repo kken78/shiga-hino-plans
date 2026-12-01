@@ -4,10 +4,10 @@ key	tab	block_no	btype	block_label	label	value	unit	source	checked	reviewer	date
 8a5e515183aa65ca	hyo	honpen-p4#1	hyo.hyo	●女性職員の採用割合（令和６年度）	5行×5列	0d0ecce7522650e3		honpen.pdf p.4	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
 f3f847b3f485301a	hyo	honpen-p4#2	hyo.hyo	●平均継続勤務年数（令和６年度末退職者）	4行×5列	397fd529f5d790d5		honpen.pdf p.4	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
 42d735cc9775544b	hyo	honpen-p4#3	hyo.hyo	離職率（令和６年度）	4行×4列	25743ccf644c1604		honpen.pdf p.4	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
-3a7b649f2fb42726	hyo	honpen-p4#4	hyo.hyo	離職者の年代別割合（令和６年度）	8行×7列	7257e380e9725613		honpen.pdf p.4	✓	auto:ai	2026-12-01	要人確認:H4 欄 56
+5a6ccc81f0ee4e2a	hyo	honpen-p4#4	hyo.hyo	離職者の年代別割合（令和６年度）	8行×7列	d02b1a7528c951d3		honpen.pdf p.4			2026-12-01	要人確認:H2 自信 a=chu b=takai
 6dd7fdcbab3dfbbe	hyo	honpen-p5#1	hyo.hyo		4行×7列	17ff395cf929f205		honpen.pdf p.5	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
 c9085d8711e49575	hyo	honpen-p5#2	hyo.hyo		4行×2列	b4a30e7423f08c53		honpen.pdf p.5	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
-b5394e1a187e19bf	hyo	honpen-p5#3	hyo.hyo		9行×6列	f2e11cb7a279967c		honpen.pdf p.5	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+b5394e1a187e19bf	hyo	honpen-p5#3	hyo.hyo		9行×6列	f2e11cb7a279967c		honpen.pdf p.5	✓	auto:ai	2026-12-01	要人確認:H4 欄 54
 1f1fb3a30940859d	hyo	honpen-p6#1	hyo.hyo		3行×13列	61ee0defec03417d	（単位：時間）	honpen.pdf p.6	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
 d0f0ef11713439e5	hyo	honpen-p6#2	hyo.hyo		4行×13列	990a07faf5542be9	（単位：％）	honpen.pdf p.6			2026-12-01	要人確認:H2 自信 a=takai b=chu
 7577c28dbf5494c3	hyo	honpen-p6#3	hyo.hyo		3行×13列	4bb3ed2aa71d823a	（単位：人）	honpen.pdf p.6	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了

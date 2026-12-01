@@ -8,8 +8,8 @@
    "n": 1,
    "shurui": "hyo",
    "kihyo": "ai2",
-   "dai": "③相談支援事業",
-   "ue_no_midashi": "",
+   "dai": "",
+   "ue_no_midashi": "③相談支援事業",
    "tani": "",
    "midashi_gyo": 1,
    "midashi_retsu": 1,
@@ -25,12 +25,15 @@
    ],
    "ketsugo": [],
    "chu": [],
-   "ichi": null,
+   "ichi": [
+    0.09,
+    0.09,
+    0.91,
+    0.21
+   ],
    "tsuzuku": false,
    "tsuzuki": false,
-   "yomenai": [
-    "題の字は表の上の見出し（③・④）を写した。表そのものに題の字は無い"
-   ],
+   "yomenai": [],
    "kakushin": [
     "takai",
     "takai"
@@ -41,8 +44,8 @@
    "n": 2,
    "shurui": "hyo",
    "kihyo": "ai2",
-   "dai": "③相談支援事業",
-   "ue_no_midashi": "",
+   "dai": "",
+   "ue_no_midashi": "③相談支援事業",
    "tani": "",
    "midashi_gyo": 2,
    "midashi_retsu": 2,
@@ -105,13 +108,15 @@
     ]
    ],
    "chu": [],
-   "ichi": null,
+   "ichi": [
+    0.09,
+    0.22,
+    0.91,
+    0.36
+   ],
    "tsuzuku": false,
    "tsuzuki": false,
-   "yomenai": [
-    "単位の列（か所、有無、人/年）には見出しの字が無い。見出しの列の数は、事業名の列と単位の列で 2 とした",
-    "題の字は表の上の見出しを写した。表そのものに題の字は無い"
-   ],
+   "yomenai": [],
    "kakushin": [
     "takai",
     "takai"
@@ -122,8 +127,8 @@
    "n": 3,
    "shurui": "hyo",
    "kihyo": "ai2",
-   "dai": "④成年後見制度",
-   "ue_no_midashi": "",
+   "dai": "",
+   "ue_no_midashi": "④成年後見制度",
    "tani": "",
    "midashi_gyo": 1,
    "midashi_retsu": 1,
@@ -143,12 +148,15 @@
    ],
    "ketsugo": [],
    "chu": [],
-   "ichi": null,
+   "ichi": [
+    0.09,
+    0.53,
+    0.91,
+    0.71
+   ],
    "tsuzuku": false,
    "tsuzuki": false,
-   "yomenai": [
-    "題の字は表の上の見出し（③・④）を写した。表そのものに題の字は無い"
-   ],
+   "yomenai": [],
    "kakushin": [
     "takai",
     "takai"
@@ -159,8 +167,8 @@
    "n": 4,
    "shurui": "hyo",
    "kihyo": "ai2",
-   "dai": "④成年後見制度",
-   "ue_no_midashi": "",
+   "dai": "",
+   "ue_no_midashi": "④成年後見制度",
    "tani": "",
    "midashi_gyo": 2,
    "midashi_retsu": 2,
@@ -209,13 +217,15 @@
     ]
    ],
    "chu": [],
-   "ichi": null,
+   "ichi": [
+    0.09,
+    0.72,
+    0.91,
+    0.84
+   ],
    "tsuzuku": false,
    "tsuzuki": false,
-   "yomenai": [
-    "単位の列（か所、有無、人/年）には見出しの字が無い。見出しの列の数は、事業名の列と単位の列で 2 とした",
-    "題の字は表の上の見出しを写した。表そのものに題の字は無い"
-   ],
+   "yomenai": [],
    "kakushin": [
     "takai",
     "takai"
@@ -224,8 +234,6 @@
   }
  ],
  "sonota": [
-  "＜整備方策＞の○の文（2か所）は表ではないので起こしていない",
-  "題は、表のすぐ上の項目の見出しの字とした（表そのものに題は無い）",
-  "＜整備方策＞の○の箇条書き（2か所）は枠の無い文なので、表にしていない"
+  "＜整備方策＞の○の箇条書き（2か所）は文として起こしていない"
  ]
 }

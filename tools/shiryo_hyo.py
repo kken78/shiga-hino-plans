@@ -65,7 +65,7 @@ HYO_KEYS = ["n", "shurui", "kihyo", "dai", "ue_no_midashi", "tani", "midashi_gyo
 HYO_REQ = [k for k in HYO_KEYS if k != "kiridashi"]
 NOTE_KEYS = {"wakare": {"gyo", "retsu", "a", "b", "saiyo"}, "moji_nashi": {"gyo", "retsu", "ji"},
              "ketsugo": {"a", "b"}, "katachi": {"a", "b"}, "ji": {"ran", "a", "b", "saiyo"}, "yajirushi": {"ji", "yomite"}}
-H1_NOTES = ("wakare", "moji_nashi", "ketsugo", "katachi", "ji")
+H1_NOTES = ("wakare", "moji_nashi")   # 分かれた欄(§14.7。結合・見出しの数・題などの字は記録だけ)
 FOCUS = "要人確認:"
 
 LEDGER_HEAD = ["key", "tab", "block_no", "btype", "block_label", "label", "value", "unit", "source",
@@ -1086,6 +1086,7 @@ def selftest():
     a = cp(); a["ketsugo"] = [[0, 0, 1, 2]]
     h = compare_table(a, cp(), pt)
     ok(h["kihyo"] == "ai2" and h["ketsugo"] is None and h["masu"] == base["masu"] and h["note"][0]["shu"] == "ketsugo", "7 結合が違う")
+    ok(h_rule(h) is None, "7 結合だけが違う表は H1 にしない")
     # 8 グラフで一方が masu を書かない → 値を持たず、人の確認に回さない
     a, b = cp(), cp(); a["shurui"] = b["shurui"] = "graph"; b["masu"] = []
     h = compare_table(a, b, pt)
@@ -1125,7 +1126,7 @@ def selftest():
     if ng:
         print("selftest: 合わない " + "、".join(ng))
         return 1
-    print("selftest: 16 項目すべて合う")
+    print("selftest: 17 項目すべて合う")
     return 0
 
 

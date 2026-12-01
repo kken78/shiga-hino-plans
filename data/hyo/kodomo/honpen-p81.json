@@ -9,7 +9,7 @@
    "shurui": "hyo",
    "kihyo": "ai2",
    "dai": "",
-   "ue_no_midashi": "",
+   "ue_no_midashi": "（16）妊婦等包括相談支援事業",
    "tani": "",
    "midashi_gyo": 1,
    "midashi_retsu": 2,
@@ -128,7 +128,12 @@
     ]
    ],
    "chu": [],
-   "ichi": null,
+   "ichi": [
+    0.12,
+    0.26,
+    0.91,
+    0.47
+   ],
    "tsuzuku": false,
    "tsuzuki": false,
    "yomenai": [],
@@ -136,22 +141,14 @@
     "takai",
     "takai"
    ],
-   "note": [
-    {
-     "shu": "ji",
-     "ran": "dai",
-     "a": "",
-     "b": "（16）妊婦等包括相談支援事業",
-     "saiyo": ""
-    }
-   ]
+   "note": []
   },
   {
    "n": 2,
    "shurui": "hyo",
    "kihyo": "ai2",
    "dai": "",
-   "ue_no_midashi": "",
+   "ue_no_midashi": "（17）乳児等通園支援事業",
    "tani": "",
    "midashi_gyo": 1,
    "midashi_retsu": 2,
@@ -302,7 +299,12 @@
     ]
    ],
    "chu": [],
-   "ichi": null,
+   "ichi": [
+    0.12,
+    0.64,
+    0.91,
+    0.88
+   ],
    "tsuzuku": false,
    "tsuzuki": false,
    "yomenai": [],
@@ -310,15 +312,7 @@
     "takai",
     "takai"
    ],
-   "note": [
-    {
-     "shu": "ji",
-     "ran": "dai",
-     "a": "",
-     "b": "（17）乳児等通園支援事業",
-     "saiyo": ""
-    }
-   ]
+   "note": []
   }
  ],
  "sonota": []

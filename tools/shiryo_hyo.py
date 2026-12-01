@@ -13,7 +13,7 @@
         #   読み手への指示の文 shiji-yomite.md、ページの画像を作る命令 render.sh(原典の PDF のある PC で動かす)
   python3 tools/shiryo_hyo.py --torikomi <a のフォルダ> <b のフォルダ> [--yomi DIR] [--date YYYY-MM-DD]
         # 2人の読み(<フォルダ>/**/<キー>.json)のうち、両方にあるページを §14.3 で照らし、data/hyo/ と
-        #   台帳 data/audit_log/hyo/<計画id>.tsv を書く。分かれた所の一覧を DIR/wakare.tsv に出す
+        #   台帳 data/audit_log/hyo/<計画id>.tsv を書く。分かれた所の一覧(data/hyo の全部のページ)を DIR/wakare.tsv に出す
   python3 tools/shiryo_hyo.py --kensa          # data/hyo/ の形・原典の文字との照合・台帳・画像(§14.9。CI でも行う)
   python3 tools/shiryo_hyo.py --ichiran        # 資料ごとの数 build/hyo/ichiran.tsv(CI でも作り直す)
   python3 tools/shiryo_hyo.py --gazo <ページの画像のフォルダ>
@@ -703,14 +703,14 @@ def cmd_torikomi(adir, bdir, yomi, date):
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(dump(d), encoding="utf-8")
         touched.add(pid)
-        for h in hyo:
+    all_pages = defaultdict(list)
+    for pid, file, page, d in load_all():   # 分かれた所の一覧は、data/hyo の全部のページから作る
+        all_pages[pid].append((file, page, d))
+        for h in d["hyo"]:
             for x in h["note"]:
-                wk_rows.append([k, str(h["n"]), h["shurui"], h["kihyo"], x["shu"],
+                wk_rows.append([page_key(pid, file, page), str(h["n"]), h["shurui"], h["kihyo"], x["shu"],
                                 *[json.dumps(x.get(f), ensure_ascii=False) if not isinstance(x.get(f), str) else x.get(f)
                                   for f in ("gyo", "retsu", "ran", "a", "b", "saiyo", "ji", "yomite")]])
-    all_pages = defaultdict(list)
-    for pid, file, page, d in load_all():
-        all_pages[pid].append((file, page, d))
     for pid in sorted(touched):
         write_ledger(pid, all_pages[pid], date)
     yomi.mkdir(parents=True, exist_ok=True)

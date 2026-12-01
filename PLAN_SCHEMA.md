@@ -1375,7 +1375,8 @@ DESIGN.md ADR-20)。外部の利用者(hino-context の論点の記載、MCP、�
 - 台帳: `data/audit_log/hyo/<計画id>.tsv`。列は計画の台帳と同じ13列(DESIGN.md ADR-7 補遺 E)。1表を1行にする。tab は `hyo`、block_no は
   `<file の拡張子を除いた名前>-p<ページ>#<n>`、btype は `hyo.<shurui>`、block_label は題(無ければすぐ上の見出し)、label は形の要点(「8行×8列」)、
   value は欄の字の要約(`masu` を JSON にした字の SHA-256 の先頭16桁。`masu` が `[]` なら空)、unit は単位、source は `<file> p.<page>`。
-  key は計画の台帳と同じ作り方(7要素の SHA-256 の先頭16桁)。欄ごとの台帳は置かない(分かれた欄は JSON の `note` にある)。
+  key は、計画の台帳の7要素に block_no を足した8要素の SHA-256 の先頭16桁(同じページに、題も欄も無い図が2つあると、7要素では同じ key になるため)。
+  欄ごとの台帳は置かない(分かれた欄は JSON の `note` にある)。
 - 取り込みで書いた行は、checked `✓`・reviewer `auto:ai`・note「2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了」。`auto:ai` は、
   ここでは「読み手2人がページの画像と文字を読み、読みが同じで、字が原典の文字にある」の意。
 - 人の確認に回す表(計画の検収の H 規則(DESIGN.md ADR-7 補遺 L)にならう。note を「要人確認:H…」で始める):

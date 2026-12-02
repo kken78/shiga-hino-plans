@@ -1,0 +1,8 @@
+key	tab	block_no	btype	block_label	label	value	unit	source	checked	reviewer	date	note
+# 資料の表の台帳(PLAN_SCHEMA §14.7)。1表1行。auto:ai は「読み手2人がページの画像と文字を読み、読みが同じで、字が原典の文字にある」の意。人の確認は reviewer が人の名前の行だけ。
+12717805e08484e9	hyo	honpen-p9#1	hyo.hyo	起きてはならない最悪の事態 (リスクシナリオ)	6行×3列	27f49e18c3d2a98f		honpen.pdf p.9	✓	auto:ai	2026-12-02	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+630d7061a9412039	hyo	honpen-p44#1	hyo.hyo	（住宅・建築物の耐震対策）	5行×6列	0d193ac98f1c9db9		honpen.pdf p.44	✓	auto:ai	2026-12-02	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+1f9832ba0b95c717	hyo	honpen-p44#2	hyo.hyo	（空き家対策）	2行×6列	e8497bc8dde10b5c		honpen.pdf p.44	✓	auto:ai	2026-12-02	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+2f455682bef03fb6	hyo	honpen-p44#3	hyo.hyo	（下水道施設の防災対策の推進）	2行×6列	30d0e1750d62e1ae		honpen.pdf p.44	✓	auto:ai	2026-12-02	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+d52a4e656310678e	hyo	honpen-p44#4	hyo.hyo	（主要幹線道路等ネットワークの整備）	9行×6列	69527fc83082a7ae		honpen.pdf p.44	✓	auto:ai	2026-12-02	要人確認:H4 欄 54
+800609716652c521	hyo	honpen-p44#5	hyo.hyo	（緊急輸送道路等ネットワークの整備）	5行×6列	9808d9b87f96aca7		honpen.pdf p.44	✓	auto:ai	2026-12-02	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了

@@ -1,5 +1,6 @@
 key	tab	block_no	btype	block_label	label	value	unit	source	checked	reviewer	date	note
 # 資料の表の台帳(PLAN_SCHEMA §14.7)。1表1行。auto:ai は「読み手2人がページの画像と文字を読み、読みが同じで、字が原典の文字にある」の意。人の確認は reviewer が人の名前の行だけ。
+1851f1703e7b87a2	hyo	gaiyo-p8#1	hyo.hyo	主な指標	23行×4列	87efc257c9b8e2fd		gaiyo.pdf p.8	✓	auto:ai	2026-12-02	要人確認:H4 欄 92
 4974c8e3d1b5e081	hyo	honpen-p12#1	hyo.graph	平均寿命（平成27年）	3行×4列	80268c4a23a03cc9	（歳）	honpen.pdf p.12	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
 1394ef9458159404	hyo	honpen-p12#2	hyo.graph	平均寿命と平均自立期間（平成27年）	5行×5列	4e48309b8ca9b865	（年）	honpen.pdf p.12			2026-12-01	要人確認:H2 自信 a=chu b=chu
 9fab9c80ad241bb9	hyo	honpen-p24#1	hyo.graph	特定健診 受診率	3行×7列	28183871a539e576	（％）	honpen.pdf p.24			2026-12-01	要人確認:H2 自信 a=chu b=chu
@@ -22,5 +23,9 @@ c00f0a0231de8b89	hyo	honpen-p48#2	hyo.graph	【がん検診を受診しなかっ
 c1e1133cdb870717	hyo	honpen-p50#2	hyo.hyo	４－１ 栄養・食生活（食育計画）	12行×6列	fc1d84cb4be2bc6b		honpen.pdf p.50	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
 d802043d145fc58a	hyo	honpen-p51#1	hyo.hyo	４－２ 身体活動・運動	6行×6列	b4b8fc86ee648d2f		honpen.pdf p.51			2026-12-01	要人確認:H2 自信 a=chu b=takai
 7ee48d1e50ee8a39	hyo	honpen-p52#1	hyo.hyo	４－３ 休養・こころの健康	5行×6列	dcd703d22f86aa4e		honpen.pdf p.52	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+6d46f46c9a313bca	hyo	honpen-p53#1	hyo.hyo	４－４ たばこ	9行×6列	86b12c32efb1f068		honpen.pdf p.53	✓	auto:ai	2026-12-02	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+4260326085d6c27b	hyo	honpen-p54#1	hyo.hyo	４－５ アルコール	8行×6列	5125c2f37620eb48		honpen.pdf p.54	✓	auto:ai	2026-12-02	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
 64445722bffa2a47	hyo	honpen-p55#1	hyo.hyo	４－６ 歯・口腔の健康	6行×6列	093f1cb83bba3b2b		honpen.pdf p.55	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
 895f3db397d3c532	hyo	honpen-p56#1	hyo.hyo	４－７ 生活習慣病（循環器疾患・がん等）	11行×6列	bf31d8602370d158		honpen.pdf p.56			2026-12-01	要人確認:H2 自信 a=takai b=chu
+6615d638faf6dd9c	hyo	honpen-p63#1	hyo.hyo	塩分チエック表	16行×6列	8e2915f6e0ae12f6		honpen.pdf p.63			2026-12-02	要人確認:H1 wakare 4
+86eb7fbe3613dd35	hyo	honpen-p63#2	hyo.hyo	■塩分チェック表	5行×2列	2253bc9a7e31f5ed		honpen.pdf p.63	✓	auto:ai	2026-12-02	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了

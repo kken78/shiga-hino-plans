@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "id": "bosai",
+ "file": "honpen-01.pdf",
+ "page": 40,
+ "hyo": [
+  {
+   "n": 1,
+   "shurui": "zu",
+   "kihyo": "ai2",
+   "dai": "昭和 49 年７月 24～25 日の降水量の分布",
+   "ue_no_midashi": "",
+   "tani": "",
+   "midashi_gyo": 0,
+   "midashi_retsu": 0,
+   "masu": [],
+   "ketsugo": [],
+   "chu": [],
+   "ichi": [
+    0.44,
+    0.26,
+    0.9,
+    0.52
+   ],
+   "tsuzuku": false,
+   "tsuzuki": false,
+   "yomenai": [
+    "地図に等雨量線を描いた図で、線の数（80、100、150、200mm など）は画像の中だけにあり取り出した文字に無いので起こさない",
+    "地図（等雨量線の図）。図の中の数（80、100、150、200mm など）は取り出した文字のファイルに無いので起こさない"
+   ],
+   "kakushin": [
+    "takai",
+    "takai"
+   ],
+   "note": []
+  }
+ ],
+ "sonota": []
+}

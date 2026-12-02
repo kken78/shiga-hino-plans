@@ -1,7 +1,18 @@
 key	tab	block_no	btype	block_label	label	value	unit	source	checked	reviewer	date	note
 # 資料の表の台帳(PLAN_SCHEMA §14.7)。1表1行。auto:ai は「読み手2人がページの画像と文字を読み、読みが同じで、字が原典の文字にある」の意。人の確認は reviewer が人の名前の行だけ。
+a58bc2374b5b6f4e	hyo	honpen-p47#1	hyo.hyo	表 町営住宅所在地	17行×6列	7cf360686a61159c		honpen.pdf p.47	✓	auto:ai	2026-12-02	要人確認:H4 欄 102
 1648f517c2c7a307	hyo	honpen-p58#1	hyo.hyo	問７ 居住年数はどれくらいですか。（１つ選択）	11行×3列	f3bcb81b78e9f81e		honpen.pdf p.58	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
 3a100296b7447f7b	hyo	honpen-p58#2	hyo.graph	問７ 居住年数はどれくらいですか。（１つ選択）	欄なし			honpen.pdf p.58			2026-12-01	要人確認:H1 採っていない
-56d7a579c670138f	hyo	honpen-p58#3	hyo.hyo	問８ 現在お住まいの周辺環境についてお答えください。（各問１つ選択）	11行×8列	ba36b9e84866be87	（回答数）	honpen.pdf p.58	✓	auto:ai	2026-12-01	要人確認:H4 欄 88
+56d7a579c670138f	hyo	honpen-p58#3	hyo.hyo	問８ 現在お住まいの周辺環境についてお答えください。（各問１つ選択）	11行×8列	ba36b9e84866be87	（回答数）	honpen.pdf p.58	✓	auto:ai	2026-12-02	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
 93d7f93a2c861b06	hyo	honpen-p59#1	hyo.hyo		11行×8列	fd4ac6ccc473e3e6	（割合）	honpen.pdf p.59	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
 7afb24077040a89a	hyo	honpen-p59#2	hyo.graph		欄なし			honpen.pdf p.59	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+7d3c8d84f8721021	hyo	honpen-p71#1	hyo.hyo	①平成30年度央の世帯数	2行×3列	f437bc3cec3cf8b3		honpen.pdf p.71			2026-12-02	要人確認:H2 自信 a=takai b=chu
+aac3319fb996e73a	hyo	honpen-p71#2	hyo.hyo		2行×3列	3127df9d4c76d688		honpen.pdf p.71			2026-12-02	要人確認:H2 自信 a=takai b=chu
+d861bde5b0bd87f4	hyo	honpen-p71#3	hyo.hyo	②令和2年度末の世帯数	2行×3列	58a550ddaf4613bb		honpen.pdf p.71			2026-12-02	要人確認:H2 自信 a=takai b=chu
+b3e51ef72a8947f9	hyo	honpen-p71#4	hyo.hyo	③令和2年度末～令和12年度末世帯変動数	4行×4列	138398cee1fb4e0c		honpen.pdf p.71			2026-12-02	要人確認:H2 自信 a=chu b=chu
+26e9469543b32cc2	hyo	honpen-p71#5	hyo.hyo	④令和12年度末の世帯数	2行×4列	219c7813501a7633		honpen.pdf p.71			2026-12-02	要人確認:H2 自信 a=takai b=chu
+b9fe846c429cd6dc	hyo	honpen-p71#6	hyo.hyo		3行×4列	88bb3b4ab0d297c9		honpen.pdf p.71			2026-12-02	要人確認:H2 自信 a=chu b=chu
+43984fece8adc4da	hyo	honpen-p71#7	hyo.hyo	⑤うち収入分位下位世帯数	3行×4列	a4239dde4ba6f6da		honpen.pdf p.71			2026-12-02	要人確認:H2 自信 a=takai b=chu
+4e425b3e8df32122	hyo	honpen-p71#8	hyo.hyo	＜推計の前提条件＞	4行×3列	01e537f5bf8cd2d7		honpen.pdf p.71			2026-12-02	要人確認:H2 自信 a=takai b=chu
+52587b57253d8b4f	hyo	honpen-p71#9	hyo.hyo	⑥市場ニーズの推計結果の概要	欄なし			honpen.pdf p.71			2026-12-02	要人確認:H1 採っていない
+8eb66b80973cd855	hyo	honpen-p71#10	hyo.hyo	⑦要支援世帯数（標準）	1行×2列	231e44af499f96a8		honpen.pdf p.71	✓	auto:ai	2026-12-02	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了

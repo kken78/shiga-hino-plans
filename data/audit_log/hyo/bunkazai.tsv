@@ -5,6 +5,8 @@ key	tab	block_no	btype	block_label	label	value	unit	source	checked	reviewer	date
 c82304e986818126	hyo	hino-bunkazaikeikaku_ppt-p1#3	hyo.zu	推進体制	欄なし			hino-bunkazaikeikaku_ppt.pdf p.1	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
 550ca19e331703ef	hyo	hino-bunkazaikeikaku_ppt-p1#4	hyo.zu		欄なし			hino-bunkazaikeikaku_ppt.pdf p.1	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
 23232496b2c1422c	hyo	hino-bunkazaikeikaku_ppt-p1#5	hyo.hyo		19行×10列	f8ab8c70832dfee2		hino-bunkazaikeikaku_ppt.pdf p.1	✓	auto:ai	2026-12-01	要人確認:H4 欄 190
+e666b546d9428c44	hyo	honpen-02-p13#1	hyo.hyo	本計画作成の経緯	18行×3列	c9f5f4f52200e409		honpen-02.pdf p.13	✓	auto:ai	2026-12-02	要人確認:H4 欄 54
+b8d8d9c61c7ebe62	hyo	honpen-06-p7#1	hyo.hyo	既往の文化財調査一覧（令和６年８月時点）	42行×7列	967312809392df64		honpen-06.pdf p.7	✓	auto:ai	2026-12-02	要人確認:H4 欄 294
 8387db59a6b5ec6a	hyo	honpen-09-p5#1	hyo.hyo		16行×13列	5d853524c2970521		honpen-09.pdf p.5			2026-12-01	要人確認:H2 自信 a=takai b=chu
 88e81b1377945020	hyo	honpen-09-p6#1	hyo.hyo		5行×13列	a02519a475f90146		honpen-09.pdf p.6			2026-12-01	要人確認:H2 自信 a=takai b=chu
 ea199fb998da49ff	hyo	honpen-09-p8#1	hyo.hyo		15行×13列	6e1e8bf8a54946aa		honpen-09.pdf p.8			2026-12-01	要人確認:H2 自信 a=takai b=chu
@@ -15,3 +17,6 @@ b7d13fcf57ed03bd	hyo	honpen-09-p11#1	hyo.hyo	■【備える】文化財の防�
 93ad841cfa30f23c	hyo	honpen-09-p16#1	hyo.hyo	第７章．文化財の保存・活用の措置	14行×13列	80b8a8930c75492f		honpen-09.pdf p.16			2026-12-01	要人確認:H2 自信 a=chu b=chu
 7b6699f59878ab9d	hyo	honpen-09-p18#1	hyo.hyo	■文化財を支える人材育成に関する措置一覧【育む】	17行×13列	f0792dbd1b652711		honpen-09.pdf p.18			2026-12-01	要人確認:H2 自信 a=takai b=chu
 59d65006dac933f0	hyo	honpen-09-p20#1	hyo.hyo	■多様な主体が関わる推進体制の構築に関する措置一覧【整える】	9行×13列	61e39a62e00d5c28		honpen-09.pdf p.20			2026-12-01	要人確認:H2 自信 a=takai b=chu
+b0ab2d0a05d068ce	hyo	shiryo-p67#1	hyo.hyo	１）アンケート調査の概要	5行×2列	38a04d4ffce662b3		shiryo.pdf p.67	✓	auto:ai	2026-12-02	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+3afcc92ea9cc4533	hyo	shiryo-p67#2	hyo.graph	地域で管理している文化財について（回答割合）	欄なし			shiryo.pdf p.67	✓	auto:ai	2026-12-02	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+82f57e13d20b90d8	hyo	shiryo-p67#3	hyo.hyo	文化財の保存管理の現状と課題	6行×3列	61872156787d59e5		shiryo.pdf p.67	✓	auto:ai	2026-12-02	要人確認:H4 欄 18

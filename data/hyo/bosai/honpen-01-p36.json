@@ -1,0 +1,117 @@
+{
+ "schema": 1,
+ "id": "bosai",
+ "file": "honpen-01.pdf",
+ "page": 36,
+ "hyo": [
+  {
+   "n": 1,
+   "shurui": "zu",
+   "kihyo": "ai2",
+   "dai": "",
+   "ue_no_midashi": "",
+   "tani": "",
+   "midashi_gyo": 0,
+   "midashi_retsu": 0,
+   "masu": [],
+   "ketsugo": [],
+   "chu": [],
+   "ichi": [
+    0.2,
+    0.14,
+    0.89,
+    0.36
+   ],
+   "tsuzuku": false,
+   "tsuzuki": false,
+   "yomenai": [
+    "地図2枚（大正 2 年 10 月 2～3 日の降水量の分布(左)、大正 2 年 10 月 2～4 日の台風の経路(右)。題は図の右の説明の字"
+   ],
+   "kakushin": [
+    "takai",
+    "takai"
+   ],
+   "note": [
+    {
+     "shu": "ji",
+     "ran": "dai",
+     "a": "",
+     "b": "大正 2 年 10 月 2～4 日の台風の経路(右)",
+     "saiyo": ""
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "shurui": "zu",
+   "kihyo": "yojin",
+   "dai": "大正 2 年 10 月 2～3 日の降水量の分布(左)",
+   "ue_no_midashi": "",
+   "tani": "",
+   "midashi_gyo": null,
+   "midashi_retsu": null,
+   "masu": [],
+   "ketsugo": [],
+   "chu": [],
+   "ichi": [
+    0.21,
+    0.15,
+    0.41,
+    0.36
+   ],
+   "tsuzuku": false,
+   "tsuzuki": false,
+   "yomenai": [],
+   "kakushin": [
+    "",
+    "takai"
+   ],
+   "note": [
+    {
+     "shu": "katachi",
+     "a": "(この読みに無い)",
+     "b": "zu・0行×0列・見出し0行0列"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "shurui": "hyo",
+   "kihyo": "yojin",
+   "dai": "[大正 2 年 10 月の台風による主な被害]",
+   "ue_no_midashi": "",
+   "tani": "",
+   "midashi_gyo": 1,
+   "midashi_retsu": null,
+   "masu": [],
+   "ketsugo": [],
+   "chu": [],
+   "ichi": [
+    0.14,
+    0.49,
+    0.85,
+    0.74
+   ],
+   "tsuzuku": false,
+   "tsuzuki": false,
+   "yomenai": [
+    "表は原典に画像として埋め込まれており、取り出した文字のファイルに表の中の字が無い（題だけがある）ため、欄の字を起こさなかった",
+    "画像で見える列は 項目・町村名・箇所数・延長（間）・破損の程度・備考 の6列、見出しの行1行と、堤防1行・橋梁8行・道路6行の15行",
+    "表は画像として貼られており、取り出した文字のファイルに表の字が無いため、欄の字を写せない（masu は空にした）",
+    "画像では、列は 項目・町村名・箇所数・延長（間）・破損の程度・備考 の6列、行は 堤防1・橋梁7・道路6 の14行に見える"
+   ],
+   "kakushin": [
+    "hikui",
+    "hikui"
+   ],
+   "note": [
+    {
+     "shu": "katachi",
+     "a": "hyo・0行×0列・見出し1行2列",
+     "b": "hyo・0行×0列・見出し1行1列"
+    }
+   ]
+  }
+ ],
+ "sonota": []
+}

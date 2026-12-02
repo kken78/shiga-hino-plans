@@ -2,5 +2,11 @@ key	tab	block_no	btype	block_label	label	value	unit	source	checked	reviewer	date
 # 資料の表の台帳(PLAN_SCHEMA §14.7)。1表1行。auto:ai は「読み手2人がページの画像と文字を読み、読みが同じで、字が原典の文字にある」の意。人の確認は reviewer が人の名前の行だけ。
 04a709a091b39f6f	hyo	gaiyo-p2#1	hyo.hyo	緑被現況調査	6行×9列	f76a098f52bc0cdd		gaiyo.pdf p.2	✓	auto:ai	2026-12-01	要人確認:H4 欄 54
 09934e2f96b806f0	hyo	gaiyo-p2#2	hyo.hyo	緑地現況調査	3行×7列	9fb3251007e4bd59		gaiyo.pdf p.2	✓	auto:ai	2026-12-01	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+a3fc14392a3bf57c	hyo	honpen-p19#1	hyo.hyo	表３ 日野町都市計画マスタープランにおける緑に関する方向性	3行×2列	565a20cff27b8a52		honpen.pdf p.19			2026-12-02	要人確認:H2 自信 a=chu b=takai
+7da436b5b650736c	hyo	honpen-p19#2	hyo.zu	【将来都市構造】	欄なし			honpen.pdf p.19	✓	auto:ai	2026-12-02	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+8857ee0b4053dbac	hyo	honpen-p38#1	hyo.hyo	表１０ 都市公園一覧	7行×9列	99a070d1fbc2cfb2		honpen.pdf p.38	✓	auto:ai	2026-12-02	要人確認:H4 欄 63
+f868524ddbf9a119	hyo	honpen-p38#2	hyo.zu	図 18 都市公園の分布	欄なし			honpen.pdf p.38	✓	auto:ai	2026-12-02	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+be2849f1dc8bd628	hyo	honpen-p51#1	hyo.hyo	表 21 撮影年月日及びスペクトルバンドコンビネーション	6行×3列	edf04c2620ac1efd		honpen.pdf p.51	✓	auto:ai	2026-12-02	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+33a3a60dbd654778	hyo	honpen-p51#2	hyo.hyo	表 22 緑被面積及び割合	欄なし			honpen.pdf p.51			2026-12-02	要人確認:H1 採っていない
 b649102295555301	hyo	honpen-p53#1	hyo.hyo	表 23 緑地面積	39行×9列	5e150a165f16768d		honpen.pdf p.53			2026-12-01	要人確認:H2 自信 a=chu b=takai
 a56cf6415e8ba17b	hyo	honpen-p53#2	hyo.hyo	表 24 緑地割合	3行×7列	60f923a01e4d9b7e		honpen.pdf p.53			2026-12-01	要人確認:H1 moji_nashi 3

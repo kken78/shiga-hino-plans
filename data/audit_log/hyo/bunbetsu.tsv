@@ -1,0 +1,4 @@
+key	tab	block_no	btype	block_label	label	value	unit	source	checked	reviewer	date	note
+# 資料の表の台帳(PLAN_SCHEMA §14.7)。1表1行。auto:ai は「読み手2人がページの画像と文字を読み、読みが同じで、字が原典の文字にある」の意。人の確認は reviewer が人の名前の行だけ。
+47949b8a59b65fd1	hyo	honpen-p4#1	hyo.hyo		3行×6列	29edf5eae39e92ce		honpen.pdf p.4	✓	auto:ai	2026-12-02	2人の読みが同じで、欄の字が原典の文字にある。人の確認は未了
+fb493a48fcf8d7bc	hyo	honpen-p6#1	hyo.hyo		29行×11列	28d3dcb1479aaa54		honpen.pdf p.6	✓	auto:ai	2026-12-02	要人確認:H4 欄 319

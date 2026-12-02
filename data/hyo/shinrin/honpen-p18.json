@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "id": "shinrin",
+ "file": "honpen.pdf",
+ "page": 18,
+ "hyo": [
+  {
+   "n": 1,
+   "shurui": "hyo",
+   "kihyo": "ai2",
+   "dai": "",
+   "ue_no_midashi": "（１） 区域の設定",
+   "tani": "",
+   "midashi_gyo": 1,
+   "midashi_retsu": 1,
+   "masu": [
+    [
+     "対象鳥獣の種類",
+     "森林の区域",
+     "面積（ｈａ）"
+    ],
+    [
+     "ニホンジカ",
+     "1001 林班 ～ 1139 林班",
+     "６,１００ｈａ"
+    ],
+    [
+     "計",
+     "",
+     "６,１００ｈａ"
+    ]
+   ],
+   "ketsugo": [],
+   "chu": [],
+   "ichi": [
+    0.125,
+    0.7,
+    0.84,
+    0.77
+   ],
+   "tsuzuku": false,
+   "tsuzuki": false,
+   "yomenai": [],
+   "kakushin": [
+    "takai",
+    "takai"
+   ],
+   "note": []
+  }
+ ],
+ "sonota": []
+}

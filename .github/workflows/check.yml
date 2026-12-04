@@ -77,6 +77,9 @@ jobs:
           git clone --depth 1 https://github.com/kken78/hino-portal.git /tmp/hino-portal
           python3 /tmp/hino-portal/shared/check.py --fonts --hyoki docs/index.html docs/plans/*.html
 
+      - name: 更新情報の行(updates.tsv)の形(hino-portal の tools/updates.py --lint・hino-portal DESIGN.md 2.6)
+        run: python3 /tmp/hino-portal/tools/updates.py --lint updates.tsv
+
       - name: 出力検証とデザインシステムの静的検査(validate.mjs・ゲートA)
         run: node tools/validate.mjs docs/index.html docs/plans/*.html
 

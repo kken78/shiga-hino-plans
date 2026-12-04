@@ -47,6 +47,8 @@ python3 tools/build.py                                   # 5) ハブへ登録・
 # 6) build/audit/<id>.tsv を原典PDFと人が突合（検収）
 ```
 
+計画を追加したときなど、見る人に関わる更新のプルリクエストでは、`updates.tsv` の先頭（見出し行のすぐ下）に、date を空にして「〜を追加しました。」の形の行を足します（ポータルのトップの「更新情報」に出ます。hino-portal DESIGN.md 2.6）。
+
 `sources_raw/`（原典PDF置き場）はリポジトリに含めていません。
 
 ページの上の共通の見出し・分野のナビ・ページの一覧と、フッターは、日野町データポータルの共通の部品で、`templates/portal/` は hino-portal の `shared/` の正本の写しです（DESIGN.md ADR-12）。正本と同じかは `python3 <hino-portal のフォルダ>/shared/check.py docs/index.html docs/plans/*.html` で確かめます（CI でも実行します）。

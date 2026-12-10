@@ -58,6 +58,8 @@ MARGIN = 0.01            # 画像の切り出しの余白(ページの幅と高�
 GAZO_MAX_BYTES = 150 * 1024
 GAZO_MAX_W = 1200
 YAJIRUSHI = re.compile(r"^\s*矢印の字\s*[:：]\s*")
+YOMITE = ("a", "b", "hito")   # yajirushi の読み手。hito は依頼者が原典の表の画像で確かめた読み(§14.2)
+YAJIRUSHI_HITO = re.compile(r"^矢印の字：(.+)（([^（）]+)）$")   # hito の ji の形(§14.2)
 
 TOP_KEYS = ["schema", "id", "file", "page", "hyo", "sonota"]
 HYO_KEYS = ["n", "shurui", "kihyo", "dai", "ue_no_midashi", "tani", "midashi_gyo", "midashi_retsu", "masu", "ketsugo",
@@ -513,6 +515,8 @@ def validate(d, pid, file, page, pt):
         for x in h["note"]:
             if not isinstance(x, dict) or x.get("shu") not in NOTE_KEYS or set(x) - {"shu"} != NOTE_KEYS[x["shu"]]:
                 errs.append(f"{e}: note の形が違う: {x}")
+            elif x["shu"] == "yajirushi":
+                errs += [f"{e}: {m}" for m in check_yajirushi(x, m)]
         for k in ("dai", "ue_no_midashi", "tani"):
             if not isinstance(h[k], str):
                 errs.append(f"{e}: {k} が字でない")
@@ -525,6 +529,22 @@ def validate(d, pid, file, page, pt):
         if bad:
             errs.append(f"{e}: 原典の文字に無い欄 {len(bad)}: {bad[:3]}")
     return errs
+
+
+def check_yajirushi(x, masu):
+    """note の yajirushi の yomite と、hito の ji の形(§14.2)。誤りの文の並び。"""
+    if x["yomite"] not in YOMITE:
+        return [f"yajirushi の yomite が {x['yomite']!r}(a・b・hito のどれか)"]
+    if x["yomite"] != "hito":
+        return []
+    m = YAJIRUSHI_HITO.match(x["ji"] if isinstance(x["ji"], str) else "")
+    if not m:
+        return [f"hito の yajirushi の ji が「矢印の字：<字>（<年度>から<年度>）」の形でない: {x['ji']!r}"]
+    nendo = m.group(2).split("から")
+    ran = {c for r in (masu or []) for c in r}
+    if len(nendo) > 2 or any(not v or v not in ran for v in nendo):
+        return [f"hito の yajirushi の年度の字が、表の masu の欄に無い: {x['ji']!r}"]
+    return []
 
 
 def load_all():
@@ -656,15 +676,28 @@ def find_yomi(folder):
 
 
 def keep_hito(new_hyo, old):
-    """前のファイルの hito の表を残す(n が同じ位置に)。"""
+    """前のファイルの hito の表を残す(n が同じ位置に)。hito でない表の、yomite が hito の yajirushi(依頼者が確かめた
+    矢印の読み)は、取り込み直した同じ n の表の note の終わりに残す(§14.6)。"""
     if not old:
         return new_hyo
     oh = {h["n"]: h for h in old.get("hyo", []) if h.get("kihyo") == "hito"}
-    if not oh:
+    oy = {h["n"]: [x for x in h.get("note", []) if x.get("shu") == "yajirushi" and x.get("yomite") == "hito"]
+          for h in old.get("hyo", []) if h.get("kihyo") != "hito"}
+    oy = {n: v for n, v in oy.items() if v}
+    if not oh and not oy:
         return new_hyo
-    if max(oh) > len(new_hyo):
-        raise Stop(f"{old['id']}/{old['file']} p.{old['page']}: 人の確認の表の番号 {max(oh)} が、取り込み直した表の数を超える")
-    return [oh.get(h["n"], h) for h in new_hyo]
+    top = max(list(oh) + list(oy))
+    if top > len(new_hyo):
+        raise Stop(f"{old['id']}/{old['file']} p.{old['page']}: 人の確認の表か矢印の読みの番号 {top} が、取り込み直した表の数を超える")
+    out = []
+    for h in new_hyo:
+        if h["n"] in oh:
+            out.append(oh[h["n"]])
+            continue
+        if h["n"] in oy:
+            h = {**h, "note": [x for x in h["note"] if not (x["shu"] == "yajirushi" and x["yomite"] == "hito")] + oy[h["n"]]}
+        out.append(h)
+    return out
 
 
 def dump(d):
@@ -1052,9 +1085,10 @@ def load_all_keys():
 # ---------------------------------------------------------------- 道具の検査
 
 def selftest():
-    ng = []
+    ng, kazu = [], [0]
 
     def ok(cond, what):
+        kazu[0] += 1
         if not cond:
             ng.append(what)
 
@@ -1132,10 +1166,26 @@ def selftest():
     hy, _ = compare_page({"hyo": [cp(), big]}, {"hyo": [cp(), big]}, pt)
     rows = ledger_rows("x", [("f.pdf", 1, {"hyo": hy})])
     ok([r_["note"].startswith(FOCUS + "H4") for r_ in rows] == [False, True], "15 H4")
+    # 16 依頼者が確かめた矢印の読み(yomite hito): 形が合えば通り、年度の字が masu に無いか yomite が違えば止まる
+    tm = [["スケジュール", "令和６年度", "令和 10 年度"], ["", "", ""]]
+    ok(check_yajirushi({"shu": "yajirushi", "ji": "矢印の字：再編（継続）（令和６年度から令和 10 年度）", "yomite": "hito"}, tm) == []
+       and check_yajirushi({"shu": "yajirushi", "ji": "矢印の字：検討（令和６年度）", "yomite": "hito"}, tm) == [], "16 hito の矢印を通す")
+    ok(check_yajirushi({"shu": "yajirushi", "ji": "矢印の字：検討（令和10年度）", "yomite": "hito"}, tm) != []
+       and check_yajirushi({"shu": "yajirushi", "ji": "矢印の字：検討", "yomite": "hito"}, tm) != []
+       and check_yajirushi({"shu": "yajirushi", "ji": "矢印の字：検討（令和６年度）", "yomite": "c"}, tm) != [], "16 形の違う矢印で止まる")
+    # 17 取り込み直し: hito の表は残し、ai2 の表の hito の矢印の読みは同じ n の表に残す
+    hy, _ = compare_page({"hyo": [cp(), cp()]}, {"hyo": [cp(), cp()]}, pt)
+    old = {"id": "x", "file": "f.pdf", "page": 1, "hyo": json.loads(json.dumps(hy))}
+    old["hyo"][0]["kihyo"] = "hito"; old["hyo"][0]["masu"][0][0] = "人"
+    hy_y = {"shu": "yajirushi", "ji": "矢印の字：検討（R5）", "yomite": "hito"}
+    old["hyo"][1]["note"].append(hy_y)
+    new = keep_hito(json.loads(json.dumps(hy)), old)
+    ok(new[0]["kihyo"] == "hito" and new[0]["masu"][0][0] == "人" and new[1]["kihyo"] == "ai2" and new[1]["note"] == [hy_y],
+       "17 取り込み直しで人の確認を残す")
     if ng:
         print("selftest: 合わない " + "、".join(ng))
         return 1
-    print("selftest: 17 項目すべて合う")
+    print(f"selftest: {kazu[0]} 項目すべて合う")
     return 0
 
 

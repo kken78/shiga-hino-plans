@@ -26,7 +26,7 @@
 ### 計画別ダッシュボード（41計画）
 
 - `docs/plans/<id>.html` に、43計画のうち41計画のダッシュボードがあります（例：第3期 日野町子ども・子育て支援事業計画 `docs/plans/kodomo.html`）。全データに出典を併記しています。
-- 原典との照合は4段で行っています（段1 プログラム、段2 AI（2回）、段3 文章の点検、段4 人による確認）。2026年11月6日時点で、41計画とも段1〜3が済み、残っているのは段4（人による確認）です。段4まで済んだ計画は10計画です。
+- 原典との照合は4段で行っています（段1 プログラム、段2 AI（2回）、段3 文章の点検、段4 人による確認）。2026年12月11日時点で、41計画とも段1〜3が済み、残っているのは段4（人による確認）です。段4まで済んだ計画は10計画です（このうち kyoiku4・security の2計画は、数値のブロックが無く、照合表の行がありません）。
 
 ## 🛠️ ローカルでの確認
 
@@ -42,10 +42,19 @@
 #    PLAN_SCHEMA.md に従って data/plans/<id>.json を起票
 python3 tools/validate_schema.py data/plans/<id>.json   # 2) スキーマ検証
 python3 tools/render_plan.py <id>                        # 3) 描画＋照合表生成
-node   tools/validate.mjs docs/plans/<id>.html           # 4) 出力検証
-python3 tools/build.py                                   # 5) ハブへ登録・再生成
-# 6) build/audit/<id>.tsv を原典PDFと人が突合（検収）
+node   tools/validate.mjs docs/plans/<id>.html           # 4) 出力検証（ゲートA）
+node   tools/check_mobile.mjs docs/plans/<id>.html       #    実ブラウザでの表示検査（ゲートB。Playwright が要る。CI でも実行）
+python3 tools/build.py                                   # 5) manifest に dashboard を足してハブを再生成
+node   tools/validate.mjs docs/index.html
+# 6) 検収（4段。DESIGN.md ADR-7 補遺 L）
+python3 tools/audit_autocheck.py <id> --apply            #    段1 プログラムによる照合（原典PDFが要る）
+python3 tools/audit_autocheck.py <id> --ai-items         #    段2 AI 2人による照合の設問 → --ai-record で取り込み、--select で要人確認の行を選ぶ
+#                                                             段3 文章の点検（指摘は data/source_issues/<id>.tsv）
+python3 tools/audit_worksheet.py <id> --focus            #    段4 人による確認（要人確認の行だけのワークシート → --import）
+python3 tools/audit_autocheck.py <id> --status           #    完了の判定
 ```
+
+手順の詳しい説明（段2の取り込み、スマホでの確認ページ `tools/audit_review.py`、台帳を変えたあとの作り直しなど）は CLAUDE.md の「新しい計画を1本追加する定型フロー」にあります。
 
 計画を追加したときなど、見る人に関わる更新のプルリクエストでは、`updates.tsv` の先頭（見出し行のすぐ下）に、date を空にして「〜を追加しました。」の形の行を足します（ポータルのトップの「更新情報」に出ます。hino-portal DESIGN.md 2.6）。
 

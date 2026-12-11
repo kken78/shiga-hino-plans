@@ -255,8 +255,11 @@ for f in <OCRが必要なファイルの stem>; do pdftoppm -r 300 -gray -png $d
 hino-context(論点ノートの作り直し。2026-11)も、このリポジトリを `inputs.lock.json` で固定したコミットで読むだけで、書き込まない。
 計画のメタデータ(`data/meta/`。PLAN_SCHEMA §13・DESIGN.md ADR-19)は、hino-context が論点に載せる町の資料の並びを決めるのに読む。
 下の事前に知らせる変更は、hino-context にも同じく知らせる(hino-context のリポジトリに書くのではなく、依頼者に知らせる)。
-このリポジトリを読むだけで、書き込まない。読んでいるのは `data/manifest.json`・`data/plans/*.json`・`data/sources_index.tsv`・
-`sources_raw/<id>/` の原典PDF で、読む版は特定のコミットに固定している(2026-10-19 時点は 43edc96)。
+このリポジトリを読むだけで、書き込まない。読むファイルと版は、それぞれのリポジトリの `inputs.lock.json` で固定している
+(2026-12-11 の確認。hino-ronten は ae24c58〔2026-11-07〕で、`data/manifest.json`・`data/plans/*.json`・`data/sources_index.tsv`・
+`data/fuhyo/fuhyo-r3〜r8.json`・`data/text/`・`data/text_raw/` を読む。hino-context は 4121cad で、`data/plans/*.json`・`data/sources_index.tsv`・
+`data/text/`・`data/text_raw/`・`data/audit_log/*.tsv`・`data/fuhyo/`・`data/meta/`・`data/hyo/`・`data/hyo_gazo/` を読む)。
+このほか、hino-ronten は `sources_raw/<id>/` の原典PDF を読む(lock の外)。
 原典の文字 `data/text/`・`data/text_raw/`(PLAN_SCHEMA §10・DESIGN.md ADR-10。2026-10-26 に依頼者が決めた。2026-10-26 に入れた。PR #78)を作ったあとは、
 hino-ronten は計画の文の引用をそれで照らす(計画の JSON の文は平易に書き直したものがあり、引用の照らし先にしない)。
 
@@ -291,7 +294,9 @@ hino-ronten は計画の文の引用をそれで照らす(計画の JSON の文�
 - [x] 原典の文字(`data/text/`・`data/text_raw/`。PLAN_SCHEMA §10)を、台帳の PDF の行すべて(41計画と附表)について作ること。
   hino-ronten は、計画の文の引用の照らし先を計画の JSON から原典の文字に替える(hino-ronten の LINK_SCHEMA §13.1・§15.1 の改定)。
   2026-10-26 に済んだ(文書 PR #76、道具 PR #77、データと youho の前の版 PR #78。台帳の PDF の行140と、youho の令和7年3月策定の版
-  `honpen-202503`)。**hino-ronten にはまだ知らせていない**
+  `honpen-202503`)。その後、附表 令和3〜7年度の行を足し、台帳の PDF の行は146になった(2026-12-11)。
+  hino-ronten に知らせたかどうかの記録は、このリポジトリには見つからない(2026-12-11 の調査。hino-ronten の Issue は読めなかった)。
+  hino-ronten の `inputs.lock.json`(ae24c58)は `data/text/`・`data/text_raw/` を読んでいる
 
 ## 抽出時の判断基準
 
@@ -328,7 +333,7 @@ hino-ronten は計画の文の引用をそれで照らす(計画の JSON の文�
 - 相対年度表記(本年度・今年度・来年度)を書く
 - 計画JSONに色やスタイルを書く(`theme`・系列の `c` は廃止。DESIGN.md ADR-13)
 
-## 現状の実装状態(2026-10-19 更新)
+## 現状の実装状態(2026-12-12 更新)
 
 **生成の流れ**: `data/plans/<id>.json` → `validate_schema.py` → `render_plan.py`(計画ページ `docs/plans/<id>.html` と
 照合表 `build/audit/<id>.tsv`)→ `validate.mjs`(ゲートA)・`check_mobile.mjs`(ゲートB)。ハブ `docs/index.html` は
@@ -345,7 +350,16 @@ manifest には載せない)。
 **トークン**: 構造トークン(`--ink`/`--line`/`--card`)は `templates/tokens.css` を単一正典とし、`tools/tokens.py`
 (load_tokens/apply_tokens)が render_plan.py / build.py 経由で各ページへ値を入れる(DESIGN.md ADR-6 移行A)。
 
-**検収**(DESIGN.md ADR-7・補遺 L・補遺 M): 台帳 `data/audit_log/<id>.tsv` が検収状態の真実の源(41計画すべてにある)。
+**計画の JSON の外のデータ**(manifest に載せない。画面の計画ページは作らない):
+- 当初予算の附表「主な事業」(PLAN_SCHEMA §9): `data/fuhyo/fuhyo-r3〜r8.json`(令和3〜8年度。事業は計1,031。6年度とも検収が完了)
+- 公共施設等総合管理計画の施設概要の表(PLAN_SCHEMA §12・ADR-17): `data/shisetsu/kokyo-kanri-202203.json`(99施設、表21。道具 `tools/shisetsu.py`。
+  PR #104〜#106)。照合表658行は全部が未検収
+- 計画のメタデータ(PLAN_SCHEMA §13・ADR-19): `data/meta/<id>.json`(項目464。道具 `tools/keikaku_meta.py`。照合の一覧 `build/meta/`)
+- 資料の表(PLAN_SCHEMA §14・ADR-20): `data/hyo/<計画id>/<ファイル名>-p<ページ>.json`(255ページ、表・グラフ・図484)と画像 `data/hyo_gazo/`(465枚)。
+  道具 `tools/shiryo_hyo.py`。一覧 `build/hyo/ichiran.tsv`
+
+**検収**(DESIGN.md ADR-7・補遺 L・補遺 M): 台帳 `data/audit_log/<id>.tsv` が検収状態の真実の源(41計画すべてにある。kyoiku4・security は
+照合表の行が無いので0行。附表6年度と施設概要の表にもある。メタデータは `data/audit_log/meta/`、資料の表は `data/audit_log/hyo/`)。
 照合表は8列(補遺 E)で、突合キーは内容ハッシュ。値が変われば、その行は未検収へ戻る。段1〜4は上の定型フロー 6。
 - `tools/audit_autocheck.py`: 段1の機械照合・`--selftest`・段2の設問と取り込み・H2/H4 の選定・`--status`。
   出典の PDF ページは `sources[].pdf_page_offset`(差が途中で変わる原典は `pdf_page_offsets`)で換算する
@@ -407,7 +421,7 @@ text_method(原典の文字を作った道具。空欄は作っていない行)/
   台帳・JSON・検収の台帳・原典の文字は変えない。`keepalive.yml` が毎月1日に定期実行を有効化し直す。手元では
   `python3 tools/watch_sources.py`(約4分)。Issue が来たときの手順は README「町のサイトの巡回」
 
-### 残タスク(2026-11-09 更新)
+### 残タスク(2026-12-12 更新)
 
 **いまの状態**: 43計画のうち41計画にダッシュボードがある(kanbatsu・chiiki-nogyo は文書が公開されていないので作らない。
 2026-10-10、依頼者の判断。ハブのカードは残す)。41計画とも段1〜3が済み、段3の指摘の扱い(H3)も全件決まった(未判断0件)。
@@ -415,7 +429,10 @@ text_method(原典の文字を作った道具。空欄は作っていない行)/
 `python3 tools/audit_autocheck.py <id> --status` で確かめる。
 
 **依頼者の確認・判断が要るもの**
-- [ ] 段4(人による確認)。kokudoriyou・partner・toshimaster の取り込みは PR #62。
+- [ ] 段4(人による確認)。kokudoriyou・partner・toshimaster の取り込みは PR #62。2026-12-11 の数(台帳と `--status` で数えた):
+  41計画の台帳 15,668行のうち、要人確認の未了は922行(H1 153・H2 106・H4 663)で、31計画に残る。`--status` が完了の計画は10
+  (jisshi・kodomo・kokudoriyou・kokyo-kanri・koutsu・partner・senryaku2・sogo6 と、台帳が0行の kyoiku4・security)。
+  この数は 2026-11-06(DESIGN.md ADR-11)から変わっていない。
 - [ ] 外した画像12枚(DESIGN.md ADR-9)の下図・写真の出どころを担当課に確かめ、問題がないと分かったものから asset を戻す。
 - [ ] 判断待ち(原典は確かめ済み):
   - taishin の耐震化の目標タブのカード「耐震性不十分 2,040戸」の時点(原典 p.13 では H37年度末の推計。カードは「H27年度」)。
@@ -424,7 +441,7 @@ text_method(原典の文字を作った道具。空欄は作っていない行)/
     題は照合表のブロック名なので、変えるとこの図の16行が未検収に戻る
   - youho の2表・bunkazai の1表で、数値の列どうしを並べ替えたこと(PR #58)
   - 計画をまたぐ見た目の2点(目標比の棒、増減の矢印の色)は、2026-11-08 に DESIGN.md ADR-14 で色をやめた(目標比の棒は藍、矢印は色なし)
-  - 表の負の値の「▲」(会計の表記)。2026-11-08 に増減の印を hino-portal DESIGN.md 3.3 に合わせ(負の値に △、正に印なし、向きは文言。DESIGN.md ADR-14 の改定)、「▲ 増」は無くなった。表は原典の字のままとするが、レンダラーは表の負の値をすべて「▲」で出しており、原典が「-」の表(jyuseikatsu・kyoryo など)もある。表ごとに原典の字にするかどうか
+  - 表の負の値の「▲」(会計の表記)。2026-11-08 に増減の印を hino-portal DESIGN.md 3.3 に合わせ(負の値に △、正に印なし、向きは文言。DESIGN.md ADR-14 の改定)、「▲ 増」は無くなった。2026-11-09 の ADR-14 改定2 で、レンダラーは表の負の値を「△＋絶対値」で出すようにし、原典の印(▲・△・-)は写さない(原典の字を見せたい表は、セルを文字列で持つ)。原典が「-」の表(jyuseikatsu・kyoryo など)もある。表ごとに原典の字にするかどうか(判断の記録は見つからない)
   - jisshi: 政策の見出しと分野の見出しが同じ見た目で続く点、事業名「滋賀県６町」の全角の「６」(原典は半角)
   - partner の manifest の期間(いまは後期計画の R6〜R10。全体は2019年からの10年間。保留中)
 - [ ] 段3の原典の誤りの指摘を、43計画が片付いたあとで町へ一式で提供する(それまでは個別に伝えない)。
@@ -436,13 +453,16 @@ text_method(原典の文字を作った道具。空欄は作っていない行)/
   - OCR の下書き(`data/ocr/`。PLAN_SCHEMA §10.4): いまは作らない。hino-ronten で sogo6 などを引く必要が出たときに依頼者が決める
 
 **作業として残っているもの**
-- [ ] 資料の表(PLAN_SCHEMA §14・DESIGN.md ADR-20。2026-12-01 に文書と道具を入れた)。`data/hyo/pages.tsv` の198ページ
-  (試しの10ページと束01〜21)を取り込んだ(表296・グラフ77・図12。数は `build/hyo/ichiran.tsv`)。残っていること:
-  - 人の確認(H1・H2 と、H4 の数を取りまとめ役が決めてから H4)。分かれた所の一覧は `<場所>/wakare.tsv`。
+- [ ] 資料の表(PLAN_SCHEMA §14・DESIGN.md ADR-20。2026-12-01 に文書と道具を入れた)。`data/hyo/pages.tsv` の255ページ
+  (28計画。2026-12-01 の198ページ、12-02 の55ページ、12-03 の2ページ)を取り込んだ(表383・グラフ82・図19、計484。数は `build/hyo/ichiran.tsv`)。
+  人の確認が済んだのは14表(koutsu)。残っていること:
+  - 人の確認。2026-12-11 の数(台帳の note と kihyo で数えた)は、確認待ち162表(H1 66〔yojin 22 を含む〕・H2 62・H4 34)。
+    H4 の数は案(資料ごとに1表。`tools/shiryo_hyo.py` の `H4_KAZU`。PLAN_SCHEMA §14.7)のまま、道具が34表に印を付けている。
+    分かれた所の一覧は `<場所>/wakare.tsv`(リポジトリの外。2026-12-11 の調査の環境には無かった)。
     2026-12-11 に、koutsu の工程の表(39〜45ページ)の yojin の14表を依頼者が確かめて hito にし、同じページの ai2 の5表の矢印の期間も確かめた
     (PLAN_SCHEMA §14.5・14.7)。採れていない表(yojin)は、残り22(11計画。koutsu は p16-3・p22-2 の2)。
-  - 画像の切り出し(`--gazo`。原典の PDF のある PC で)と、`zu` のうち切り出してよいものの判断(人)。
-  - 計画の JSON の table ブロックと、採った表の値が合わないもの(作業の報告の一覧)を人が見る。
+  - 画像の切り出し(`--gazo`)は、表とグラフの465枚が済んだ(PR #120〜#122)。残りは `zu` 19 のうち切り出してよいものの判断(人。§14.8)。
+  - 計画の JSON の table ブロックと、採った表の値が合わないもの(`python3 tools/shiryo_hyo.py --hikaku` の一覧。2026-12-11 は15ブロック)を人が見る。
   - hino-context・hino-ronten への連絡(事前に知らせる変更の10)。
 - [ ] 計画のメタデータ(PLAN_SCHEMA §13・DESIGN.md ADR-19。2026-11-30 に文書と道具を入れた)。材料・束・指示の文は
   `python3 tools/keikaku_meta.py --zairyo`(リポジトリの外の /home/claude/yomi/meta に作る)、取り込みは `--torikomi <束> <a> <b>`、
@@ -455,26 +475,30 @@ text_method(原典の文字を作った道具。空欄は作っていない行)/
   作業ブランチ keikaku-meta-sogo を取り込み、sogo6.json から写した96項目がある(id で指せたもの 15、系列だけ 23。項目は全部で464)。開催の表の行の名前は、道具が
   見出しの会議の名前と引用の回の字から作る形にした(§13.7)。残っていること:
   - 2人の読みが分かれた項目(違いの一覧 /home/claude/yomi/meta/chigai-<束>.tsv。束10〜14 で 133項目。発行者の字の有無だけの違いが多い)を、
-    人が原典で決める(決めた項目は `kihyo: "hito"`)。
+    人が原典で決める(決めた項目は `kihyo: "hito"`)。違いの一覧はリポジトリの外にあり、2026-12-11 の調査の環境には残っていなかった
+    (data/meta には入っていない。いまは `kihyo` が hito の項目は0)。
   - 人が確かめる行の選び方(DESIGN.md ADR-19)と、台帳の人の確認。
   - hino-context・hino-ronten への連絡(事前に知らせる変更の9)。
-- [ ] 公共施設等総合管理計画の施設概要の表(PLAN_SCHEMA §12・DESIGN.md ADR-17。2026-11-09 に文書を入れた)の道具とデータのコミット。
-  道具: validate_schema.py の §12 の検証、`tools/shisetsu.py`(検算・読み替えの列・照合表・段1・誤りを入れたコピー)、検収の道具が `data/shisetsu/` も
-  読む直し、見本 `data/shisetsu/_shisetsutest.json`、check.yml の行。データ: `data/shisetsu/kokyo-kanri-202203.json`(99行)、台帳のベースライン、
-  段1〜3(段1と段2は原典の PDF のある PC で行う)、README のライセンスの表に `data/shisetsu/` を足す。そのあと段4(依頼者)。
+- [ ] 公共施設等総合管理計画の施設概要の表(PLAN_SCHEMA §12・DESIGN.md ADR-17)の検収。文書(PR #104)、道具とデータ(validate_schema.py の §12 の検証、
+  `tools/shisetsu.py`、検収の道具の直し、見本 `data/shisetsu/_shisetsutest.json`、check.yml の行、`data/shisetsu/kokyo-kanri-202203.json`〔99行〕、
+  台帳のベースライン、README のライセンスの表。PR #105)、数の直し(PR #106)は main に入っている。残っていること: 台帳の658行
+  (全部が未検収)の段1〜3(段1と段2は原典の PDF のある PC で行う。段3の記録 `data/source_issues/kokyo-kanri-202203.tsv` はまだ無い)。そのあと段4(依頼者)。
 - [ ] 系列が5つを超えるチャート13枚を分ける(いまは6つめ以降に縞を付けた仮の形。段階6(グラフの描き方)で行う。ADR-14)
 - [ ] 用語の説明(橋の健全度、水道の経営指標など)。原典を見ないと書けないので、原典のある PC で行う。
-- [ ] kodomo と kokyo-kanri の出典 honpen の url が町の掲載ページのままなので、台帳 `data/sources_index.tsv` の本編の PDF の URL に直す
-  (koutsu は ADR-9 の作業で直した)。
-- [ ] README の古い記述(定型フロー)を直す。計画数と kodomo の検収状況は、照合の状況の表示(ADR-11 段B)のプルリクエストで直した。
+- [ ] kodomo と kokyo-kanri の計画の JSON の出典 honpen の url が町の掲載ページのままなので、本編の PDF の URL に直す
+  (台帳 `data/sources_index.tsv` の url はすでに PDF。koutsu は ADR-9 の作業で直した)。
+- [x] README の古い記述(定型フロー)を直す。計画数と kodomo の検収状況は、照合の状況の表示(ADR-11 段B)のプルリクエストで直した。
+  定型フローと数は、2026-12-12 の文書の整理のプルリクエストで直した。
 - [ ] hino-ronten への連絡(「外部の利用者(hino-ronten・hino-context)への連絡」の節):
   - sogo6 の施策体系の構造化が済んだら知らせる(jisshi の構造化と検収は issue #1・#2、附表の構造化と検収は issue #4 で知らせ済み)
-  - 原典の文字(`data/text/`・`data/text_raw/`)と youho の前の版が入ったこと(PR #78)を知らせる。まだ知らせていない
+  - 原典の文字(`data/text/`・`data/text_raw/`)と youho の前の版が入ったこと(PR #78)を知らせる。知らせたかどうかの記録は、このリポジトリには
+    見つからない(hino-ronten の `inputs.lock.json`〔ae24c58〕は `data/text/`・`data/text_raw/` を読んでいる。2026-12-11 の調査)
   - 事業へ直接リンクする仕組み(id とタブ・折りたたみを開く処理)は、hino-ronten で必要と決まったときに別に行う
   - 附表 令和3〜7年度(fuhyo-r3〜r7)の検収の完了と、本文の3事業(fuhyo-r5 b048・fuhyo-r6 b064・fuhyo-r7 b176)の字の直し
     (PR #94)は、hino-ronten の issue #7 で知らせた(2026-11-06)
   - 附表の読みの注(`sic`。PLAN_SCHEMA §9。PR #95)が入ったことは、hino-ronten の issue #8 で知らせた(2026-11-06)
-  - 施設概要の表(PLAN_SCHEMA §12)のデータが入ったら、表の id・key・置き場所を知らせる(hino-ronten の lock を上げるのは hino-ronten の作業)
+  - 施設概要の表(PLAN_SCHEMA §12)のデータが入ったら、表の id・key・置き場所を知らせる(hino-ronten の lock を上げるのは hino-ronten の作業)。
+    データは PR #105 で入った。hino-ronten の `inputs.lock.json`(ae24c58)は `data/shisetsu/` を読んでいない(2026-12-11 の調査)
 - [ ] ハブを幅320pxで見ると、計画カード(`.plan-card.in-band`)のためにページが10px横にずれる(ゲートBは360px以上を検査)。
 - [ ] 論点4 デザイントークン統一の移行B(フォント・見た目の変化): rem 化と本文の底上げ(15→16px 等)。
   移行Aとは別のコミット群にして bisect できるようにする。全計画の再描画と目視が要る。

@@ -169,22 +169,22 @@ bde627e86fba0815	genjo	7	table	離職者の年代別割合（令和6年度）	20
 2134f3b7c46f64f7	genjo	9	table	管理的地位に占める女性職員の割合（令和6年4月1日現在）	男性/人数（人）	35		honpen p.5	✓	auto:ai	2026-10-10	
 0999fedf8020f58d	genjo	9	table	管理的地位に占める女性職員の割合（令和6年4月1日現在）	女性/人数（人）	11		honpen p.5	✓	auto:ai	2026-10-10	要人確認:H4 難しさ5点
 8b6c24afedaacb89	genjo	9	table	管理的地位に占める女性職員の割合（令和6年4月1日現在）	合計/人数（人）	46		honpen p.5	✓	auto:ai	2026-10-10	
-bf810be69a3477c3	genjo	10	chart.stacked100	各役職段階の男女の人数	主監級/男性	5	人	honpen p.5	✓	auto:pdftext	2026-10-10	
-e0910c327902c4bf	genjo	10	chart.stacked100	各役職段階の男女の人数	主監級/女性	0	人	honpen p.5	✓	auto:pdftext	2026-10-10	
-3d410a4a39e08c13	genjo	10	chart.stacked100	各役職段階の男女の人数	課長級/男性	20	人	honpen p.5	✓	auto:pdftext	2026-10-10	
-d26ef0195b520210	genjo	10	chart.stacked100	各役職段階の男女の人数	課長級/女性	5	人	honpen p.5	✓	auto:pdftext	2026-10-10	
-91a20fa91c42ab5a	genjo	10	chart.stacked100	各役職段階の男女の人数	課長補佐級/男性	12	人	honpen p.5	✓	auto:ai	2026-10-10	
-effb590e5cfa395a	genjo	10	chart.stacked100	各役職段階の男女の人数	課長補佐級/女性	11	人	honpen p.5	✓	auto:pdftext	2026-10-10	
-f0b67d098a27ffcc	genjo	10	chart.stacked100	各役職段階の男女の人数	主任級/男性	23	人	honpen p.5	✓	auto:pdftext	2026-10-10	
-de8f175683df5691	genjo	10	chart.stacked100	各役職段階の男女の人数	主任級/女性	15	人	honpen p.5	✓	auto:pdftext	2026-10-10	
-2a8e69eb6f579386	genjo	10	chart.stacked100	各役職段階の男女の人数	主査級/男性	30	人	honpen p.5	✓	auto:pdftext	2026-10-10	
-6f5965f4f45797b4	genjo	10	chart.stacked100	各役職段階の男女の人数	主査級/女性	29	人	honpen p.5	✓	auto:pdftext	2026-10-10	
-504626d0dc5d0543	genjo	10	chart.stacked100	各役職段階の男女の人数	主任主事級/男性	19	人	honpen p.5	✓	auto:ai	2026-10-10	
-174600b72254805f	genjo	10	chart.stacked100	各役職段階の男女の人数	主任主事級/女性	9	人	honpen p.5	✓	auto:pdftext	2026-10-10	
-6e481c02cd8363af	genjo	10	chart.stacked100	各役職段階の男女の人数	主事・主事補級/男性	11	人	honpen p.5	✓	auto:ai	2026-10-10	要人確認:H4 難しさ3点
-3b40720666b03ffb	genjo	10	chart.stacked100	各役職段階の男女の人数	主事・主事補級/女性	27	人	honpen p.5	✓	auto:pdftext	2026-10-10	
-996298a7bdcd9197	genjo	10	chart.stacked100	各役職段階の男女の人数	労務職/男性	5	人	honpen p.5	✓	auto:pdftext	2026-10-10	
-9b1e8f7433255394	genjo	10	chart.stacked100	各役職段階の男女の人数	労務職/女性	9	人	honpen p.5	✓	auto:pdftext	2026-10-10	
+d916edbfeade5691	genjo	10	chart.stacked	各役職段階の男女の人数	主監級/男性	5	人	honpen p.5				
+ee81567faef8385c	genjo	10	chart.stacked	各役職段階の男女の人数	主監級/女性	0	人	honpen p.5				
+efe8a95705bf329a	genjo	10	chart.stacked	各役職段階の男女の人数	課長級/男性	20	人	honpen p.5				
+e0a17e52c3212962	genjo	10	chart.stacked	各役職段階の男女の人数	課長級/女性	5	人	honpen p.5				
+da4c00690a1fd97f	genjo	10	chart.stacked	各役職段階の男女の人数	課長補佐級/男性	12	人	honpen p.5				
+e8680b361f920251	genjo	10	chart.stacked	各役職段階の男女の人数	課長補佐級/女性	11	人	honpen p.5				
+8751b8d2e6754cb7	genjo	10	chart.stacked	各役職段階の男女の人数	主任級/男性	23	人	honpen p.5				
+9b74f55dee7a8d00	genjo	10	chart.stacked	各役職段階の男女の人数	主任級/女性	15	人	honpen p.5				
+c63ab1883e617859	genjo	10	chart.stacked	各役職段階の男女の人数	主査級/男性	30	人	honpen p.5				
+6fc15837d6b6f0ca	genjo	10	chart.stacked	各役職段階の男女の人数	主査級/女性	29	人	honpen p.5				
+9a25061ef196582e	genjo	10	chart.stacked	各役職段階の男女の人数	主任主事級/男性	19	人	honpen p.5				
+2dec33e343f02459	genjo	10	chart.stacked	各役職段階の男女の人数	主任主事級/女性	9	人	honpen p.5				
+50f4eb027ec259b9	genjo	10	chart.stacked	各役職段階の男女の人数	主事・主事補級/男性	11	人	honpen p.5				
+c06523827213c74b	genjo	10	chart.stacked	各役職段階の男女の人数	主事・主事補級/女性	27	人	honpen p.5				
+f8694b525b573c62	genjo	10	chart.stacked	各役職段階の男女の人数	労務職/男性	5	人	honpen p.5				
+516b7877df956f04	genjo	10	chart.stacked	各役職段階の男女の人数	労務職/女性	9	人	honpen p.5				
 68377710e6898529	genjo	11	table	各役職段階に占める女性職員の割合	主監級/男性（人）	5		honpen p.5	✓	auto:pdftext	2026-10-10	
 362bd8c09b923fb3	genjo	11	table	各役職段階に占める女性職員の割合	主監級/女性（人）	0		honpen p.5	✓	auto:pdftext	2026-10-10	
 166558bf602ef4e8	genjo	11	table	各役職段階に占める女性職員の割合	主監級/合計（人）	5		honpen p.5	✓	auto:pdftext	2026-10-10	

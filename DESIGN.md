@@ -1148,11 +1148,16 @@ hino-plans/
 ├── data/
 │   ├── manifest.json       # 43計画のカード情報(現PLANS配列の外出し)
 │   ├── plans/<id>.json     # ダッシュボード化した計画のデータ(真実の源)
+│   ├── sources_index.tsv   # 原典の台帳(原典ファイル1つにつき1行。CLAUDE.md・PLAN_SCHEMA §10)
+│   ├── watch_ignore.tsv    # 町のサイトの巡回で対象外にする URL(README「町のサイトの巡回」)
 │   ├── assets/             # figure用の画像実体
+│   ├── fuhyo/<id>.json     # 当初予算の附表「主な事業」(fuhyo-r3〜r8。PLAN_SCHEMA §9)
+│   ├── shisetsu/<id>.json  # 公共施設等総合管理計画の施設概要の表(ADR-17・PLAN_SCHEMA §12)
+│   ├── source_issues/<id>.tsv # 段3の指摘の記録(ADR-7 補遺 L)
 │   ├── text/<id>/<名前>.txt # 原典の文字(原典 PDF から取り出したまま。ADR-10・PLAN_SCHEMA §10)
 │   ├── text_raw/<id>/<名前>.txt # 原典の文字(PDF の中で書かれた順に取り出したまま。ADR-10・PLAN_SCHEMA §10)
 │   ├── meta/<id>.json      # 計画のメタデータ(根拠・位置づけ・関係・版・策定の経過。ADR-19・PLAN_SCHEMA §13)
-│   ├── audit_log/<id>.tsv  # 検収台帳(検収状態の真実の源。ADR-7)
+│   ├── audit_log/<id>.tsv  # 検収台帳(検収状態の真実の源。ADR-7。計画・附表・施設概要の表)
 │   ├── audit_log/meta/<id>.tsv # 計画のメタデータの台帳(ADR-19・PLAN_SCHEMA §13.9)
 │   ├── hyo/<id>/<ファイル名>-p<ページ>.json # 資料の中の表とグラフ(ADR-20・PLAN_SCHEMA §14)。作る対象は hyo/pages.tsv
 │   ├── hyo_gazo/<id>/       # 表とグラフの部分の画像(ADR-20・PLAN_SCHEMA §14.8)
@@ -1165,7 +1170,18 @@ hino-plans/
 │   ├── validate.mjs        # 既存の出力HTML検証ハーネス(ADR-8 ゲートAを含む)
 │   ├── check_mobile.mjs    # 実ブラウザでの表示検査(ADR-8 ゲートB・Playwright)
 │   ├── build.py            # manifest → ハブ index.html 生成
+│   ├── portal.py           # ポータルの共通の部品をページに写す(ADR-12)
+│   ├── fuhyo.py            # 附表 → 照合表(PLAN_SCHEMA §9)
+│   ├── shisetsu.py         # 施設概要の表の検算・照合表・段1(ADR-17・PLAN_SCHEMA §12)
+│   ├── program_keys.py     # programs の事業に key を付ける
+│   ├── audit_autocheck.py  # 検収の段1・段2の設問と取り込み・要人確認の選定・--status(ADR-7 補遺 L)
 │   ├── audit_worksheet.py  # audit.tsv+台帳 → 検収ワークシート(ADR-7)
+│   ├── audit_index.py      # 全計画の要人確認のワークシートと目次(ADR-7)
+│   ├── audit_review.py     # スマホで段4を行う確認ページ(ADR-7 補遺 M)
+│   ├── check_source_issues.py # 段3の記録の形式の検査
+│   ├── extract_text.py     # 原典の文字を作る(ADR-10)
+│   ├── check_source_text.py # 原典の文字の検証(ADR-10)
+│   ├── watch_sources.py    # 町のサイトの巡回
 │   ├── audit_display.py    # 台帳 → 原典との照合の件数(render_plan と build が共用。ADR-11)
 │   ├── check_audit_display.py # 照合の件数の表示の検査(--status との突き合わせ・--selftest。ADR-11)
 │   ├── keikaku_meta.py     # 計画のメタデータの検証・材料・取り込み・照合の一覧(ADR-19・PLAN_SCHEMA §13)
@@ -1175,10 +1191,15 @@ hino-plans/
 │   ├── shell.css           # 共通CSS(デザイントークン+ブロック+チャート)
 │   ├── tokens.css          # 構造トークンの単一正典(ADR-6)
 │   ├── hub.html            # ハブ shell(build.py の入力・ADR-2)
+│   ├── audit_review.html   # 段4の確認ページの型(ADR-7 補遺 M)
+│   ├── og.svg              # OGP 画像の編集元
+│   ├── portal/             # ポータルの共通の部品(hino-portal shared/ の写し。ADR-12)
 │   └── runtime.js          # 共通ランタイム(タブ切替のみ、~1KB)
-├── build/audit/
-│   ├── <id>.tsv            # 照合表(git管理外でも可)
-│   └── <id>.worksheet.html # 検収ワークシート(生成物・非公開。ADR-7)
+├── build/
+│   ├── audit/<id>.tsv      # 照合表(コミットする。CI が再生成と一致を確かめる)
+│   ├── audit/<id>.worksheet.html # 検収ワークシート(生成物・非公開。ADR-7)
+│   ├── meta/               # 計画のメタデータの照合の一覧(ADR-19)
+│   └── hyo/ichiran.tsv     # 資料の表の一覧(ADR-20)
 └── docs/                   # GitHub Pages 公開ルート
     ├── index.html          # ハブ
     └── plans/<id>.html     # 生成された計画ダッシュボード
@@ -1196,7 +1217,7 @@ hino-plans/
 | 出力検証 | validate.mjs(既存) | JS構文・NaN/undefined属性・ID重複 |
 | 表示の静的検査 | validate.mjs(ADR-8 ゲートA)・hino-portal の shared/check.py --fonts(ADR-15) | SVG内に文字なし・文字サイズはトークンのみ・トークンは14・16・18・20・24・32px のどれか・太さは400・700・800 のどれか(ADR-16) |
 | 表示の実ブラウザ検査 | check_mobile.mjs(ADR-8 ゲートB)・hino-portal の shared/check_mobile.mjs(ADR-15) | 360px/1024pxで文字14px以上・はみ出しなし・ラベルの重なりなし・チャートの高さ1200px以下 |
-| 照合 | build/audit/<id>.tsv | 人がPDFと突合(値・単位・出典ページ) |
+| 照合 | build/audit/<id>.tsv・audit_autocheck.py ほか(ADR-7 補遺 L) | 4段(段1 プログラム、段2 AI 2人、段3 文章の点検、段4 人による確認)で原典と突合(値・単位・出典ページ) |
 | 照合の状況の表示 | render_plan.py・build.py(ADR-11・PLAN_SCHEMA §11) | 台帳から数えた照合の件数を計画ページとハブに出す(手で書かない) |
 
 ---
@@ -1211,6 +1232,8 @@ hino-plans/
 3. **Phase 2(ハブ接続)**: manifest 外出し+`build.py`。モーダルに
    ダッシュボードリンク追加。既存 `<template>` embed を撤去。
 4. **Phase 3(量産)**: 残り37計画をCLAUDE.mdの定型フローで1計画ずつ。
+   (実際には、2026-10-10 に CLAUDE.md の「並行作業」の手順で36計画をまとめて起票した。PR #30〜#43。
+   kanbatsu・chiiki-nogyo は文書が公開されていないので作っていない)
    1計画=1セッション。スキーマ変更が必要になったら必ず
    PLAN_SCHEMA.md を先に更新してから実装する(文書が常に規範)。
 

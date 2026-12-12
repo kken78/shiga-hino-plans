@@ -577,9 +577,6 @@ note の前に次の2列を足す(列は id / file / label / url / bytes / sha25
 - OCR の下書き(10.4)の列 ocr_method・ocr_date を、text_date の後ろ、note の前に足した(2026-12-12)。
 - manifest に載せない計画の原典の行(2026-12-13。senryaku1): ダッシュボードを作らず、外部の利用者が読むためだけに置く計画の原典も、
   計画の id で台帳に載せ、原典の文字(10.1)を作る。計画の JSON(`data/plans/`)とメタデータ(`data/meta/`)は作らない。note にそのことを書く。
-- PDF の URL を確かめられなかった原典(依頼者が保存したファイルから取り込んだものなど)は、url に掲載ページの URL を書き、note の先頭を
-  「PDF の URL は未確認」とする(推し量って URL を作らない)。町のサイトの巡回(`tools/watch_sources.py`)は、この行を原典の確認(sha256 の比較)に使わない。
-  PDF の URL を確かめたら、url をその URL に改め、note の先頭の字を外す。
 - 検証: file が PDF の行には `data/text/` のファイルがあること、text_chars が合うこと、`data/text/` のある行には `data/text_raw/` の
   ファイルもあること、`data/text_raw/` のページの数が合うことを検証する(検証の道具は次の段階で入れる。DESIGN.md ADR-10「次の段階で行うこと」)。
 - 列を足すことと、原典の文字のファイルの置き場所・名前は、外部の利用者 hino-ronten に影響する(CLAUDE.md「外部の利用者(hino-ronten・hino-context)への連絡」)。

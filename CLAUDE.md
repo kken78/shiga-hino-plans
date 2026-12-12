@@ -358,7 +358,9 @@ manifest には載せない)。
 - 計画のメタデータ(PLAN_SCHEMA §13・ADR-19): `data/meta/<id>.json`(項目464。道具 `tools/keikaku_meta.py`。照合の一覧 `build/meta/`)
 - 資料の表(PLAN_SCHEMA §14・ADR-20): `data/hyo/<計画id>/<ファイル名>-p<ページ>.json`(255ページ、表・グラフ・図484)と画像 `data/hyo_gazo/`(465枚)。
   道具 `tools/shiryo_hyo.py`。一覧 `build/hyo/ichiran.tsv`
-- OCR の下書き(PLAN_SCHEMA §10.4・ADR-10。2026-12-12): `data/ocr/<id>/<名前>.txt`(文字の無い原典30ファイル・331ページ。NDLOCR-Lite)と
+- manifest に載せない計画の原典(PLAN_SCHEMA §10.2。2026-12-13): senryaku1(第1期の総合戦略 令和2年3月改定版の本編)。台帳の行と、原典の文字・OCR の下書きだけを持つ
+  (ダッシュボード・計画の JSON・メタデータは作らない)。総合戦略の検証の画面と論点ノートが、計画期間と指標の出どころとして読む。PDF の URL は hino-town-docs の巡回の記録による
+- OCR の下書き(PLAN_SCHEMA §10.4・ADR-10。2026-12-12): `data/ocr/<id>/<名前>.txt`(文字の無い原典31ファイル・360ページ。2026-12-13 に senryaku1 を足した。NDLOCR-Lite)と
   台帳の列 ocr_method・ocr_date。道具 `tools/ocr_text.py`(`--torikomi`・`--kensa`。CI でも `--kensa` を行う)。読み違いを含むので数値の出典に使わず、
   引用には別の読みと一致した所だけを使う
 

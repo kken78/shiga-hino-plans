@@ -575,6 +575,8 @@ note の前に次の2列を足す(列は id / file / label / url / bytes / sha25
 - text_chars(いまある列)は、原典の文字のファイル(`data/text/`)の空白以外の字の数と一致させる。
 - `data/text_raw/` のための列は足さない。text_method・text_chars は `data/text/` の取り出しを指す。
 - OCR の下書き(10.4)の列 ocr_method・ocr_date を、text_date の後ろ、note の前に足した(2026-12-12)。
+- manifest に載せない計画の原典の行(2026-12-13。senryaku1): ダッシュボードを作らず、外部の利用者が読むためだけに置く計画の原典も、
+  計画の id で台帳に載せ、原典の文字(10.1)を作る。計画の JSON(`data/plans/`)とメタデータ(`data/meta/`)は作らない。note にそのことを書く。
 - 検証: file が PDF の行には `data/text/` のファイルがあること、text_chars が合うこと、`data/text/` のある行には `data/text_raw/` の
   ファイルもあること、`data/text_raw/` のページの数が合うことを検証する(検証の道具は次の段階で入れる。DESIGN.md ADR-10「次の段階で行うこと」)。
 - 列を足すことと、原典の文字のファイルの置き場所・名前は、外部の利用者 hino-ronten に影響する(CLAUDE.md「外部の利用者(hino-ronten・hino-context)への連絡」)。
@@ -603,6 +605,10 @@ note の前に次の2列を足す(列は id / file / label / url / bytes / sha25
 - 対象: 台帳の PDF の行のうち、note に「OCRが必要」とある行(sogo6 8、toshimaster 15、shasi-jishin 1、taishin 1、kyoryo 1、kenko-shokuiku4 1、
   nogyo-tamen 2)と、shasi-jyutaku の `zumenn.pdf`(位置図)。計30ファイル・331ページ(2026-12-12 の依頼者の決定)。ほかの行には作らない。
   対象を足すときは、この節を先に改める。
+  - 2026-12-13 に、senryaku1 の `honpen.pdf`(29ページ。3ページ以外は取り出した文字が読めない)を足した(依頼者の決定)。計31ファイル・360ページ。
+  - 取り出した文字が化けている行(取り出した文字に、ひらがな・カタカナ・漢字がほとんど無い行)も、ほかの PDF の行と同じく原典の文字(10.1)を
+    取り出したまま置き(手で直さない)、note に「文字化け(取り出した文字が読めない。OCRが必要)」(一部のページだけなら、そのページ)と書いて、
+    OCR の下書きの対象にする(taishin・kyoryo・kenko-shokuiku4 の `gaiyo.pdf`・sogo6 の `honpen-07.pdf` と同じ扱い)。
 - ページの区切り: 原典の文字(10.1)と同じく、各ページの字のあとに改ページ(`\f`)を置く。n 番目の区切りの前が PDF の n ページ目。
   字の読めないページも、空のページとして区切りを残す。改ページで区切ったページの数は、台帳の pages と同じにする。
 - 作り方: 原典の sha256 が台帳と同じことを確かめてから、各ページを `pdftoppm -r 200 -jpeg`(色はそのまま)で画像にし、NDLOCR-Lite で読む。

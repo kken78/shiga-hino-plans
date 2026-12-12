@@ -356,7 +356,7 @@ manifest には載せない)。
 - 公共施設等総合管理計画の施設概要の表(PLAN_SCHEMA §12・ADR-17): `data/shisetsu/kokyo-kanri-202203.json`(99施設、表21。道具 `tools/shisetsu.py`。
   PR #104〜#106)。照合表658行は全部が未検収
 - 計画のメタデータ(PLAN_SCHEMA §13・ADR-19): `data/meta/<id>.json`(項目464。道具 `tools/keikaku_meta.py`。照合の一覧 `build/meta/`)
-- 資料の表(PLAN_SCHEMA §14・ADR-20): `data/hyo/<計画id>/<ファイル名>-p<ページ>.json`(255ページ、表・グラフ・図484)と画像 `data/hyo_gazo/`(465枚)。
+- 資料の表(PLAN_SCHEMA §14・ADR-20): `data/hyo/<計画id>/<ファイル名>-p<ページ>.json`(260ページ、表・グラフ・図495)と画像 `data/hyo_gazo/`(476枚)。
   道具 `tools/shiryo_hyo.py`。一覧 `build/hyo/ichiran.tsv`
 - manifest に載せない計画の原典(PLAN_SCHEMA §10.2。2026-12-13): senryaku1(第1期の総合戦略 令和2年3月改定版の本編)。台帳の行と、原典の文字・OCR の下書きだけを持つ
   (ダッシュボード・計画の JSON・メタデータは作らない)。総合戦略の検証の画面と論点ノートが、計画期間と指標の出どころとして読む。PDF の URL は hino-town-docs の巡回の記録による
@@ -472,15 +472,15 @@ PLAN_SCHEMA §10.4。2026-12-12 に追加)/ note。
     `python3 tools/audit_autocheck.py tokutei-jigyo --apply` → `--ai-items` → `audit-checker` 2人 → `--ai-record` → `--select` →
     `python3 tools/render_plan.py tokutei-jigyo && python3 tools/build.py && python3 tools/check_audit_display.py`
   - jisshi の事業名「滋賀県６町共同利用システム更新事業」の「６」が、原典の PDF(honpen p.16。PDF の17ページ)の見た目でも全角かの確認
-- [ ] 資料の表(PLAN_SCHEMA §14・DESIGN.md ADR-20。2026-12-01 に文書と道具を入れた)。`data/hyo/pages.tsv` の255ページ
-  (28計画。2026-12-01 の198ページ、12-02 の55ページ、12-03 の2ページ)を取り込んだ(表383・グラフ82・図19、計484。数は `build/hyo/ichiran.tsv`)。
+- [ ] 資料の表(PLAN_SCHEMA §14・DESIGN.md ADR-20。2026-12-01 に文書と道具を入れた)。`data/hyo/pages.tsv` の260ページ
+  (29計画。2026-12-01 の198ページ、12-02 の55ページ、12-03 の2ページ、12-12 の5ページ)を取り込んだ(表394・グラフ82・図19、計495。数は `build/hyo/ichiran.tsv`)。
   人の確認が済んだのは14表(koutsu)。残っていること:
-  - 人の確認。2026-12-11 の数(台帳の note と kihyo で数えた)は、確認待ち162表(H1 66〔yojin 22 を含む〕・H2 62・H4 34)。
-    H4 の数は案(資料ごとに1表。`tools/shiryo_hyo.py` の `H4_KAZU`。PLAN_SCHEMA §14.7)のまま、道具が34表に印を付けている。
+  - 人の確認。2026-12-13 の数(台帳の note と kihyo で数えた)は、確認待ち166表(H1 67〔yojin 22 を含む〕・H2 63・H4 36)。
+    H4 の数は案(資料ごとに1表。`tools/shiryo_hyo.py` の `H4_KAZU`。PLAN_SCHEMA §14.7)のまま、道具が36表に印を付けている。
     分かれた所の一覧は `<場所>/wakare.tsv`(リポジトリの外。2026-12-11 の調査の環境には無かった)。
     2026-12-11 に、koutsu の工程の表(39〜45ページ)の yojin の14表を依頼者が確かめて hito にし、同じページの ai2 の5表の矢印の期間も確かめた
     (PLAN_SCHEMA §14.5・14.7)。採れていない表(yojin)は、残り22(11計画。koutsu は p16-3・p22-2 の2)。
-  - 画像の切り出し(`--gazo`)は、表とグラフの465枚が済んだ(PR #120〜#122)。残りは `zu` 19 のうち切り出してよいものの判断(人。§14.8)。
+  - 画像の切り出し(`--gazo`)は、表とグラフの476枚が済んだ(PR #120〜#122 と、2026-12-13 の youho の11枚)。残りは `zu` 19 のうち切り出してよいものの判断(人。§14.8)。
   - 計画の JSON の table ブロックと、採った表の値が合わないもの(`python3 tools/shiryo_hyo.py --hikaku` の一覧。2026-12-11 は15ブロック)を人が見る。
   - hino-context・hino-ronten への連絡(事前に知らせる変更の10)。
 - [ ] 計画のメタデータ(PLAN_SCHEMA §13・DESIGN.md ADR-19。2026-11-30 に文書と道具を入れた)。材料・束・指示の文は

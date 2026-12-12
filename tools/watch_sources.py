@@ -10,6 +10,8 @@
 町のサイトへの負担を減らすため、まず HEAD で Content-Length を台帳の bytes と比べ、同じなら GET しない。
 HEAD が使えない・Content-Length が無い・bytes と違うときだけ GET して sha256 を比べる。取得は1秒に1件以内。
 Webアーカイブから取った原典(note が「取得元：Webアーカイブ」のもの)は、町のサイトに無いので巡回の対象から外す。
+PDF の URL を確かめられなかった原典(note の先頭が「PDF の URL は未確認」。url は掲載ページ。PLAN_SCHEMA §10.2)も、
+原典の確認(sha256 の比較)の対象から外す。
 
 用法:
   python3 tools/watch_sources.py                      # 全部を巡回し、結果を標準出力に Markdown で出す
@@ -83,13 +85,19 @@ def load_ledger(path):
     return rows
 
 
+URL_MIKAKUNIN = "PDF の URL は未確認"   # note の先頭(PLAN_SCHEMA §10.2)
+
+
 def targets(rows):
-    """巡回する行(URL と sha256 があり、Webアーカイブから取ったものでない)。"""
+    """巡回する行(URL と sha256 があり、Webアーカイブから取ったものでも、PDF の URL が未確認のものでもない)。"""
     out = []
     for r in rows:
         if not r["url"] or not r["sha256"]:
             continue
         if "取得元：Webアーカイブ" in r["note"] or "取得元:Webアーカイブ" in r["note"]:
+            continue
+        if r["note"].startswith(URL_MIKAKUNIN):
+            # url は掲載ページ(HTML)なので、PDF の sha256 と比べると毎回「差し替え」になる(PLAN_SCHEMA §10.2)
             continue
         out.append(r)
     return out

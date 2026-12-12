@@ -36,6 +36,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 HYO = ROOT / "data" / "hyo"
 PAGES_TSV = HYO / "pages.tsv"
+KIME_TSV = HYO / "kime.tsv"   # 決めた扱いの表(§14.10)
 GAZO = ROOT / "data" / "hyo_gazo"
 LEDGER_DIR = ROOT / "data" / "audit_log" / "hyo"
 BUILD = ROOT / "build" / "hyo"
@@ -66,9 +67,12 @@ HYO_KEYS = ["n", "shurui", "kihyo", "dai", "ue_no_midashi", "tani", "midashi_gyo
             "chu", "ichi", "tsuzuku", "tsuzuki", "yomenai", "kakushin", "note", "kiridashi"]
 HYO_REQ = [k for k in HYO_KEYS if k != "kiridashi"]
 NOTE_KEYS = {"wakare": {"gyo", "retsu", "a", "b", "saiyo"}, "moji_nashi": {"gyo", "retsu", "ji"},
-             "ketsugo": {"a", "b"}, "katachi": {"a", "b"}, "ji": {"ran", "a", "b", "saiyo"}, "yajirushi": {"ji", "yomite"}}
+             "ketsugo": {"a", "b"}, "katachi": {"a", "b"}, "ji": {"ran", "a", "b", "saiyo"}, "yajirushi": {"ji", "yomite"},
+             "kime": {"ran", "ji"}}
 H1_NOTES = ("wakare", "moji_nashi")   # 分かれた欄(§14.7。結合・見出しの数・題などの字は記録だけ)
 FOCUS = "要人確認:"
+KIME_HEAD = ["key", "n", "ran", "ji", "kimeta", "hi", "konkyo"]
+KIME_RAN = ("chu",)   # 決めた扱いで入れてよい欄(§14.10)
 
 LEDGER_HEAD = ["key", "tab", "block_no", "btype", "block_label", "label", "value", "unit", "source",
                "checked", "reviewer", "date", "note"]
@@ -517,6 +521,8 @@ def validate(d, pid, file, page, pt):
                 errs.append(f"{e}: note の形が違う: {x}")
             elif x["shu"] == "yajirushi":
                 errs += [f"{e}: {m}" for m in check_yajirushi(x, m)]
+            elif x["shu"] == "kime" and (x["ran"] not in KIME_RAN or x["ji"] not in h.get(x["ran"], [])):
+                errs.append(f"{e}: kime の字が {x['ran']} に無い: {x}")
         for k in ("dai", "ue_no_midashi", "tani"):
             if not isinstance(h[k], str):
                 errs.append(f"{e}: {k} が字でない")
@@ -700,6 +706,88 @@ def keep_hito(new_hyo, old):
     return out
 
 
+def read_kime(path=None):
+    """決めた扱いの表(§14.10)の行 [dict]。無ければ []。形が違えば止まる。"""
+    path = path or KIME_TSV
+    if not path.exists():
+        return []
+    lines = [l for l in path.read_text(encoding="utf-8").splitlines() if l and not l.startswith("#")]
+    if not lines or lines[0].split("\t") != KIME_HEAD:
+        raise Stop(f"{path.relative_to(ROOT)}: 見出しの行が {KIME_HEAD} でない")
+    out, errs = [], []
+    for i, l in enumerate(lines[1:], 2):
+        v = l.split("\t")
+        if len(v) != len(KIME_HEAD):
+            errs.append(f"{i}行め: 列の数が {len(v)}"); continue
+        x = dict(zip(KIME_HEAD, v))
+        if not x["n"].isdigit() or x["ran"] not in KIME_RAN or not norm(x["ji"]) or not x["kimeta"] \
+                or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", x["hi"]) or not x["konkyo"]:
+            errs.append(f"{i}行め: n・ran・ji・kimeta・hi・konkyo のどれかが違う: {l}"); continue
+        try:
+            parse_key(x["key"])
+        except Exception:
+            errs.append(f"{i}行め: key がページのキーでない: {x['key']}"); continue
+        x["n"] = int(x["n"])
+        out.append(x)
+    if errs:
+        raise Stop(f"{path.relative_to(ROOT)}:\n  " + "\n  ".join(errs))
+    return out
+
+
+def apply_kime(hyo, key, ra, rb, pt, kime):
+    """決めた扱いの表の行を、取り込んだ表に当てる(§14.10)。hito の表には当てない。"""
+    rows = [x for x in kime if x["key"] == key]
+    if not rows:
+        return hyo
+    ta, tb = ra.get("hyo") or [], rb.get("hyo") or []
+    for x in rows:
+        w = f"{key} 表{x['n']}"
+        if x["n"] > len(hyo):
+            raise Stop(f"決めた扱いの表: {w} が無い")
+        h = hyo[x["n"] - 1]
+        if h["kihyo"] == "hito":
+            continue
+        if len(ta) != len(hyo) or len(tb) != len(hyo):
+            raise Stop(f"決めた扱いの表: {w} のページは、表の数が2人で違うので当てない")
+        yomi = [str(y) for t in (ta[x["n"] - 1], tb[x["n"] - 1]) for k in ("chu", "yomenai") for y in (t.get(k) or [])]
+        if not any(nospace(x["ji"]) in nospace(y) for y in yomi):
+            raise Stop(f"決めた扱いの表: {w} の字「{x['ji']}」が、読み手のその表の chu・yomenai に無い")
+        if not pt.has(x["ji"]):
+            raise Stop(f"決めた扱いの表: {w} の字「{x['ji']}」が、そのページの原典の文字に無い")
+        if x["ji"] not in h[x["ran"]]:
+            h[x["ran"]] = h[x["ran"]] + [x["ji"]]
+        h["note"] = [n for n in h["note"] if not (n["shu"] == "kime" and n["ran"] == x["ran"] and n["ji"] == x["ji"])] \
+            + [{"shu": "kime", "ran": x["ran"], "ji": x["ji"]}]
+    return hyo
+
+
+def check_kime(alld, kime):
+    """決めた扱いの表と data/hyo/ の表の対応(§14.9)。誤りの文の並び。"""
+    errs = []
+    tbl = {}
+    for pid, file, page, d in alld:
+        for h in d["hyo"]:
+            tbl[(page_key(pid, file, page), h["n"])] = h
+    want = set()
+    for x in kime:
+        h = tbl.get((x["key"], x["n"]))
+        w = f"決めた扱いの表 {x['key']} 表{x['n']}"
+        if h is None:
+            errs.append(f"{w}: 当たる表が無い"); continue
+        if h["kihyo"] == "hito":
+            continue
+        want.add((x["key"], x["n"], x["ran"], x["ji"]))
+        if x["ji"] not in h.get(x["ran"], []):
+            errs.append(f"{w}: {x['ran']} に「{x['ji']}」が無い")
+        if not any(n["shu"] == "kime" and n["ran"] == x["ran"] and n["ji"] == x["ji"] for n in h["note"]):
+            errs.append(f"{w}: note に kime が無い")
+    for (k, n), h in tbl.items():
+        for nt in h["note"]:
+            if nt["shu"] == "kime" and (k, n, nt["ran"], nt["ji"]) not in want:
+                errs.append(f"{k} 表{n}: note の kime に当たる行が決めた扱いの表に無い")
+    return errs
+
+
 def dump(d):
     return json.dumps(d, ensure_ascii=False, indent=1) + "\n"
 
@@ -722,6 +810,7 @@ def cmd_torikomi(adir, bdir, yomi, date):
         loaded[k] = (ra, rb)
     if errs:
         raise Stop("読み手の出力の形が違う(直さずに止める):\n  " + "\n  ".join(errs[:30]))
+    kime = read_kime()
     touched = set()
     wk_rows = []
     for k in keys:
@@ -731,6 +820,7 @@ def cmd_torikomi(adir, bdir, yomi, date):
         path = hyo_path(pid, file, page)
         old = json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
         hyo = keep_hito(hyo, old)
+        hyo = apply_kime(hyo, k, *loaded[k], pt, kime)
         d = {"schema": SCHEMA, "id": pid, "file": file, "page": page, "hyo": hyo, "sonota": sonota}
         errs = validate(d, pid, file, page, pt)
         if errs:
@@ -782,6 +872,10 @@ def cmd_kensa():
         pages[pid].append((file, page, d))
     for pid in sorted(set(pages) | {p.stem for p in LEDGER_DIR.glob("*.tsv")}):
         errs += check_ledger(pid, pages.get(pid, []))
+    try:
+        errs += check_kime(alld, read_kime())
+    except Stop as e:
+        errs.append(str(e))
     # 画像は表の要素に当たる(§14.8)
     elems = {}
     for pid, file, page, d in alld:
@@ -866,7 +960,7 @@ SHIJI = """# 読み手への指示：計画のページの画像から、表を�
          結合した欄は、左上の欄に字を書き、残りの欄は "" にする。
          空欄は ""。「－」「―」「-」などの記号が書いてある欄は、その記号を書く,
  "ketsugo": 結合した欄の並び。1つは [行, 列, 行の数, 列の数]（0 から数える）,
- "chu": 表の下の注の字（あれば。並び）,
+ "chu": 表の下の注の字（あれば。並び）。表の上や右上にある時点の字（「（令和７年４月１日現在）」など）も、ここに入れる,
  "yomenai": 読めなかった欄や、決められなかった所の説明（並び。無ければ []）,
  "kakushin": "takai" か "chu" か "hikui"（行と列の形と値に、どれだけ自信があるか）
 }
@@ -1182,6 +1276,22 @@ def selftest():
     new = keep_hito(json.loads(json.dumps(hy)), old)
     ok(new[0]["kihyo"] == "hito" and new[0]["masu"][0][0] == "人" and new[1]["kihyo"] == "ai2" and new[1]["note"] == [hy_y],
        "17 取り込み直しで人の確認を残す")
+    # 18 決めた扱い(§14.10): 一方が chu、もう一方が yomenai に同じ字 → chu に入れて kime を記録。読み手に無い字で止まる
+    pt2 = PageText(text + "（令和７年４月１日現在）\n", text + "（令和７年４月１日現在）\n")
+    a = cp(); a["chu"] = []; a["yomenai"] = ["表の右上の字「（令和７年４月１日現在）」は時点の字なので書かない"]
+    b = cp(); b["chu"] = ["（令和７年４月１日現在）"]
+    hy, _ = compare_page({"hyo": [a]}, {"hyo": [b]}, pt2)
+    km = [{"key": "x__f__p1", "n": 1, "ran": "chu", "ji": "（令和７年４月１日現在）", "kimeta": "t", "hi": "2026-12-13", "konkyo": "t"}]
+    hy = apply_kime(hy, "x__f__p1", {"hyo": [a]}, {"hyo": [b]}, pt2, km)
+    d = {"schema": 1, "id": "x", "file": "f.pdf", "page": 1, "hyo": hy, "sonota": []}
+    ok(hy[0]["chu"] == ["（令和７年４月１日現在）"] and hy[0]["note"][-1]["shu"] == "kime" and hy[0]["kihyo"] == "ai2"
+       and validate(d, "x", "f.pdf", 1, pt2) == [] and check_kime([("x", "f.pdf", 1, d)], km) == [], "18 決めた扱いを当てる")
+    try:
+        apply_kime(compare_page({"hyo": [cp()]}, {"hyo": [cp()]}, pt2)[0], "x__f__p1", {"hyo": [cp()]}, {"hyo": [cp()]}, pt2, km)
+        ok(False, "18 読み手に無い字で止まる")
+    except Stop:
+        ok(True, "18 読み手に無い字で止まる")
+    ok(check_kime([("x", "f.pdf", 1, d)], []) != [], "18 表に無い行の kime で止まる")
     if ng:
         print("selftest: 合わない " + "、".join(ng))
         return 1

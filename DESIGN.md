@@ -693,6 +693,15 @@ ADR-6 の三点セットと同型。
 
 **補遺(2026-11-07、依頼者の決定)**: pdftotext の既定の取り出し方が、行の終わりの「-」を消して次の行とつなぐことが分かった(台帳の PDF 146本のうち11本・103個。表の「-」や、行の終わりにかかった電話番号・番地の「-」)。note で補うのではなく正しい文字にするため、既定の取り出しに、消された「-」と改行だけを `pdftotext -bbox-layout` の位置から戻したものを `data/text/` とする(PLAN_SCHEMA §10.1。hino-town-docs DOCS_SCHEMA.md §5.4 と同じ手順)。並びと空白は既定のまま。`data/text_raw/` は変えない。原典の文字の作り方の変更なので、hino-ronten に影響する。
 
+**経過(2026-12-12、依頼者の決定。OCR の下書きを入れる)**: 論点ノート(hino-context)の全数の調査で、総合計画(sogo6)と都市計画マスタープラン(toshimaster)などの原典が文字なしで、原典の文字(`data/text/`)からは中身を読めないことが分かった。依頼者が、OCR の下書きを入れると決めた(上の「依頼者の決定(2026-10-26)」の「いまは作らない」を改める)。決めたこと(PLAN_SCHEMA §10.4):
+- 置き場所は `data/ocr/<id>/<名前>.txt`。ページの区切りは原典の文字と同じ(各ページのあとに改ページ)。
+- 対象は、台帳の note に「OCRが必要」とある29行と、shasi-jyutaku の `zumenn.pdf`(位置図)。計30ファイル・331ページ。
+- 作り方は NDLOCR-Lite(コミット 339d8e4)。ページの画像は `pdftoppm -r 200 -jpeg`。原典の sha256 は台帳と照らした。出力は手で直さない。
+- 台帳に ocr_method・ocr_date の列を足す(text_date の後ろ、note の前。hino-town-docs DOCS_SCHEMA.md §4 と同じ名前と形)。
+- 道具は `tools/ocr_text.py`(`--torikomi` で取り込み、`--kensa` で検証。原典の PDF は使わない)。
+- 使い方: 読み違いを含む。数値の出典に使わない。引用に使うのは、別の読み(生成AIの読み手がページの画像から書き写した字)と一致した所に限る。原典の文字とは別の物として見分けられるようにする。ライセンスは原典の文字と同じ扱い。
+- 台帳の列と置き場所が増えるので、hino-context・hino-ronten に影響する(CLAUDE.md「事前に知らせる変更」の7)。
+
 ---
 
 ### ADR-11: 原典との照合の状況を公開ページに出す(2026-11-06、依頼者の決定)
@@ -1087,7 +1096,7 @@ kenko-shokuiku4(令和3年3月策定)の「日野町総合計画」は第５次�
 
 **決まっていないこと**(依頼者が決める)
 - sogo6 と toshimaster の原典は文字なしで、引用を照らせない。`sogo` のほか(sogo6 の根拠・位置・期間など)と toshimaster のメタデータを、
-  PLAN_SCHEMA §10.4 の OCR の下書きで持つか、別の決まりで持つか(総合計画の関連する個別計画は、2026-11-30 の経過のとおり決まった)。
+  PLAN_SCHEMA §10.4 の OCR の下書き(2026-12-12 に入れた)で持つか、別の決まりで持つか(総合計画の関連する個別計画は、2026-11-30 の経過のとおり決まった)。
 - 期の無い呼び方の相手を、どの期に当てるか(決定5。一覧 `build/meta/aite-nashi.tsv` で人が決めるか、策定の時期と系譜表から道具が候補を出すか)。
   いまは、道具が策定の時期で当て、版の切り替わりと重なるものは系列までにして候補を出している(2026-11-30 の経過)。候補から人が版を決める形はまだ無い。
 - 台帳の行のうち、人が原典の画像で確かめる行の選び方(計画の検収の H1〜H4 に当たる決まり)。
@@ -1159,6 +1168,7 @@ hino-plans/
 │   ├── source_issues/<id>.tsv # 段3の指摘の記録(ADR-7 補遺 L)
 │   ├── text/<id>/<名前>.txt # 原典の文字(原典 PDF から取り出したまま。ADR-10・PLAN_SCHEMA §10)
 │   ├── text_raw/<id>/<名前>.txt # 原典の文字(PDF の中で書かれた順に取り出したまま。ADR-10・PLAN_SCHEMA §10)
+│   ├── ocr/<id>/<名前>.txt  # OCR の下書き(NDLOCR-Lite。文字の無い原典。ADR-10・PLAN_SCHEMA §10.4)
 │   ├── meta/<id>.json      # 計画のメタデータ(根拠・位置づけ・関係・版・策定の経過。ADR-19・PLAN_SCHEMA §13)
 │   ├── audit_log/<id>.tsv  # 検収台帳(検収状態の真実の源。ADR-7。計画・附表・施設概要の表)
 │   ├── audit_log/meta/<id>.tsv # 計画のメタデータの台帳(ADR-19・PLAN_SCHEMA §13.9)
@@ -1184,6 +1194,7 @@ hino-plans/
 │   ├── check_source_issues.py # 段3の記録の形式の検査
 │   ├── extract_text.py     # 原典の文字を作る(ADR-10)
 │   ├── check_source_text.py # 原典の文字の検証(ADR-10)
+│   ├── ocr_text.py         # OCR の下書きの取り込みと検証(ADR-10・PLAN_SCHEMA §10.4)
 │   ├── watch_sources.py    # 町のサイトの巡回
 │   ├── audit_display.py    # 台帳 → 原典との照合の件数(render_plan と build が共用。ADR-11)
 │   ├── check_audit_display.py # 照合の件数の表示の検査(--status との突き合わせ・--selftest。ADR-11)

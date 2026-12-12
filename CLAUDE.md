@@ -263,7 +263,7 @@ hino-context(論点ノートの作り直し。2026-11)も、このリポジト�
 原典の文字 `data/text/`・`data/text_raw/`(PLAN_SCHEMA §10・DESIGN.md ADR-10。2026-10-26 に依頼者が決めた。2026-10-26 に入れた。PR #78)を作ったあとは、
 hino-ronten は計画の文の引用をそれで照らす(計画の JSON の文は平易に書き直したものがあり、引用の照らし先にしない)。
 
-**事前に知らせる変更**(10種類。2026-10-11、依頼者の指定。6 は 2026-10-19、7 は 2026-10-26、8 は 2026-11-09、9 は 2026-11-30、10 は 2026-12-01 に追加):
+**事前に知らせる変更**(10種類。2026-10-11、依頼者の指定。6 は 2026-10-19、7 は 2026-10-26〔OCR の下書きは 2026-12-12〕、8 は 2026-11-09、9 は 2026-11-30、10 は 2026-12-01 に追加):
 1. manifest の name(hino-ronten は照合に使う)
 2. 計画の id(変更・追加・削除)
 3. manifest の start・end(periodNote を含む)
@@ -272,7 +272,8 @@ hino-ronten は計画の文の引用をそれで照らす(計画の JSON の文�
 5. 台帳 `data/sources_index.tsv` の id と file
 6. 附表(PLAN_SCHEMA §9)の id(`fuhyo-r8`)、事業の key・name・amount、ファイルの置き場所(`data/fuhyo/<id>.json`)
 7. 原典の文字(PLAN_SCHEMA §10)の置き場所とファイル名(`data/text/<id>/<名前>.txt`・`data/text_raw/<id>/<名前>.txt`)、作り方(台帳の text_method、`-raw`)、
-   台帳の列(text_method・text_date・text_chars)、改正の前の版の行(file の名前の改め方)
+   台帳の列(text_method・text_date・text_chars)、改正の前の版の行(file の名前の改め方)。OCR の下書き(PLAN_SCHEMA §10.4)の置き場所とファイル名
+   (`data/ocr/<id>/<名前>.txt`)、作り方(NDLOCR-Lite の版と画像の解像度)、台帳の列(ocr_method・ocr_date。2026-12-12 に追加)
 8. 公共施設等総合管理計画の施設概要の表(PLAN_SCHEMA §12)の id(`kokyo-kanri-202203`)、施設の行の key(`s001`〜)、ファイルの置き場所
    (`data/shisetsu/<id>.json`)
 9. 計画のメタデータ(PLAN_SCHEMA §13)の置き場所(`data/meta/<id>.json`)、欄の名前、関係の種類と策定の経過の種類の語彙(§13.5・§13.7)、
@@ -357,6 +358,9 @@ manifest には載せない)。
 - 計画のメタデータ(PLAN_SCHEMA §13・ADR-19): `data/meta/<id>.json`(項目464。道具 `tools/keikaku_meta.py`。照合の一覧 `build/meta/`)
 - 資料の表(PLAN_SCHEMA §14・ADR-20): `data/hyo/<計画id>/<ファイル名>-p<ページ>.json`(255ページ、表・グラフ・図484)と画像 `data/hyo_gazo/`(465枚)。
   道具 `tools/shiryo_hyo.py`。一覧 `build/hyo/ichiran.tsv`
+- OCR の下書き(PLAN_SCHEMA §10.4・ADR-10。2026-12-12): `data/ocr/<id>/<名前>.txt`(文字の無い原典30ファイル・331ページ。NDLOCR-Lite)と
+  台帳の列 ocr_method・ocr_date。道具 `tools/ocr_text.py`(`--torikomi`・`--kensa`。CI でも `--kensa` を行う)。読み違いを含むので数値の出典に使わず、
+  引用には別の読みと一致した所だけを使う
 
 **検収**(DESIGN.md ADR-7・補遺 L・補遺 M): 台帳 `data/audit_log/<id>.tsv` が検収状態の真実の源(41計画すべてにある。kyoiku4・security は
 照合表の行が無いので0行。附表6年度と施設概要の表にもある。メタデータは `data/audit_log/meta/`、資料の表は `data/audit_log/hyo/`)。
@@ -403,7 +407,8 @@ git commit                                            # 台帳と一緒に docs/
 出典にした行は、note の先頭を「掲載ページ(HTML)」とし、label にページの題、fetched に内容を確かめた日を書く。HTML は保存しないので
 bytes・sha256・pages・text_chars は空欄)。列は id / file / label(掲載ページのリンクの文字)/ url /
 bytes / sha256 / pages(pdfinfo のページ数)/ text_chars(原典の文字 `data/text/` の空白以外の文字数)/ fetched(取得日。空欄は台帳以前からある原典)/
-text_method(原典の文字を作った道具。空欄は作っていない行)/ text_date(原典の文字を作った日)/ note。
+text_method(原典の文字を作った道具。空欄は作っていない行)/ text_date(原典の文字を作った日)/ ocr_method・ocr_date(OCR の下書きを作った道具と版、作った日。
+PLAN_SCHEMA §10.4。2026-12-12 に追加)/ note。
 原典PDFそのものは `sources_raw/<id>/` に置き、リポジトリには入れない(.gitignore の対象。同じ版かどうかは url と sha256 で確かめる)。
 ファイル名は本編 honpen.pdf(章ごとの分割は honpen-01.pdf …)、概要版 gaiyo.pdf、資料編 shiryo.pdf、それ以外は元のファイル名を英小文字にしたもの。
 原典の文字 `data/text/<id>/<file の拡張子を除いた名前>.txt`(PDF から pdftotext で取り出したまま)・`data/text_raw/<id>/<名前>.txt`(`pdftotext -raw`)と、
@@ -454,8 +459,12 @@ text_method(原典の文字を作った道具。空欄は作っていない行)/
     リポジトリに入れてよい
   - youho の令和7年3月策定の版(PLAN_SCHEMA §10.3): 前の版としてこのリポジトリにも置く(データの段階のあと。hino-town-docs のものは残す)
   - OCR の下書き(`data/ocr/`。PLAN_SCHEMA §10.4): いまは作らない。hino-ronten で sogo6 などを引く必要が出たときに依頼者が決める
+    (2026-12-12 に依頼者が入れると決め、入れた。下の「作業として残っているもの」)
 
 **作業として残っているもの**
+- [ ] OCR の下書き(PLAN_SCHEMA §10.4。2026-12-12 に30ファイルを入れた):
+  - 引用に使うための別の読み(生成AIの読み手がページの画像から書き写した字)の置き場所と形は、まだ決めていない。
+  - hino-context・hino-ronten への連絡(事前に知らせる変更の7。台帳の列 ocr_method・ocr_date と置き場所 `data/ocr/`)。
 - [ ] PC で行う作業(原典の PDF が要る。2026-12-12 の判断待ちの7件の決定から):
   - tokutei-jigyo の図「各役職段階の男女の人数」の未検収の16行の段1と段2。原典の PDF を sources_raw/tokutei-jigyo/ に置き、
     `python3 tools/audit_autocheck.py tokutei-jigyo --apply` → `--ai-items` → `audit-checker` 2人 → `--ai-record` → `--select` →

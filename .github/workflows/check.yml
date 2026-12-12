@@ -71,6 +71,8 @@ jobs:
         run: python3 tools/check_source_issues.py
       - name: 原典の文字の検証(check_source_text.py・PLAN_SCHEMA §10.2・ADR-10。原典 PDF は使わない)
         run: python3 tools/check_source_text.py
+      - name: OCR の下書きの検証(ocr_text.py --kensa・PLAN_SCHEMA §10.4・ADR-10。原典 PDF は使わない)
+        run: python3 tools/ocr_text.py --kensa
 
       - name: 共通の部品が hino-portal の正本と同じかと、文字の大きさ(hino-portal の shared/check.py --fonts・ADR-15)
         run: |
